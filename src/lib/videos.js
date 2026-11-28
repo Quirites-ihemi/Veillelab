@@ -26,6 +26,14 @@ export const VIDEOS = {
     href: VIDEO_PAGE + '#atelier',
     image: VIDEO_PAGE + 'vignette_atelier.jpg',
   },
+  documents: {
+    id: 'documents',
+    title: 'D’un document à l’autre',
+    lead: 'Du texte à la frise, suivre une notion à travers plusieurs publications, et l’arbre des recommandations.',
+    duration: '3 min 47',
+    href: VIDEO_PAGE + '#documents',
+    image: VIDEO_PAGE + 'vignette_documents.jpg',
+  },
 }
 
 // Vidéo de prise en main proposée à l'ouverture de l'onglet correspondant.
@@ -34,4 +42,5 @@ export const TAB_VIDEO = {
   expertises: 'atlas',
   explorer: 'explorer',
   atelier: 'atelier',
+  documents: 'documents',
 }
