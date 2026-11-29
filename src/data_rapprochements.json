@@ -1,5 +1,5 @@
 {
- "source": "Quirites_arbre_recommandations1.xlsx",
+ "source": "Quirites_BDD_75_publications_corrigee_v2.xlsx (RAPPROCHEMENTS)",
  "rapprochements": [
   {
    "a": "PUB001",
@@ -843,6 +843,129 @@
    ],
    "nodesB": [
     "N2007"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB146",
+   "b": "PUB147",
+   "sujet": "Territorialisation de l’action publique",
+   "justification": "L’analyse de Jacques Lévy sur l’administration déconcentrée trouve un éclairage concret dans le quotidien d’une préfète et ses relations avec les collectivités territoriales.",
+   "nodesA": [
+    "N2069"
+   ],
+   "nodesB": [
+    "N2069"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB146",
+   "b": "PUB148",
+   "sujet": "Ressources territoriales et développement économique",
+   "justification": "L’analyse des milieux innovateurs et des ressources propres aux territoires complète celle des écosystèmes industriels locaux et des coopérations nécessaires à leur développement.",
+   "nodesA": [
+    "N2073"
+   ],
+   "nodesB": [
+    "N2163"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB147",
+   "b": "PUB148",
+   "sujet": "Acceptabilité locale des projets",
+   "justification": "Le documentaire illustre les difficultés d’acceptabilité des projets de transition énergétique tandis que le débat sur la réindustrialisation souligne le rôle des élus dans la construction de l’acceptabilité sociale des projets industriels.",
+   "nodesA": [
+    "N2110"
+   ],
+   "nodesB": [
+    "N2110"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB010",
+   "b": "PUB146",
+   "sujet": "Faiblesse de l’ingénierie territoriale",
+   "justification": "Les deux publications interrogent les capacités d’ingénierie dont disposent les collectivités pour concevoir et mettre en œuvre leurs projets territoriaux.",
+   "nodesA": [
+    "N0277"
+   ],
+   "nodesB": [
+    "N0277"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB003",
+   "b": "PUB149",
+   "sujet": "Rajeunissement des profils et diversification des motivations terroristes",
+   "justification": "Le panorama français des mouvances radicales et l’étude internationale des usages terroristes de l’IA documentent des évolutions convergentes concernant la jeunesse des personnes mises en cause et la diversification des motivations idéologiques.",
+   "nodesA": [
+    "N0057",
+    "N0059"
+   ],
+   "nodesB": [
+    "N2216",
+    "N0059"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB058",
+   "b": "PUB149",
+   "sujet": "Radicalisation masculiniste et violence extrémiste",
+   "justification": "Les deux publications interrogent la dimension idéologique des violences misogynes et les difficultés de qualification des actes commis par des individus se réclamant notamment de la mouvance incel.",
+   "nodesA": [
+    "N1011",
+    "N1026"
+   ],
+   "nodesB": [
+    "N2223"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB057",
+   "b": "PUB149",
+   "sujet": "Intelligence artificielle comme amplificateur des menaces",
+   "justification": "Les deux études analysent l’intelligence artificielle comme un facteur d’amplification des menaces criminelles ou terroristes préexistantes plutôt que comme une menace entièrement nouvelle.",
+   "nodesA": [
+    "N0926"
+   ],
+   "nodesB": [
+    "N2210"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB147",
+   "b": "PUB010",
+   "sujet": "Rôle des préfets dans la prévention des risques naturels",
+   "justification": "Le documentaire illustre la prise en compte du risque d’inondation dans les arbitrages préfectoraux tandis que le rapport recommande de renforcer l’information des préfets sur la prévention des risques naturels et leur gestion systémique.",
+   "nodesA": [
+    "N2122",
+    "N2124"
+   ],
+   "nodesB": [
+    "N0291"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB147",
+   "b": "PUB022",
+   "sujet": "Pilotage préfectoral des projets territoriaux",
+   "justification": "Les deux publications illustrent le rôle des préfets dans l’accompagnement des acteurs locaux et la conciliation des impératifs de développement territorial et de protection de l’environnement dans des contextes géographiques différents.",
+   "nodesA": [
+    "N2112",
+    "N2122"
+   ],
+   "nodesB": [
+    "N0580",
+    "N0595"
    ],
    "degre": "fort"
   }
