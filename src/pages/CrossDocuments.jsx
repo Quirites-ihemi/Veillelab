@@ -11,7 +11,10 @@ import '../crossdoc-espace.css'
 import '../crossdoc-accueil.css'
 import recommendationsCatalog from '../recommendationsCatalog.json'
 
-export const ELIGIBLE_PUBLICATIONS = ['PUB006', 'PUB012', 'PUB113']
+// Publications de la frise : toutes celles qui ont au moins un repère retenu et datable dans la base.
+export const frisePublications = chronology => [...new Set((chronology?.elements || [])
+  .filter(e => e.decision_post_traitement === 'retenu' && temporalValue(e) !== null)
+  .map(e => e.publication_id))].sort()
 
 
 export const TRANSVERSAL_NOTIONS = [
@@ -805,7 +808,7 @@ const XDA_NOTION_ID = 'violences-sexuelles'
 
 function XdaFrise({ chronology }) {
   const years = useMemo(() => {
-    const els = (chronology?.elements || []).filter(e => ELIGIBLE_PUBLICATIONS.includes(e.publication_id) && e.decision_post_traitement === 'retenu' && temporalValue(e) !== null)
+    const els = (chronology?.elements || []).filter(e => e.decision_post_traitement === 'retenu' && temporalValue(e) !== null)
     const byPub = {}
     for (const e of els) (byPub[e.publication_id] ||= []).push(e)
     const best = Object.entries(byPub).sort((a, b) => b[1].length - a[1].length)[0]
@@ -905,7 +908,7 @@ function CrossDocumentsHome({ data, onOpenChronology, onOpenNotions, onOpenRecom
   const [replay, setReplay] = useState({})
   const publications = useMemo(() => (data?.publications || []).filter(p => p.has_graph).sort((a, b) => a.publication_id.localeCompare(b.publication_id)), [data])
   const chronoStats = useMemo(() => {
-    const els = (chronology?.elements || []).filter(e => ELIGIBLE_PUBLICATIONS.includes(e.publication_id) && e.decision_post_traitement === 'retenu' && temporalValue(e) !== null)
+    const els = (chronology?.elements || []).filter(e => e.decision_post_traitement === 'retenu' && temporalValue(e) !== null)
     return { publications: new Set(els.map(e => e.publication_id)).size, elements: els.length }
   }, [chronology])
 
@@ -1292,8 +1295,7 @@ function ChronologyWorkspace({ data, onBack }) {
     [data.contents]
   )
 
-  const publicationChoices = useMemo(() => ELIGIBLE_PUBLICATIONS
-    .filter(id => chronology?.elements.some(e => e.publication_id === id))
+  const publicationChoices = useMemo(() => frisePublications(chronology)
     .map(id => publications[id] || { publication_id: id, titre: id }),
   [chronology, publications])
 
@@ -2214,7 +2216,7 @@ function XdHighlight({ text, expression }) {
 function ChronoFrise({ data, onBack, initialPublicationId = '', onPublicationChange = null }) {
   const { chronology, error } = useChronologyData(true)
   const reduceMotion = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
-  const [publicationId, setPublicationId] = useState(ELIGIBLE_PUBLICATIONS.includes(initialPublicationId) ? initialPublicationId : ELIGIBLE_PUBLICATIONS[0])
+  const [publicationId, setPublicationId] = useState(initialPublicationId || 'PUB006')
   const [count, setCount] = useState(0)          // repères déjà placés (ordre du document)
   const [sub, setSub] = useState('idle')         // idle | show | place | done
   const [paused, setPaused] = useState(false)
@@ -2224,7 +2226,7 @@ function ChronoFrise({ data, onBack, initialPublicationId = '', onPublicationCha
   const yearRefs = useRef({})
 
   const publications = useMemo(() => Object.fromEntries((data.publications || []).map(p => [p.publication_id, p])), [data.publications])
-  const choices = useMemo(() => ELIGIBLE_PUBLICATIONS.filter(id => chronology?.elements.some(e => e.publication_id === id)).map(id => publications[id] || { publication_id: id, titre: id }), [chronology, publications])
+  const choices = useMemo(() => frisePublications(chronology).map(id => publications[id] || { publication_id: id, titre: id }), [chronology, publications])
   const elements = useMemo(() => chronology?.elements.filter(e => e.publication_id === publicationId) || [], [chronology, publicationId])
   const positionable = useMemo(() => elements.filter(e => e.decision_post_traitement === 'retenu' && temporalValue(e) !== null)
     .sort((a, b) => temporalValue(a) - temporalValue(b) || a.chrono_id.localeCompare(b.chrono_id)), [elements])
@@ -2260,7 +2262,8 @@ function ChronoFrise({ data, onBack, initialPublicationId = '', onPublicationCha
   useEffect(() => { if (sub === 'place' && current) rowRefs.current[current.chrono_id]?.scrollIntoView({ block: 'center', behavior: reduceMotion ? 'auto' : 'smooth' }) }, [sub, current, reduceMotion])
 
   const choose = id => { setPublicationId(id); setCount(0); setSub('idle'); setSelectedId(null); setPaused(false); setDimmed(new Set()); onPublicationChange?.(id) }
-  useEffect(() => { if (initialPublicationId && ELIGIBLE_PUBLICATIONS.includes(initialPublicationId) && publicationId !== initialPublicationId) choose(initialPublicationId) }, [initialPublicationId])
+  useEffect(() => { if (initialPublicationId && frisePublications(chronology).includes(initialPublicationId) && publicationId !== initialPublicationId) choose(initialPublicationId) }, [initialPublicationId, chronology])
+  useEffect(() => { const ids = frisePublications(chronology); if (ids.length && !ids.includes(publicationId)) choose(ids[0]) }, [chronology])
   const start = () => { setSelectedId(null); setCount(0); setPaused(false); setSub(total ? 'show' : 'done') }
   const overview = () => { setCount(total); setSub('done'); setPaused(false) }
   const toggleNature = n => setDimmed(d => { const x = new Set(d); x.has(n) ? x.delete(n) : x.add(n); return x })
