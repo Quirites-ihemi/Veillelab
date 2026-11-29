@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Quiritès Veille Lab</title>
+<script>
+  // Adresse abîmée par un traitement de texte (« # » devenu « %23 », espaces ajoutées)
+  // ou écran demandé sans « # » : on renvoie vers l'écran correspondant du Lab.
+  (function () {
+    var base = '/Veillelab/';
+    var p = decodeURIComponent(window.location.pathname);
+    var i = p.indexOf(base);
+    var reste = i >= 0 ? p.slice(i + base.length) : '';
+    reste = reste.replace(/^[#\/\s]+/, '').replace(/[\/\s]+$/, '');
+    window.location.replace(base + (reste ? '#/' + reste : ''));
+  })();
+</script>
+</head>
+<body><p><a href="/Veillelab/">Quiritès Veille Lab</a></p></body>
+</html>

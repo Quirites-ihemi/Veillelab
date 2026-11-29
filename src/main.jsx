@@ -12,6 +12,17 @@ try {
   }
 } catch { /* stockage indisponible */ }
 
+// Liens sans « # » (bulletin Word, PDF, courriel) : …/Veillelab/?vue=documents/frise
+// ouvre directement l'écran demandé. Word sépare ou encode le « # », ce qui
+// ramenait le lecteur à la page de titre.
+try {
+  const vue = new URLSearchParams(window.location.search).get('vue')
+  if (vue && !window.location.hash) {
+    const cible = vue.replace(/^[#/]+|\/+$/g, '')
+    window.history.replaceState(null, '', window.location.pathname + '#/' + cible)
+  }
+} catch { /* adresse inhabituelle : on garde l'accueil */ }
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <App />
