@@ -72,8 +72,10 @@ export function DonneesPersonnelles() {
   return (
     <Page title="Données personnelles">
       <h2>Consultation du site</h2>
-      <p>La consultation de Quiritès Veille Lab ne nécessite ni compte ni identification. Le site n’utilise ni cookie publicitaire ni outil de mesure d’audience.</p>
+      <p>La consultation de Quiritès Veille Lab ne nécessite ni compte ni identification. Le site ne dépose aucun cookie.</p>
       <p>Pour le confort de navigation, le navigateur conserve temporairement, le temps de la session, quelques préférences (guide déjà consulté, travail en cours dans l’Atelier). Elles restent sur votre appareil et disparaissent à la fermeture de l’onglet.</p>
+      <h2>Mesure d’audience</h2>
+      <p>Pour connaître sa fréquentation, le site utilise Umami, un outil de mesure d’audience sans cookie. Il produit uniquement des statistiques globales et anonymes : pages consultées, durée des visites, site de provenance, type d’appareil et pays. Il ne permet pas d’identifier les visiteurs et ne sert à aucune publicité.</p>
       <h2>Fonctions d’intelligence artificielle</h2>
       <p>Lorsque vous posez une question à une publication ou utilisez un outil de l’Atelier, votre question et les éléments sélectionnés sont transmis au service d’IA hébergé par <V value={LEGAL.hebergementIA} />, afin de produire la réponse.</p>
       <p>N’y saisissez pas de données personnelles ou sensibles.</p>

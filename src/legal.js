@@ -12,7 +12,7 @@ export const LEGAL = {
   dpo: '[Coordonnées de la ou du délégué à la protection des données]',
   conservationQuestionsIA: '[Durée de conservation des questions envoyées aux fonctions d’IA]',
   dateDeclarationAccessibilite: '22 octobre 2026',
-  dateMiseAJour: '26 novembre 2026',
+  dateMiseAJour: '29 novembre 2026',
 }
 
 export const isPlaceholder = v => typeof v === 'string' && v.trim().startsWith('[')
