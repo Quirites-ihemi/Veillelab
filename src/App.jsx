@@ -32,7 +32,9 @@ function Footer() {
 }
 
 export default function App(){
-  const [showLanding,setShowLanding]=useState(() => !/^#\/(?:atlas|explorer|documents|publications)(?:\/|$)/.test(window.location.hash))
+  // La page de titre ne s'affiche qu'à l'adresse nue du site : un lien vers un écran précis
+  // (bulletin, courriel, partage) ouvre directement cet écran.
+  const [showLanding,setShowLanding]=useState(() => !/^#\/[^/]+/.test(window.location.hash))
   const route=useHashRoute()
   const {data,error}=useData()
   const active=VIEW_TO_TAB[route.view] ?? 'home'
