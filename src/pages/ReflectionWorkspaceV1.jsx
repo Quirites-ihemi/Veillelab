@@ -676,7 +676,7 @@ export default function ReflectionWorkspaceV1({ onBack, data }) {
                     <button type="button" aria-label="Supprimer la carte" title="Supprimer" onClick={event => { event.stopPropagation(); deleteCard(card.id) }}><Icon name="close" size={13}/></button>
                   </div>
                 </header>
-                {card.collapsed ? <p>{shortText(card.title || card.text, 72)}</p> : editing ? <div className="qvl-card-editor" onClick={event => event.stopPropagation()} onPointerDown={event => event.stopPropagation()}>
+                {card.collapsed ? <p title={card.title || card.text}>{shortText(card.title || card.text, 110)}</p> : editing ? <div className="qvl-card-editor" onClick={event => event.stopPropagation()} onPointerDown={event => event.stopPropagation()}>
                   <input maxLength={120} value={editDraft.title} onChange={event => setEditDraft(value => ({ ...value, title: event.target.value }))} placeholder="Titre du post-it (facultatif)"/>
                   <textarea ref={cardEditRef} value={editDraft.text} onChange={event => setEditDraft(value => ({ ...value, text: event.target.value }))} onKeyDown={event => { if (event.key === 'Escape') cancelCardEdit(); if ((event.ctrlKey || event.metaKey) && event.key === 'Enter') saveCardEdit(card.id) }} aria-label="Texte du post-it"/>
                   <div className="qvl-card-edit-actions"><button type="button" onClick={cancelCardEdit}>Annuler</button><button type="button" className="primary" disabled={!editDraft.text.trim()} onClick={() => saveCardEdit(card.id)}>Enregistrer</button></div>
