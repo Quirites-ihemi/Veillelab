@@ -76,9 +76,9 @@ export function DonneesPersonnelles() {
       <p>Pour le confort de navigation, le navigateur conserve temporairement, le temps de la session, quelques préférences (guide déjà consulté, travail en cours dans l’Atelier). Elles restent sur votre appareil et disparaissent à la fermeture de l’onglet.</p>
       <h2>Fonctions d’intelligence artificielle</h2>
       <p>Lorsque vous posez une question à une publication ou utilisez un outil de l’Atelier, votre question et les éléments sélectionnés sont transmis au service d’IA hébergé par <V value={LEGAL.hebergementIA} />, afin de produire la réponse.</p>
-      <p>N’y saisissez pas de données personnelles ou sensibles. Durée de conservation : <V value={LEGAL.conservationQuestionsIA} />.</p>
+      <p>N’y saisissez pas de données personnelles ou sensibles.</p>
       <h2>Vos droits</h2>
-      <p>Vous disposez d’un droit d’accès, de rectification et d’effacement des données vous concernant. Pour l’exercer, écrivez à <Mail />. Vous pouvez aussi contacter la ou le délégué à la protection des données : <V value={LEGAL.dpo} />. Vous pouvez également adresser une réclamation à la CNIL (cnil.fr).</p>
+      <p>Vous disposez d’un droit d’accès, de rectification et d’effacement des données vous concernant. Pour l’exercer, écrivez à <Mail />. Vous pouvez également adresser une réclamation à la CNIL (cnil.fr).</p>
     </Page>
   )
 }

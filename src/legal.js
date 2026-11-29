@@ -8,7 +8,7 @@ export const LEGAL = {
   directionPublication: 'Nathalie KAKPO',
   contactEmail: 'quirites@interieur.gouv.fr',
   hebergementSite: 'GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis',
-  hebergementIA: 'Google Cloud (Cloud Run), région europe-west9 (Paris) — [raison sociale du contractant à confirmer]',
+  hebergementIA: 'Google Cloud (Cloud Run), région europe-west9 (Paris)',
   dpo: '[Coordonnées de la ou du délégué à la protection des données]',
   conservationQuestionsIA: '[Durée de conservation des questions envoyées aux fonctions d’IA]',
   dateDeclarationAccessibilite: '22 octobre 2026',
