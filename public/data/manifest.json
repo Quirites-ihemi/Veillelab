@@ -1,5 +1,5 @@
 {
-  "source_workbook": "Quirites_BDD_75_publications_corrigee_v3.xlsx",
+  "source_workbook": "Quirites_BDD_75_publications_corrigee_v6.xlsx",
   "counts": {
     "publications": 75,
     "nodes": 2162,
@@ -264,7 +264,7 @@
     "explorer.jpg",
     "frise.jpg"
   ],
-  "expertise_source_workbook": "Quirites_BDD_75_publications_corrigee_v3.xlsx",
+  "expertise_source_workbook": "Quirites_BDD_75_publications_corrigee_v6.xlsx",
   "expertise_update": "Base à 75 publications : domaine « Administration territoriale de l’État » harmonisé",
   "active_publication_limit": 75,
   "provenance_levels": {
