@@ -1269,13 +1269,13 @@
     "type_document": "Entretien",
     "domaine": "Administration territoriale de l'État",
     "url_contenu": "",
-    "url_source": "",
+    "url_source": "https://villessousprefectures.fr/2026/10/09/le-2eme-numero-de-235-villes-davenir-vient-de-sortir/",
     "node_count": 43,
     "relation_count": 38,
     "chunk_count": 0,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB146.png"
   },
   {
     "publication_id": "PUB147",
@@ -1292,8 +1292,8 @@
     "relation_count": 44,
     "chunk_count": 17,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB147.png"
   },
   {
     "publication_id": "PUB148",
@@ -1310,8 +1310,8 @@
     "relation_count": 61,
     "chunk_count": 22,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB148.png"
   },
   {
     "publication_id": "PUB149",
@@ -1328,8 +1328,8 @@
     "relation_count": 37,
     "chunk_count": 11,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB149.png"
   },
   {
     "publication_id": "PUB150",
@@ -1346,7 +1346,7 @@
     "relation_count": 35,
     "chunk_count": 5,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB150.png"
   }
 ]
