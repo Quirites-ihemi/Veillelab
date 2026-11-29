@@ -6,7 +6,7 @@ export const VIDEOS = {
     id: 'atlas',
     title: 'L’Atlas des expertises ministérielles',
     lead: 'Prise en main de l’Atlas : familles d’expertises, recherche par sujet, fiches et publications associées.',
-    duration: '3 min 18',
+    duration: '3 min 37',
     href: VIDEO_PAGE + '#atlas',
     image: VIDEO_PAGE + 'vignette_atlas.jpg',
   },
