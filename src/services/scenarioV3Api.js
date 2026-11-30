@@ -1,3 +1,4 @@
+import { track } from '../lib/analytics'
 // T06 — Scénario de veille, version 3 (test).
 // La version 3 n'est affichée que si l'adresse contient « ?t06=v3 » (mémorisé
 // pour l'onglet). « ?t06=v2 » revient à la version en production.
@@ -40,6 +41,7 @@ export function scenarioV3BackendUrl() {
 }
 
 export async function analyzeScenarioV3(need) {
+  track('Scénarios', {})
   const response = await fetch(`${scenarioV3BackendUrl()}/scenario-v3/axes`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },

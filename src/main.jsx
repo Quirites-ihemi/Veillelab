@@ -1,3 +1,4 @@
+import { installGlobalTracking } from './lib/analytics'
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
@@ -22,6 +23,8 @@ try {
     window.history.replaceState(null, '', window.location.pathname + '#/' + cible)
   }
 } catch { /* adresse inhabituelle : on garde l'accueil */ }
+
+installGlobalTracking()
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>

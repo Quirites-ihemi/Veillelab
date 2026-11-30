@@ -1,3 +1,4 @@
+import { track } from '../lib/analytics'
 const CLOUD_URL = 'https://veillelab-cloud-backend2-633342872265.europe-west9.run.app'
 
 async function postJson(path, body) {
@@ -17,6 +18,7 @@ async function postJson(path, body) {
 }
 
 export function runReflectionAction(actionId, payload = {}) {
+  track('Action Atelier', { action: actionId })
   return postJson('/reflection-assist', { action_id: actionId, ...payload })
 }
 

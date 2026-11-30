@@ -1,3 +1,4 @@
+import { track } from '../lib/analytics'
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms))
 const CLOUD_TREATMENT_URL = 'https://veillelab-cloud-backend2-633342872265.europe-west9.run.app'
 
@@ -84,6 +85,7 @@ async function generateViaCloud({ url, treatment, need, corpus, graphNodes = [],
 
 export async function generateTreatment({ treatment, need, publications, contents, nodes = [], relations = [] }) {
   const treatmentId = treatment?.traitement_id
+  track('Outil Atelier', { outil: treatmentId || '' })
   if (!['T01','T02','T03','T04'].includes(treatmentId)) throw new Error('Cette branche Cloud est actuellement disponible pour T01, T02, T03 et T04.')
   const url = getTreatmentUrl()
   const corpus = buildCorpus(publications, contents)

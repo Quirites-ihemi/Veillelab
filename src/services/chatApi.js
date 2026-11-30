@@ -1,3 +1,4 @@
+import { track } from '../lib/analytics'
 const DEFAULT_GRAPH_CHAT_URL =
   'https://veillelab-cloud-backend2-633342872265.europe-west9.run.app/graph-chat'
 
@@ -12,6 +13,7 @@ function graphChatUrl() {
 }
 
 export async function askGraph(question, publication, nodes, relations) {
+  track('Question au graphe', { publication: publication?.publication_id || publication?.id || '' })
   const url = graphChatUrl()
   const controller = new AbortController()
   const timeout = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS)
