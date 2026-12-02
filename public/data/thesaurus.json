@@ -3401,6 +3401,341 @@
    ],
    "definition": "",
    "ts": []
+  },
+  {
+   "code": "TAE01",
+   "label": "Administration territoriale de l'État",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [],
+   "ep": [
+    "préfets",
+    "préfectures",
+    "sous-préfectures",
+    "sous-préfet",
+    "administration déconcentrée",
+    "représentation de l'État",
+    "action préfectorale",
+    "continuité de l'État"
+   ],
+   "ta": [
+    "Relations entre l'État et les collectivités"
+   ],
+   "definition": "Organisation et action de l'État dans les territoires, autour des préfets et des services déconcentrés.",
+   "ts": []
+  },
+  {
+   "code": "TAE02",
+   "label": "Relations entre l'État et les collectivités",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [],
+   "ep": [
+    "collectivités territoriales",
+    "élus locaux",
+    "intercommunalités",
+    "décentralisation",
+    "concertation avec les élus",
+    "accompagnement des collectivités",
+    "ingénierie territoriale",
+    "autonomie des collectivités"
+   ],
+   "ta": [
+    "Administration territoriale de l'État",
+    "Finances locales"
+   ],
+   "definition": "",
+   "ts": [
+    "Finances locales"
+   ]
+  },
+  {
+   "code": "TAE03",
+   "label": "Finances locales",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [
+    "Relations entre l'État et les collectivités"
+   ],
+   "ep": [
+    "contraintes budgétaires des collectivités",
+    "fiscalité locale",
+    "impôts de production",
+    "compensation fiscale",
+    "financement des projets territoriaux"
+   ],
+   "ta": [
+    "Financement de l'industrie"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TAE10",
+   "label": "Dynamiques territoriales",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [],
+   "ep": [
+    "fractures territoriales",
+    "périurbanisation",
+    "modes d'habiter",
+    "choix résidentiels",
+    "système urbain",
+    "grandes villes",
+    "capital spatial",
+    "sentiment d'abandon"
+   ],
+   "ta": [
+    "Petites villes et ruralité"
+   ],
+   "definition": "Évolutions des territoires, de leurs habitants et de leurs écarts : villes, périurbain, rural.",
+   "ts": [
+    "Petites villes et ruralité",
+    "Accès aux services publics",
+    "Foncier et aménagement"
+   ]
+  },
+  {
+   "code": "TAE11",
+   "label": "Petites villes et ruralité",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [
+    "Dynamiques territoriales"
+   ],
+   "ep": [
+    "petites et moyennes villes",
+    "villes d'avenir",
+    "espaces ruraux",
+    "revitalisation",
+    "déclin des centres-villes",
+    "spécialisation des petites villes"
+   ],
+   "ta": [
+    "Accès aux services publics"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TAE12",
+   "label": "Accès aux services publics",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [
+    "Dynamiques territoriales"
+   ],
+   "ep": [
+    "services publics de proximité",
+    "déserts médicaux",
+    "mobilité des services",
+    "accessibilité des services publics",
+    "enseignement supérieur"
+   ],
+   "ta": [
+    "Petites villes et ruralité"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TAE13",
+   "label": "Foncier et aménagement",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [
+    "Dynamiques territoriales"
+   ],
+   "ep": [
+    "foncier",
+    "zéro artificialisation nette",
+    "ZAN",
+    "friches",
+    "préemption foncière",
+    "usage du sol",
+    "spéculation foncière",
+    "planification spatiale"
+   ],
+   "ta": [
+    "Réindustrialisation"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TAE20",
+   "label": "Réindustrialisation",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [],
+   "ep": [
+    "industrie",
+    "désindustrialisation",
+    "souveraineté industrielle",
+    "territoires d'industrie",
+    "France 2030",
+    "politique industrielle",
+    "écosystèmes industriels",
+    "État stratège"
+   ],
+   "ta": [
+    "Foncier et aménagement",
+    "Sécurité économique"
+   ],
+   "definition": "Retour et développement de l'activité industrielle dans les territoires, et politiques qui le soutiennent.",
+   "ts": [
+    "Financement de l'industrie",
+    "Compétences industrielles"
+   ]
+  },
+  {
+   "code": "TAE21",
+   "label": "Financement de l'industrie",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [
+    "Réindustrialisation"
+   ],
+   "ep": [
+    "aides publiques à l'industrie",
+    "Bpifrance",
+    "financement privé",
+    "conditionnalité des aides",
+    "commande publique",
+    "nationalisation",
+    "prédation financière"
+   ],
+   "ta": [
+    "Finances locales"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TAE22",
+   "label": "Compétences industrielles",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [
+    "Réindustrialisation"
+   ],
+   "ep": [
+    "métiers industriels",
+    "pénurie de compétences",
+    "reconversion",
+    "attractivité des métiers",
+    "fierté industrielle"
+   ],
+   "ta": [],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TAE30",
+   "label": "Transition écologique et énergétique",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [],
+   "ep": [
+    "transition énergétique",
+    "éoliennes",
+    "photovoltaïque",
+    "décarbonation",
+    "écologie industrielle",
+    "acceptabilité des projets",
+    "arbitrage entre économie et environnement"
+   ],
+   "ta": [
+    "Pollutions industrielles"
+   ],
+   "definition": "",
+   "ts": [
+    "Pollutions industrielles"
+   ]
+  },
+  {
+   "code": "TAE31",
+   "label": "Pollutions industrielles",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [
+    "Transition écologique et énergétique"
+   ],
+   "ep": [
+    "ICPE",
+    "installations classées",
+    "pollution industrielle",
+    "PFAS",
+    "dépollution",
+    "friches polluées"
+   ],
+   "ta": [
+    "Criminalité environnementale"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TAE32",
+   "label": "Gestion de l'eau",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [],
+   "ep": [
+    "ressource en eau",
+    "crise de l'eau",
+    "pénurie d'eau",
+    "politique de l'eau",
+    "tours d'eau",
+    "dessalement"
+   ],
+   "ta": [
+    "Outre-mer et insularité",
+    "Risques naturels et climatiques"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TAE33",
+   "label": "Outre-mer et insularité",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [],
+   "ep": [
+    "insularité",
+    "outre-mer",
+    "territoires ultramarins",
+    "Mayotte"
+   ],
+   "ta": [
+    "Gestion de l'eau"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TAE34",
+   "label": "Résilience territoriale",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [],
+   "ep": [
+    "plans de résilience",
+    "vulnérabilités territoriales",
+    "territoires de montagne",
+    "Alpes",
+    "gouvernance de la résilience"
+   ],
+   "ta": [
+    "Risques naturels et climatiques",
+    "Gestion de crise"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TAE35",
+   "label": "Monde agricole",
+   "domaine": "Territoires et administration de l'État",
+   "tg": [],
+   "ep": [
+    "agriculteurs",
+    "épandage",
+    "suicide des agriculteurs",
+    "tensions entre agriculteurs et associations"
+   ],
+   "ta": [
+    "Transition écologique et énergétique"
+   ],
+   "definition": "",
+   "ts": []
   }
  ],
  "rattachements": [
@@ -11490,6 +11825,1032 @@
    "n": "N1910",
    "p": "PUB143",
    "d": "SNR02",
+   "s": ""
+  },
+  {
+   "n": "N0263",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0264",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0265",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0266",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0267",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0268",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0269",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0270",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0271",
+   "p": "PUB010",
+   "d": "SCG10",
+   "s": "TAE34"
+  },
+  {
+   "n": "N0272",
+   "p": "PUB010",
+   "d": "SCG10",
+   "s": "TAE34"
+  },
+  {
+   "n": "N0273",
+   "p": "PUB010",
+   "d": "TAE13",
+   "s": ""
+  },
+  {
+   "n": "N0274",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0275",
+   "p": "PUB010",
+   "d": "SCG01",
+   "s": "TAE34"
+  },
+  {
+   "n": "N0276",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0277",
+   "p": "PUB010",
+   "d": "TAE02",
+   "s": ""
+  },
+  {
+   "n": "N0278",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0279",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0280",
+   "p": "PUB010",
+   "d": "SCG10",
+   "s": "TAE34"
+  },
+  {
+   "n": "N0281",
+   "p": "PUB010",
+   "d": "TAE13",
+   "s": ""
+  },
+  {
+   "n": "N0282",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0283",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0284",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0285",
+   "p": "PUB010",
+   "d": "TAE01",
+   "s": "TAE34"
+  },
+  {
+   "n": "N0286",
+   "p": "PUB010",
+   "d": "TAE34",
+   "s": ""
+  },
+  {
+   "n": "N0287",
+   "p": "PUB010",
+   "d": "TAE01",
+   "s": "TAE34"
+  },
+  {
+   "n": "N0288",
+   "p": "PUB010",
+   "d": "SCG12",
+   "s": "TAE34"
+  },
+  {
+   "n": "N0289",
+   "p": "PUB010",
+   "d": "TAE02",
+   "s": ""
+  },
+  {
+   "n": "N0290",
+   "p": "PUB010",
+   "d": "SCG12",
+   "s": "TAE34"
+  },
+  {
+   "n": "N0291",
+   "p": "PUB010",
+   "d": "TAE01",
+   "s": "SCG12"
+  },
+  {
+   "n": "N0308",
+   "p": "PUB010",
+   "d": "SCG12",
+   "s": "TAE34"
+  },
+  {
+   "n": "N0309",
+   "p": "PUB010",
+   "d": "SCG10",
+   "s": "TAE34"
+  },
+  {
+   "n": "N0579",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0580",
+   "p": "PUB022",
+   "d": "TAE01",
+   "s": "TAE32"
+  },
+  {
+   "n": "N0581",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": "TAE33"
+  },
+  {
+   "n": "N0582",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": "TAE33"
+  },
+  {
+   "n": "N0583",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": "SCG10"
+  },
+  {
+   "n": "N0584",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0585",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0586",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0587",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0588",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0589",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": "SCG01"
+  },
+  {
+   "n": "N0590",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0591",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0592",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0593",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0594",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0595",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0596",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N0597",
+   "p": "PUB022",
+   "d": "TAE32",
+   "s": ""
+  },
+  {
+   "n": "N2062",
+   "p": "PUB146",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N2063",
+   "p": "PUB146",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N2064",
+   "p": "PUB146",
+   "d": "TAE10",
+   "s": ""
+  },
+  {
+   "n": "N2065",
+   "p": "PUB146",
+   "d": "TAE10",
+   "s": ""
+  },
+  {
+   "n": "N2066",
+   "p": "PUB146",
+   "d": "TAE10",
+   "s": ""
+  },
+  {
+   "n": "N2067",
+   "p": "PUB146",
+   "d": "TAE10",
+   "s": ""
+  },
+  {
+   "n": "N2068",
+   "p": "PUB146",
+   "d": "TAE11",
+   "s": "TAE10"
+  },
+  {
+   "n": "N0277",
+   "p": "PUB146",
+   "d": "TAE02",
+   "s": ""
+  },
+  {
+   "n": "N2071",
+   "p": "PUB146",
+   "d": "TAE02",
+   "s": ""
+  },
+  {
+   "n": "N2072",
+   "p": "PUB146",
+   "d": "TAE10",
+   "s": ""
+  },
+  {
+   "n": "N2073",
+   "p": "PUB146",
+   "d": "TAE11",
+   "s": ""
+  },
+  {
+   "n": "N2074",
+   "p": "PUB146",
+   "d": "TAE11",
+   "s": ""
+  },
+  {
+   "n": "N2075",
+   "p": "PUB146",
+   "d": "TAE11",
+   "s": ""
+  },
+  {
+   "n": "N2076",
+   "p": "PUB146",
+   "d": "TAE11",
+   "s": ""
+  },
+  {
+   "n": "N2077",
+   "p": "PUB146",
+   "d": "TAE11",
+   "s": ""
+  },
+  {
+   "n": "N2078",
+   "p": "PUB146",
+   "d": "TAE12",
+   "s": ""
+  },
+  {
+   "n": "N2079",
+   "p": "PUB146",
+   "d": "TAE12",
+   "s": ""
+  },
+  {
+   "n": "N2080",
+   "p": "PUB146",
+   "d": "TAE12",
+   "s": ""
+  },
+  {
+   "n": "N2081",
+   "p": "PUB146",
+   "d": "TAE11",
+   "s": ""
+  },
+  {
+   "n": "N2082",
+   "p": "PUB146",
+   "d": "TAE10",
+   "s": ""
+  },
+  {
+   "n": "N2083",
+   "p": "PUB146",
+   "d": "TAE12",
+   "s": ""
+  },
+  {
+   "n": "N2096",
+   "p": "PUB146",
+   "d": "TAE10",
+   "s": ""
+  },
+  {
+   "n": "N2097",
+   "p": "PUB146",
+   "d": "TAE11",
+   "s": ""
+  },
+  {
+   "n": "N2098",
+   "p": "PUB146",
+   "d": "TAE10",
+   "s": ""
+  },
+  {
+   "n": "N2099",
+   "p": "PUB146",
+   "d": "TAE10",
+   "s": ""
+  },
+  {
+   "n": "N2100",
+   "p": "PUB146",
+   "d": "TAE11",
+   "s": ""
+  },
+  {
+   "n": "N2104",
+   "p": "PUB147",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N2105",
+   "p": "PUB147",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N2106",
+   "p": "PUB147",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N2107",
+   "p": "PUB147",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N2108",
+   "p": "PUB147",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N2109",
+   "p": "PUB147",
+   "d": "TAE10",
+   "s": ""
+  },
+  {
+   "n": "N2110",
+   "p": "PUB147",
+   "d": "TAE30",
+   "s": ""
+  },
+  {
+   "n": "N2111",
+   "p": "PUB147",
+   "d": "TAE02",
+   "s": ""
+  },
+  {
+   "n": "N2112",
+   "p": "PUB147",
+   "d": "TAE02",
+   "s": ""
+  },
+  {
+   "n": "N2113",
+   "p": "PUB147",
+   "d": "TAE03",
+   "s": ""
+  },
+  {
+   "n": "N2114",
+   "p": "PUB147",
+   "d": "TAE03",
+   "s": ""
+  },
+  {
+   "n": "N2115",
+   "p": "PUB147",
+   "d": "TAE11",
+   "s": ""
+  },
+  {
+   "n": "N2097",
+   "p": "PUB147",
+   "d": "TAE11",
+   "s": ""
+  },
+  {
+   "n": "N2116",
+   "p": "PUB147",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2117",
+   "p": "PUB147",
+   "d": "TAE30",
+   "s": ""
+  },
+  {
+   "n": "N2118",
+   "p": "PUB147",
+   "d": "TAE30",
+   "s": ""
+  },
+  {
+   "n": "N2119",
+   "p": "PUB147",
+   "d": "TAE30",
+   "s": ""
+  },
+  {
+   "n": "N2120",
+   "p": "PUB147",
+   "d": "COT30",
+   "s": "TAE01"
+  },
+  {
+   "n": "N2121",
+   "p": "PUB147",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N2122",
+   "p": "PUB147",
+   "d": "TAE30",
+   "s": ""
+  },
+  {
+   "n": "N2123",
+   "p": "PUB147",
+   "d": "TAE31",
+   "s": "TAE01"
+  },
+  {
+   "n": "N2124",
+   "p": "PUB147",
+   "d": "SCG10",
+   "s": ""
+  },
+  {
+   "n": "N2125",
+   "p": "PUB147",
+   "d": "TAE31",
+   "s": ""
+  },
+  {
+   "n": "N2126",
+   "p": "PUB147",
+   "d": "TAE31",
+   "s": ""
+  },
+  {
+   "n": "N2127",
+   "p": "PUB147",
+   "d": "TAE35",
+   "s": ""
+  },
+  {
+   "n": "N2128",
+   "p": "PUB147",
+   "d": "SCG01",
+   "s": ""
+  },
+  {
+   "n": "N2129",
+   "p": "PUB147",
+   "d": "DSI30",
+   "s": "TAE01"
+  },
+  {
+   "n": "N2130",
+   "p": "PUB147",
+   "d": "TAE35",
+   "s": ""
+  },
+  {
+   "n": "N2131",
+   "p": "PUB147",
+   "d": "TAE35",
+   "s": ""
+  },
+  {
+   "n": "N2134",
+   "p": "PUB147",
+   "d": "SPO23",
+   "s": "TAE01"
+  },
+  {
+   "n": "N0466",
+   "p": "PUB147",
+   "d": "SPO23",
+   "s": "TAE01"
+  },
+  {
+   "n": "N2137",
+   "p": "PUB147",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N2154",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2155",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2156",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2157",
+   "p": "PUB148",
+   "d": "TAE13",
+   "s": ""
+  },
+  {
+   "n": "N2158",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2116",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2159",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": "SNR02"
+  },
+  {
+   "n": "N2160",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2161",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2104",
+   "p": "PUB148",
+   "d": "TAE01",
+   "s": "TAE20"
+  },
+  {
+   "n": "N2162",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2163",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2164",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2165",
+   "p": "PUB148",
+   "d": "TAE22",
+   "s": ""
+  },
+  {
+   "n": "N2166",
+   "p": "PUB148",
+   "d": "TAE22",
+   "s": ""
+  },
+  {
+   "n": "N2167",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2168",
+   "p": "PUB148",
+   "d": "TAE13",
+   "s": "TAE20"
+  },
+  {
+   "n": "N2169",
+   "p": "PUB148",
+   "d": "TAE13",
+   "s": ""
+  },
+  {
+   "n": "N2170",
+   "p": "PUB148",
+   "d": "TAE13",
+   "s": ""
+  },
+  {
+   "n": "N2171",
+   "p": "PUB148",
+   "d": "TAE13",
+   "s": "TAE20"
+  },
+  {
+   "n": "N2172",
+   "p": "PUB148",
+   "d": "TAE13",
+   "s": "TAE20"
+  },
+  {
+   "n": "N2173",
+   "p": "PUB148",
+   "d": "TAE31",
+   "s": "TAE13"
+  },
+  {
+   "n": "N2174",
+   "p": "PUB148",
+   "d": "TAE13",
+   "s": ""
+  },
+  {
+   "n": "N2175",
+   "p": "PUB148",
+   "d": "TAE13",
+   "s": ""
+  },
+  {
+   "n": "N2176",
+   "p": "PUB148",
+   "d": "TAE13",
+   "s": ""
+  },
+  {
+   "n": "N2177",
+   "p": "PUB148",
+   "d": "TAE13",
+   "s": "TAE20"
+  },
+  {
+   "n": "N2178",
+   "p": "PUB148",
+   "d": "TAE30",
+   "s": "TAE20"
+  },
+  {
+   "n": "N2179",
+   "p": "PUB148",
+   "d": "TAE22",
+   "s": ""
+  },
+  {
+   "n": "N2180",
+   "p": "PUB148",
+   "d": "TAE22",
+   "s": ""
+  },
+  {
+   "n": "N2181",
+   "p": "PUB148",
+   "d": "TAE22",
+   "s": ""
+  },
+  {
+   "n": "N2182",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2183",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2110",
+   "p": "PUB148",
+   "d": "TAE30",
+   "s": ""
+  },
+  {
+   "n": "N2184",
+   "p": "PUB148",
+   "d": "TAE12",
+   "s": "TAE02"
+  },
+  {
+   "n": "N2185",
+   "p": "PUB148",
+   "d": "TAE03",
+   "s": ""
+  },
+  {
+   "n": "N2186",
+   "p": "PUB148",
+   "d": "TAE03",
+   "s": ""
+  },
+  {
+   "n": "N2187",
+   "p": "PUB148",
+   "d": "TAE03",
+   "s": ""
+  },
+  {
+   "n": "N2114",
+   "p": "PUB148",
+   "d": "TAE03",
+   "s": ""
+  },
+  {
+   "n": "N2188",
+   "p": "PUB148",
+   "d": "TAE21",
+   "s": ""
+  },
+  {
+   "n": "N2189",
+   "p": "PUB148",
+   "d": "TAE21",
+   "s": ""
+  },
+  {
+   "n": "N2190",
+   "p": "PUB148",
+   "d": "TAE21",
+   "s": ""
+  },
+  {
+   "n": "N2191",
+   "p": "PUB148",
+   "d": "TAE21",
+   "s": ""
+  },
+  {
+   "n": "N2192",
+   "p": "PUB148",
+   "d": "TAE21",
+   "s": ""
+  },
+  {
+   "n": "N2193",
+   "p": "PUB148",
+   "d": "TAE21",
+   "s": ""
+  },
+  {
+   "n": "N2194",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2195",
+   "p": "PUB148",
+   "d": "TAE30",
+   "s": "TAE20"
+  },
+  {
+   "n": "N0292",
+   "p": "PUB010",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N0293",
+   "p": "PUB010",
+   "d": "TAE02",
+   "s": ""
+  },
+  {
+   "n": "N0573",
+   "p": "PUB022",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N0574",
+   "p": "PUB022",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N2069",
+   "p": "PUB146",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N2070",
+   "p": "PUB146",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N0293",
+   "p": "PUB146",
+   "d": "TAE02",
+   "s": ""
+  },
+  {
+   "n": "N2095",
+   "p": "PUB146",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N0292",
+   "p": "PUB147",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N2069",
+   "p": "PUB147",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N0293",
+   "p": "PUB147",
+   "d": "TAE02",
+   "s": ""
+  },
+  {
+   "n": "N2102",
+   "p": "PUB147",
+   "d": "TAE02",
+   "s": ""
+  },
+  {
+   "n": "N2103",
+   "p": "PUB147",
+   "d": "TAE01",
+   "s": ""
+  },
+  {
+   "n": "N0293",
+   "p": "PUB148",
+   "d": "TAE02",
+   "s": ""
+  },
+  {
+   "n": "N2149",
+   "p": "PUB148",
+   "d": "TAE02",
+   "s": ""
+  },
+  {
+   "n": "N2150",
+   "p": "PUB148",
+   "d": "TAE20",
+   "s": ""
+  },
+  {
+   "n": "N2151",
+   "p": "PUB148",
+   "d": "TAE20",
    "s": ""
   }
  ]
