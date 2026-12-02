@@ -137,7 +137,7 @@
    ],
    "ta": [
     "Cyberviolences sexuelles",
-    "Cybercriminalité (autre domaine)"
+    "Cybercriminalité"
    ],
    "definition": "Images ou vidéos représentant des abus sexuels sur mineurs, y compris générées par IA.",
    "ts": []
@@ -930,7 +930,7 @@
     "vente en ligne"
    ],
    "ta": [
-    "Cybercriminalité (autre domaine)"
+    "Cybercriminalité"
    ],
    "definition": "",
    "ts": []
@@ -1451,6 +1451,354 @@
    ],
    "ta": [
     "Exploitation par le travail"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB01",
+   "label": "Cybercriminalité",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [],
+   "ep": [
+    "cybercrime",
+    "criminalité numérique",
+    "délinquance numérique",
+    "cyberdélinquance"
+   ],
+   "ta": [
+    "Cybersécurité",
+    "Marchés de drogues en ligne"
+   ],
+   "definition": "Infractions commises au moyen des réseaux et systèmes numériques, ou dirigées contre eux. Pour la protection des systèmes, voir Cybersécurité.",
+   "ts": [
+    "Cyberattaques",
+    "Hacktivisme",
+    "Fraudes en ligne",
+    "Économie du cybercrime",
+    "Usages criminels de l'IA",
+    "Anonymisation et cryptomonnaies",
+    "Logiciels espions",
+    "Atteintes en ligne contre les personnes",
+    "Lutte contre la cybercriminalité"
+   ]
+  },
+  {
+   "code": "CYB02",
+   "label": "Cyberattaques",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cybercriminalité"
+   ],
+   "ep": [
+    "attaques informatiques",
+    "piratage",
+    "intrusions informatiques",
+    "hacking",
+    "compromission informatique"
+   ],
+   "ta": [
+    "Cybersécurité"
+   ],
+   "definition": "",
+   "ts": [
+    "Rançongiciels",
+    "Vol de données",
+    "Déni de service",
+    "Attaques contre les infrastructures critiques"
+   ]
+  },
+  {
+   "code": "CYB03",
+   "label": "Rançongiciels",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cyberattaques"
+   ],
+   "ep": [
+    "ransomware",
+    "ransomware-as-a-service",
+    "RaaS",
+    "extorsion numérique"
+   ],
+   "ta": [
+    "Vol de données"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB04",
+   "label": "Vol de données",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cyberattaques"
+   ],
+   "ep": [
+    "fuite de données",
+    "revente de données",
+    "données volées",
+    "infostealers",
+    "logiciels voleurs d'informations"
+   ],
+   "ta": [
+    "Rançongiciels"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB05",
+   "label": "Déni de service",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cyberattaques"
+   ],
+   "ep": [
+    "DDoS",
+    "attaque par déni de service",
+    "indisponibilité des services numériques"
+   ],
+   "ta": [],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB06",
+   "label": "Attaques contre les infrastructures critiques",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cyberattaques"
+   ],
+   "ep": [
+    "infrastructures critiques",
+    "chaîne d'approvisionnement",
+    "menaces hybrides",
+    "cyberattaques contre l'État"
+   ],
+   "ta": [
+    "Cybersécurité"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB07",
+   "label": "Hacktivisme",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cybercriminalité"
+   ],
+   "ep": [
+    "hacktivistes",
+    "cyberattaques à motivation politique"
+   ],
+   "ta": [
+    "Ingérences numériques étrangères (autre domaine)"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB08",
+   "label": "Fraudes en ligne",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cybercriminalité"
+   ],
+   "ep": [
+    "escroqueries en ligne",
+    "arnaques",
+    "hameçonnage",
+    "phishing",
+    "fraude aux moyens de paiement",
+    "usurpation d'identité",
+    "fraude aux cartes SIM"
+   ],
+   "ta": [
+    "Économie du cybercrime"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB09",
+   "label": "Économie du cybercrime",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cybercriminalité"
+   ],
+   "ep": [
+    "cybercriminalité en tant que service",
+    "crime-as-a-service",
+    "CaaS",
+    "industrialisation du cybercrime",
+    "groupes cybercriminels",
+    "alliances de hackers"
+   ],
+   "ta": [
+    "Organisation des groupes criminels"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB10",
+   "label": "Usages criminels de l'IA",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cybercriminalité"
+   ],
+   "ep": [
+    "IA malveillante",
+    "IA au service de la cybercriminalité",
+    "IA agentique",
+    "automatisation des cyberattaques",
+    "IA générative criminelle"
+   ],
+   "ta": [
+    "Fraudes en ligne"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB11",
+   "label": "Anonymisation et cryptomonnaies",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cybercriminalité"
+   ],
+   "ep": [
+    "chiffrement",
+    "cryptomonnaies",
+    "cryptoactifs",
+    "anonymat en ligne",
+    "proxies",
+    "services anonymisés",
+    "chain-hopping"
+   ],
+   "ta": [
+    "Blanchiment et avoirs criminels",
+    "Marchés de drogues en ligne"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB12",
+   "label": "Logiciels espions",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cybercriminalité"
+   ],
+   "ep": [
+    "stalkerwares",
+    "spywares",
+    "logiciels de surveillance"
+   ],
+   "ta": [
+    "Cyberviolences sexuelles"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB13",
+   "label": "Atteintes en ligne contre les personnes",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cybercriminalité"
+   ],
+   "ep": [
+    "cyberharcèlement",
+    "menaces en ligne",
+    "atteintes cyber",
+    "cyberviolences"
+   ],
+   "ta": [
+    "Cyberviolences sexuelles"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB20",
+   "label": "Lutte contre la cybercriminalité",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cybercriminalité"
+   ],
+   "ep": [
+    "enquêtes cyber",
+    "accès légal aux données",
+    "coopération internationale contre la cybercriminalité",
+    "démantèlement",
+    "PHAROS",
+    "OFAC",
+    "COMCYBER"
+   ],
+   "ta": [
+    "Cybersécurité"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB21",
+   "label": "Cybersécurité",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [],
+   "ep": [
+    "sécurité informatique",
+    "sécurité des systèmes d'information",
+    "protection numérique",
+    "prévention des cyberattaques",
+    "cyberdéfense"
+   ],
+   "ta": [
+    "Cybercriminalité"
+   ],
+   "definition": "Protection des systèmes, des données et des services numériques contre les attaques.",
+   "ts": [
+    "Compétences et formation cyber",
+    "Dépendance technologique et cybersécurité"
+   ]
+  },
+  {
+   "code": "CYB22",
+   "label": "Compétences et formation cyber",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cybersécurité"
+   ],
+   "ep": [
+    "formation aux risques cyber",
+    "sensibilisation au risque cyber",
+    "pénurie d'experts cyber",
+    "erreurs humaines"
+   ],
+   "ta": [],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "CYB23",
+   "label": "Dépendance technologique et cybersécurité",
+   "domaine": "Cybercriminalité et cybersécurité",
+   "tg": [
+    "Cybersécurité"
+   ],
+   "ep": [
+    "dépendance aux technologies étrangères",
+    "extraterritorialité",
+    "solutions qualifiées",
+    "technologies de cybersécurité",
+    "cryptographie post-quantique",
+    "informatique quantique"
+   ],
+   "ta": [
+    "Souveraineté numérique (autre domaine)"
    ],
    "definition": "",
    "ts": []
@@ -3771,19 +4119,19 @@
    "n": "N0182",
    "p": "PUB007",
    "d": "COT01",
-   "s": ""
+   "s": "CYB01"
   },
   {
    "n": "N0937",
    "p": "PUB057",
    "d": "COT07",
-   "s": ""
+   "s": "CYB11"
   },
   {
    "n": "N0969",
    "p": "PUB057",
    "d": "COT07",
-   "s": ""
+   "s": "CYB11"
   },
   {
    "n": "N1007",
@@ -4809,6 +5157,492 @@
    "n": "N1498",
    "p": "PUB150",
    "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N0020",
+   "p": "PUB002",
+   "d": "CYB13",
+   "s": ""
+  },
+  {
+   "n": "N0041",
+   "p": "PUB002",
+   "d": "CYB20",
+   "s": ""
+  },
+  {
+   "n": "N0042",
+   "p": "PUB002",
+   "d": "CYB20",
+   "s": ""
+  },
+  {
+   "n": "N0043",
+   "p": "PUB002",
+   "d": "CYB22",
+   "s": ""
+  },
+  {
+   "n": "N0089",
+   "p": "PUB006",
+   "d": "CYB02",
+   "s": ""
+  },
+  {
+   "n": "N0090",
+   "p": "PUB006",
+   "d": "CYB02",
+   "s": ""
+  },
+  {
+   "n": "N0091",
+   "p": "PUB006",
+   "d": "CYB06",
+   "s": ""
+  },
+  {
+   "n": "N0092",
+   "p": "PUB006",
+   "d": "CYB06",
+   "s": ""
+  },
+  {
+   "n": "N0093",
+   "p": "PUB006",
+   "d": "CYB12",
+   "s": "CYB13"
+  },
+  {
+   "n": "N0094",
+   "p": "PUB006",
+   "d": "CYB09",
+   "s": ""
+  },
+  {
+   "n": "N0095",
+   "p": "PUB006",
+   "d": "CYB09",
+   "s": ""
+  },
+  {
+   "n": "N0096",
+   "p": "PUB006",
+   "d": "CYB10",
+   "s": ""
+  },
+  {
+   "n": "N0097",
+   "p": "PUB006",
+   "d": "CYB07",
+   "s": ""
+  },
+  {
+   "n": "N0098",
+   "p": "PUB006",
+   "d": "CYB07",
+   "s": ""
+  },
+  {
+   "n": "N0099",
+   "p": "PUB006",
+   "d": "CYB05",
+   "s": ""
+  },
+  {
+   "n": "N0100",
+   "p": "PUB006",
+   "d": "CYB03",
+   "s": ""
+  },
+  {
+   "n": "N0101",
+   "p": "PUB006",
+   "d": "CYB04",
+   "s": ""
+  },
+  {
+   "n": "N0102",
+   "p": "PUB006",
+   "d": "CYB06",
+   "s": ""
+  },
+  {
+   "n": "N0103",
+   "p": "PUB006",
+   "d": "CYB20",
+   "s": ""
+  },
+  {
+   "n": "N0105",
+   "p": "PUB006",
+   "d": "CYB10",
+   "s": ""
+  },
+  {
+   "n": "N0106",
+   "p": "PUB006",
+   "d": "CYB23",
+   "s": ""
+  },
+  {
+   "n": "N0107",
+   "p": "PUB006",
+   "d": "CYB12",
+   "s": ""
+  },
+  {
+   "n": "N0118",
+   "p": "PUB006",
+   "d": "CYB23",
+   "s": ""
+  },
+  {
+   "n": "N0119",
+   "p": "PUB006",
+   "d": "CYB10",
+   "s": ""
+  },
+  {
+   "n": "N0173",
+   "p": "PUB007",
+   "d": "CYB23",
+   "s": ""
+  },
+  {
+   "n": "N0194",
+   "p": "PUB007",
+   "d": "CYB23",
+   "s": ""
+  },
+  {
+   "n": "N0883",
+   "p": "PUB051",
+   "d": "CYB06",
+   "s": ""
+  },
+  {
+   "n": "N0925",
+   "p": "PUB057",
+   "d": "CYB02",
+   "s": ""
+  },
+  {
+   "n": "N0926",
+   "p": "PUB057",
+   "d": "CYB10",
+   "s": ""
+  },
+  {
+   "n": "N0927",
+   "p": "PUB057",
+   "d": "CYB20",
+   "s": ""
+  },
+  {
+   "n": "N0928",
+   "p": "PUB057",
+   "d": "CYB11",
+   "s": ""
+  },
+  {
+   "n": "N0929",
+   "p": "PUB057",
+   "d": "CYB20",
+   "s": ""
+  },
+  {
+   "n": "N0930",
+   "p": "PUB057",
+   "d": "CYB20",
+   "s": ""
+  },
+  {
+   "n": "N0935",
+   "p": "PUB057",
+   "d": "CYB11",
+   "s": ""
+  },
+  {
+   "n": "N0936",
+   "p": "PUB057",
+   "d": "CYB11",
+   "s": ""
+  },
+  {
+   "n": "N0938",
+   "p": "PUB057",
+   "d": "CYB10",
+   "s": ""
+  },
+  {
+   "n": "N0939",
+   "p": "PUB057",
+   "d": "CYB08",
+   "s": ""
+  },
+  {
+   "n": "N0940",
+   "p": "PUB057",
+   "d": "CYB08",
+   "s": ""
+  },
+  {
+   "n": "N0941",
+   "p": "PUB057",
+   "d": "CYB09",
+   "s": ""
+  },
+  {
+   "n": "N0942",
+   "p": "PUB057",
+   "d": "CYB08",
+   "s": ""
+  },
+  {
+   "n": "N0943",
+   "p": "PUB057",
+   "d": "CYB10",
+   "s": ""
+  },
+  {
+   "n": "N0944",
+   "p": "PUB057",
+   "d": "CYB10",
+   "s": ""
+  },
+  {
+   "n": "N0945",
+   "p": "PUB057",
+   "d": "CYB08",
+   "s": ""
+  },
+  {
+   "n": "N0946",
+   "p": "PUB057",
+   "d": "CYB08",
+   "s": ""
+  },
+  {
+   "n": "N0947",
+   "p": "PUB057",
+   "d": "CYB03",
+   "s": ""
+  },
+  {
+   "n": "N0948",
+   "p": "PUB057",
+   "d": "CYB03",
+   "s": ""
+  },
+  {
+   "n": "N0949",
+   "p": "PUB057",
+   "d": "CYB03",
+   "s": ""
+  },
+  {
+   "n": "N0950",
+   "p": "PUB057",
+   "d": "CYB03",
+   "s": ""
+  },
+  {
+   "n": "N0951",
+   "p": "PUB057",
+   "d": "CYB09",
+   "s": "CYB07"
+  },
+  {
+   "n": "N0952",
+   "p": "PUB057",
+   "d": "CYB03",
+   "s": ""
+  },
+  {
+   "n": "N0953",
+   "p": "PUB057",
+   "d": "CYB09",
+   "s": ""
+  },
+  {
+   "n": "N0954",
+   "p": "PUB057",
+   "d": "CYB04",
+   "s": ""
+  },
+  {
+   "n": "N0955",
+   "p": "PUB057",
+   "d": "CYB05",
+   "s": ""
+  },
+  {
+   "n": "N0962",
+   "p": "PUB057",
+   "d": "CYB10",
+   "s": ""
+  },
+  {
+   "n": "N0963",
+   "p": "PUB057",
+   "d": "CYB10",
+   "s": ""
+  },
+  {
+   "n": "N0964",
+   "p": "PUB057",
+   "d": "CYB08",
+   "s": ""
+  },
+  {
+   "n": "N0965",
+   "p": "PUB057",
+   "d": "CYB08",
+   "s": ""
+  },
+  {
+   "n": "N0966",
+   "p": "PUB057",
+   "d": "CYB11",
+   "s": ""
+  },
+  {
+   "n": "N0968",
+   "p": "PUB057",
+   "d": "CYB20",
+   "s": "DRN24"
+  },
+  {
+   "n": "N1005",
+   "p": "PUB052",
+   "d": "CYB20",
+   "s": ""
+  },
+  {
+   "n": "N1257",
+   "p": "PUB112",
+   "d": "CYB08",
+   "s": ""
+  },
+  {
+   "n": "N1611",
+   "p": "PUB133",
+   "d": "CYB04",
+   "s": ""
+  },
+  {
+   "n": "N1612",
+   "p": "PUB133",
+   "d": "CYB22",
+   "s": ""
+  },
+  {
+   "n": "N1613",
+   "p": "PUB133",
+   "d": "CYB21",
+   "s": ""
+  },
+  {
+   "n": "N1614",
+   "p": "PUB133",
+   "d": "CYB21",
+   "s": ""
+  },
+  {
+   "n": "N1615",
+   "p": "PUB133",
+   "d": "CYB21",
+   "s": ""
+  },
+  {
+   "n": "N1616",
+   "p": "PUB133",
+   "d": "CYB22",
+   "s": ""
+  },
+  {
+   "n": "N1617",
+   "p": "PUB133",
+   "d": "CYB21",
+   "s": ""
+  },
+  {
+   "n": "N1618",
+   "p": "PUB133",
+   "d": "CYB21",
+   "s": ""
+  },
+  {
+   "n": "N1619",
+   "p": "PUB133",
+   "d": "CYB04",
+   "s": ""
+  },
+  {
+   "n": "N1620",
+   "p": "PUB133",
+   "d": "CYB02",
+   "s": ""
+  },
+  {
+   "n": "N1621",
+   "p": "PUB133",
+   "d": "CYB06",
+   "s": ""
+  },
+  {
+   "n": "N1622",
+   "p": "PUB133",
+   "d": "CYB02",
+   "s": ""
+  },
+  {
+   "n": "N1623",
+   "p": "PUB133",
+   "d": "CYB23",
+   "s": ""
+  },
+  {
+   "n": "N1624",
+   "p": "PUB133",
+   "d": "CYB23",
+   "s": ""
+  },
+  {
+   "n": "N1625",
+   "p": "PUB133",
+   "d": "CYB23",
+   "s": ""
+  },
+  {
+   "n": "N1626",
+   "p": "PUB133",
+   "d": "CYB22",
+   "s": ""
+  },
+  {
+   "n": "N1627",
+   "p": "PUB133",
+   "d": "CYB22",
+   "s": ""
+  },
+  {
+   "n": "N1628",
+   "p": "PUB133",
+   "d": "CYB21",
+   "s": ""
+  },
+  {
+   "n": "N0096",
+   "p": "PUB141",
+   "d": "CYB10",
+   "s": ""
+  },
+  {
+   "n": "N2212",
+   "p": "PUB149",
+   "d": "CYB10",
    "s": ""
   }
  ]
