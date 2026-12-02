@@ -1048,7 +1048,7 @@
    ],
    "ta": [
     "Médicaments détournés",
-    "Criminalité environnementale (autre domaine)"
+    "Criminalité environnementale"
    ],
    "definition": "",
    "ts": []
@@ -1315,7 +1315,7 @@
     "trafic d'ivoire"
    ],
    "ta": [
-    "Criminalité environnementale (autre domaine)"
+    "Criminalité environnementale"
    ],
    "definition": "",
    "ts": []
@@ -2891,6 +2891,265 @@
     "agents de sécurité"
    ],
    "ta": [],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "SCG01",
+   "label": "Gestion de crise",
+   "domaine": "Sécurité civile et gestion de crise",
+   "tg": [],
+   "ep": [
+    "crises",
+    "anticipation des crises",
+    "coordination de crise",
+    "information de crise",
+    "culture du risque",
+    "résilience"
+   ],
+   "ta": [
+    "Risques naturels et climatiques",
+    "Crises sanitaires"
+   ],
+   "definition": "Anticipation, coordination et conduite de la réponse publique aux crises, et enseignements qui en sont tirés.",
+   "ts": [
+    "Retours d'expérience et exercices",
+    "Crises sanitaires",
+    "Décision en situation de crise"
+   ]
+  },
+  {
+   "code": "SCG02",
+   "label": "Retours d'expérience et exercices",
+   "domaine": "Sécurité civile et gestion de crise",
+   "tg": [
+    "Gestion de crise"
+   ],
+   "ep": [
+    "RETEX",
+    "retour d'expérience",
+    "exercices de crise",
+    "débriefing",
+    "formations interdisciplinaires",
+    "transmission des savoirs"
+   ],
+   "ta": [
+    "Décision en situation de crise"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "SCG03",
+   "label": "Crises sanitaires",
+   "domaine": "Sécurité civile et gestion de crise",
+   "tg": [
+    "Gestion de crise"
+   ],
+   "ep": [
+    "pandémies",
+    "épidémies",
+    "One Health",
+    "santé-environnement",
+    "autonomie sanitaire",
+    "prévention en santé",
+    "système de santé"
+   ],
+   "ta": [
+    "Gestion de crise"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "SCG10",
+   "label": "Risques naturels et climatiques",
+   "domaine": "Sécurité civile et gestion de crise",
+   "tg": [],
+   "ep": [
+    "catastrophes naturelles",
+    "changement climatique",
+    "événements climatiques extrêmes",
+    "inondations",
+    "sécheresse",
+    "retrait-gonflement des argiles"
+   ],
+   "ta": [
+    "Gestion de crise"
+   ],
+   "definition": "Aléas naturels et effets du changement climatique, et leurs conséquences pour les populations et les territoires.",
+   "ts": [
+    "Assurance des catastrophes naturelles",
+    "Prévention des risques naturels",
+    "Feux de forêt"
+   ]
+  },
+  {
+   "code": "SCG11",
+   "label": "Assurance des catastrophes naturelles",
+   "domaine": "Sécurité civile et gestion de crise",
+   "tg": [
+    "Risques naturels et climatiques"
+   ],
+   "ep": [
+    "Cat-Nat",
+    "régime Cat-Nat",
+    "Caisse centrale de réassurance",
+    "CCR",
+    "assurabilité",
+    "surprime",
+    "indemnisation"
+   ],
+   "ta": [
+    "Prévention des risques naturels"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "SCG12",
+   "label": "Prévention des risques naturels",
+   "domaine": "Sécurité civile et gestion de crise",
+   "tg": [
+    "Risques naturels et climatiques"
+   ],
+   "ep": [
+    "plans de prévention des risques",
+    "PPR",
+    "reconstruction",
+    "résilience du bâti",
+    "mieux reconstruire"
+   ],
+   "ta": [
+    "Assurance des catastrophes naturelles"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "SCG13",
+   "label": "Feux de forêt",
+   "domaine": "Sécurité civile et gestion de crise",
+   "tg": [
+    "Risques naturels et climatiques"
+   ],
+   "ep": [
+    "incendies de forêt",
+    "feux de végétation",
+    "feux extrêmes",
+    "risque incendie",
+    "base Prométhée"
+   ],
+   "ta": [
+    "Primo-intervenants"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "SCG20",
+   "label": "Primo-intervenants",
+   "domaine": "Sécurité civile et gestion de crise",
+   "tg": [],
+   "ep": [
+    "sapeurs-pompiers",
+    "pompiers",
+    "secours",
+    "intervenants de première ligne",
+    "forces engagées"
+   ],
+   "ta": [
+    "Gestion de crise"
+   ],
+   "definition": "Personnels engagés en premier sur le terrain lors des crises et catastrophes : pompiers, gendarmes, policiers, secouristes.",
+   "ts": [
+    "Décision en situation de crise",
+    "Résilience des intervenants"
+   ]
+  },
+  {
+   "code": "SCG21",
+   "label": "Décision en situation de crise",
+   "domaine": "Sécurité civile et gestion de crise",
+   "tg": [
+    "Primo-intervenants",
+    "Gestion de crise"
+   ],
+   "ep": [
+    "prise de décision",
+    "stress",
+    "émotions",
+    "biais cognitifs",
+    "incertitude",
+    "jugement opérationnel"
+   ],
+   "ta": [
+    "Résilience des intervenants"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "SCG22",
+   "label": "Résilience des intervenants",
+   "domaine": "Sécurité civile et gestion de crise",
+   "tg": [
+    "Primo-intervenants"
+   ],
+   "ep": [
+    "stress traumatique",
+    "épuisement",
+    "blessures psychiques",
+    "résilience psychosociale",
+    "soutien du groupe"
+   ],
+   "ta": [
+    "Décision en situation de crise"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT30",
+   "label": "Criminalité environnementale",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [],
+   "ep": [
+    "atteintes à l'environnement",
+    "infractions environnementales",
+    "police de l'environnement",
+    "police judiciaire environnementale",
+    "pollutions",
+    "OFB",
+    "OCLAESP"
+   ],
+   "ta": [
+    "Trafic d'espèces sauvages",
+    "Protection de la biodiversité"
+   ],
+   "definition": "Infractions portant atteinte à l'environnement, à la faune, à la flore et aux milieux, et leur répression.",
+   "ts": [
+    "Protection de la biodiversité"
+   ]
+  },
+  {
+   "code": "COT31",
+   "label": "Protection de la biodiversité",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Criminalité environnementale"
+   ],
+   "ep": [
+    "biodiversité",
+    "milieux aquatiques",
+    "espèces protégées",
+    "connaissance des milieux",
+    "loup",
+    "éviter-réduire-compenser"
+   ],
+   "ta": [
+    "Criminalité environnementale"
+   ],
    "definition": "",
    "ts": []
   }
@@ -9381,6 +9640,630 @@
    "p": "PUB062",
    "d": "SPO21",
    "s": "SPO03"
+  },
+  {
+   "n": "N0885",
+   "p": "PUB053",
+   "d": "SCG10",
+   "s": "SCG11"
+  },
+  {
+   "n": "N0886",
+   "p": "PUB053",
+   "d": "SCG11",
+   "s": ""
+  },
+  {
+   "n": "N0887",
+   "p": "PUB053",
+   "d": "SCG11",
+   "s": ""
+  },
+  {
+   "n": "N0889",
+   "p": "PUB053",
+   "d": "SCG11",
+   "s": ""
+  },
+  {
+   "n": "N0890",
+   "p": "PUB053",
+   "d": "SCG11",
+   "s": ""
+  },
+  {
+   "n": "N0891",
+   "p": "PUB053",
+   "d": "SCG11",
+   "s": ""
+  },
+  {
+   "n": "N0892",
+   "p": "PUB053",
+   "d": "SCG10",
+   "s": "SCG11"
+  },
+  {
+   "n": "N0893",
+   "p": "PUB053",
+   "d": "SCG11",
+   "s": ""
+  },
+  {
+   "n": "N0894",
+   "p": "PUB053",
+   "d": "SCG11",
+   "s": ""
+  },
+  {
+   "n": "N0895",
+   "p": "PUB053",
+   "d": "SCG11",
+   "s": ""
+  },
+  {
+   "n": "N0896",
+   "p": "PUB053",
+   "d": "SCG11",
+   "s": ""
+  },
+  {
+   "n": "N0898",
+   "p": "PUB053",
+   "d": "SCG11",
+   "s": ""
+  },
+  {
+   "n": "N0899",
+   "p": "PUB053",
+   "d": "SCG12",
+   "s": ""
+  },
+  {
+   "n": "N0900",
+   "p": "PUB053",
+   "d": "SCG12",
+   "s": ""
+  },
+  {
+   "n": "N0901",
+   "p": "PUB053",
+   "d": "SCG12",
+   "s": ""
+  },
+  {
+   "n": "N0902",
+   "p": "PUB053",
+   "d": "SCG12",
+   "s": ""
+  },
+  {
+   "n": "N0903",
+   "p": "PUB053",
+   "d": "SCG11",
+   "s": ""
+  },
+  {
+   "n": "N0904",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0905",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0906",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0907",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0909",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0910",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0911",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0912",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0913",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0914",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0915",
+   "p": "PUB054",
+   "d": "SCG01",
+   "s": "SCG03"
+  },
+  {
+   "n": "N0916",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0917",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0918",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0919",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0920",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0921",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N0922",
+   "p": "PUB054",
+   "d": "SCG02",
+   "s": "SCG03"
+  },
+  {
+   "n": "N0923",
+   "p": "PUB054",
+   "d": "SCG01",
+   "s": "SCG03"
+  },
+  {
+   "n": "N0924",
+   "p": "PUB054",
+   "d": "SCG02",
+   "s": "SCG03"
+  },
+  {
+   "n": "N0908",
+   "p": "PUB054",
+   "d": "SCG03",
+   "s": ""
+  },
+  {
+   "n": "N1266",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": "SCG20"
+  },
+  {
+   "n": "N1267",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": ""
+  },
+  {
+   "n": "N1268",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": ""
+  },
+  {
+   "n": "N1269",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": ""
+  },
+  {
+   "n": "N1270",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": ""
+  },
+  {
+   "n": "N1271",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": ""
+  },
+  {
+   "n": "N1273",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": ""
+  },
+  {
+   "n": "N1274",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": "SCG20"
+  },
+  {
+   "n": "N1275",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": ""
+  },
+  {
+   "n": "N1276",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": "SCG20"
+  },
+  {
+   "n": "N1277",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": ""
+  },
+  {
+   "n": "N1278",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": ""
+  },
+  {
+   "n": "N1281",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": ""
+  },
+  {
+   "n": "N1282",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": ""
+  },
+  {
+   "n": "N1284",
+   "p": "PUB113",
+   "d": "SCG13",
+   "s": ""
+  },
+  {
+   "n": "N1408",
+   "p": "PUB122",
+   "d": "SCG21",
+   "s": "SCG20"
+  },
+  {
+   "n": "N1414",
+   "p": "PUB122",
+   "d": "SCG22",
+   "s": ""
+  },
+  {
+   "n": "N1418",
+   "p": "PUB122",
+   "d": "SCG22",
+   "s": ""
+  },
+  {
+   "n": "N1425",
+   "p": "PUB122",
+   "d": "SCG02",
+   "s": "SCG20"
+  },
+  {
+   "n": "N1445",
+   "p": "PUB122",
+   "d": "SCG01",
+   "s": "SCG20"
+  },
+  {
+   "n": "N1501",
+   "p": "PUB122",
+   "d": "SCG13",
+   "s": "SCG10"
+  },
+  {
+   "n": "N1502",
+   "p": "PUB122",
+   "d": "SCG13",
+   "s": "SCG20"
+  },
+  {
+   "n": "N1503",
+   "p": "PUB122",
+   "d": "SCG22",
+   "s": ""
+  },
+  {
+   "n": "N1504",
+   "p": "PUB122",
+   "d": "SCG01",
+   "s": "SCG20"
+  },
+  {
+   "n": "N1505",
+   "p": "PUB122",
+   "d": "SCG22",
+   "s": ""
+  },
+  {
+   "n": "N1506",
+   "p": "PUB122",
+   "d": "SCG13",
+   "s": "SCG20"
+  },
+  {
+   "n": "N1507",
+   "p": "PUB122",
+   "d": "SCG21",
+   "s": ""
+  },
+  {
+   "n": "N1508",
+   "p": "PUB122",
+   "d": "SCG02",
+   "s": ""
+  },
+  {
+   "n": "N1408",
+   "p": "PUB123",
+   "d": "SCG21",
+   "s": "SCG20"
+  },
+  {
+   "n": "N1409",
+   "p": "PUB123",
+   "d": "SCG21",
+   "s": ""
+  },
+  {
+   "n": "N1426",
+   "p": "PUB123",
+   "d": "SCG21",
+   "s": ""
+  },
+  {
+   "n": "N1509",
+   "p": "PUB123",
+   "d": "SCG21",
+   "s": ""
+  },
+  {
+   "n": "N1510",
+   "p": "PUB123",
+   "d": "SCG21",
+   "s": ""
+  },
+  {
+   "n": "N1511",
+   "p": "PUB123",
+   "d": "SCG21",
+   "s": ""
+  },
+  {
+   "n": "N1512",
+   "p": "PUB123",
+   "d": "SCG21",
+   "s": ""
+  },
+  {
+   "n": "N1513",
+   "p": "PUB123",
+   "d": "SCG22",
+   "s": ""
+  },
+  {
+   "n": "N0558",
+   "p": "PUB126",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N1527",
+   "p": "PUB126",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N1528",
+   "p": "PUB126",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N1529",
+   "p": "PUB126",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N1530",
+   "p": "PUB126",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N1531",
+   "p": "PUB126",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N1532",
+   "p": "PUB126",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N1533",
+   "p": "PUB126",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N0552",
+   "p": "PUB126",
+   "d": "COT31",
+   "s": ""
+  },
+  {
+   "n": "N1535",
+   "p": "PUB126",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N1536",
+   "p": "PUB126",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N0552",
+   "p": "PUB021",
+   "d": "COT31",
+   "s": ""
+  },
+  {
+   "n": "N0553",
+   "p": "PUB021",
+   "d": "COT31",
+   "s": ""
+  },
+  {
+   "n": "N0554",
+   "p": "PUB021",
+   "d": "COT31",
+   "s": ""
+  },
+  {
+   "n": "N0555",
+   "p": "PUB021",
+   "d": "COT31",
+   "s": ""
+  },
+  {
+   "n": "N0556",
+   "p": "PUB021",
+   "d": "COT31",
+   "s": ""
+  },
+  {
+   "n": "N0557",
+   "p": "PUB021",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N0558",
+   "p": "PUB021",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N0559",
+   "p": "PUB021",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N0560",
+   "p": "PUB021",
+   "d": "COT31",
+   "s": ""
+  },
+  {
+   "n": "N0561",
+   "p": "PUB021",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N0562",
+   "p": "PUB021",
+   "d": "COT30",
+   "s": "COT31"
+  },
+  {
+   "n": "N0563",
+   "p": "PUB021",
+   "d": "COT30",
+   "s": "COT31"
+  },
+  {
+   "n": "N0564",
+   "p": "PUB021",
+   "d": "COT30",
+   "s": "COT31"
+  },
+  {
+   "n": "N0565",
+   "p": "PUB021",
+   "d": "COT31",
+   "s": ""
+  },
+  {
+   "n": "N0566",
+   "p": "PUB021",
+   "d": "COT31",
+   "s": ""
+  },
+  {
+   "n": "N0567",
+   "p": "PUB021",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N0568",
+   "p": "PUB021",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N0569",
+   "p": "PUB021",
+   "d": "COT30",
+   "s": ""
+  },
+  {
+   "n": "N1528",
+   "p": "PUB143",
+   "d": "COT30",
+   "s": ""
   }
  ]
 }
