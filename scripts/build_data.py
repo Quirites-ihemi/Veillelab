@@ -139,11 +139,23 @@ if 'THESAURUS' in S and 'THESAURUS_RATTACHEMENTS' in S:
     thesaurus = {'descripteurs': descs,
                  'rattachements': [{'n': r.node_id, 'p': r.publication_id, 'd': r.descripteur, 's': r.descripteur_secondaire} for r in TA_.itertuples()]}
 
+# Organismes (facultatif) : liste et liens avec les publications (producteur ou cité).
+organismes = None
+if 'ORGANISMES' in S and 'ORGANISMES_RATTACHEMENTS' in S:
+    OG = S['ORGANISMES'].dropna(how='all').fillna('')
+    OR = S['ORGANISMES_RATTACHEMENTS'].dropna(how='all').fillna('')
+    organismes = {'organismes': [{'code': r.code, 'nom': r.nom, 'sigle': r.sigle, 'categorie': r.categorie,
+                                  'formes': [x.strip() for x in str(r.autres_formes).split(';') if x.strip()]} for r in OG.itertuples()],
+                  'liens': [{'o': r.code, 'p': r.publication_id, 'r': r.role, 'n': r.node_id} for r in OR.itertuples()]}
+
 out_files = {'publications': publications, 'nodes': nodes, 'relations': rels, 'contents': contents,
              'treatments': treatments, 'expertise_nodes': expertise_nodes, 'expertise_edges': expertise_edges,
              'chronology_elements': chrono_el, 'chronology_provenances': chrono_pr, '_notions': notions}
 for k, v in out_files.items():
     json.dump(v, open(os.path.join(out, k + '.json'), 'w'), ensure_ascii=False, indent=2)
+if organismes:
+    json.dump(organismes, open(os.path.join(out, 'organismes.json'), 'w'), ensure_ascii=False, indent=1)
+    print('organismes', len(organismes['organismes']), len(organismes['liens']))
 if thesaurus:
     json.dump(thesaurus, open(os.path.join(out, 'thesaurus.json'), 'w'), ensure_ascii=False, indent=1)
     print('thesaurus', len(thesaurus['descripteurs']), len(thesaurus['rattachements']))

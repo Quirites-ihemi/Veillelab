@@ -25,6 +25,7 @@ export function setSuggestionVocabulary(data) {
     add(d.label, 0, 'thésaurus')
     for (const e of d.ep || []) add(e, 1, d.label)
   }
+  for (const o of data.organismes?.organismes || []) { add(o.nom, 1, o.sigle || 'organisme'); if (o.sigle) add(o.sigle, 1, o.nom) }
   for (const f of SEARCH_FAMILIES) for (const form of f.forms) add(form, 2)
   for (const p of data.publications || []) {
     for (const dom of String(p.domaine || '').split(/[;,|/]/)) add(dom, 2, 'domaine')

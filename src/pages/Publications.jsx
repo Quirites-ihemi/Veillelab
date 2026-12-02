@@ -4,6 +4,7 @@ import { searchMatcher, searchText } from '../lib/searchFamilies.js'
 import { domainLabel } from './Home.jsx'
 import { track } from '../lib/analytics.js'
 import { thesaurusLookup, publicationsForCodes } from '../lib/thesaurus.js'
+import { organismeLookup, publicationsForOrganismes } from '../lib/organismes.js'
 import '../publications.css'
 
 // Thèmes d'une publication : son domaine, découpé quand il en réunit plusieurs
@@ -73,11 +74,13 @@ export default function Publications({ data, args = [] }) {
 
   const results = useMemo(() => {
     const q = query.trim()
-    if (!q) return { exact: filtered.map(p => ({ p })), near: [], inText: [], also: [], thes: null }
+    if (!q) return { exact: filtered.map(p => ({ p })), near: [], inText: [], also: [], thes: null, orgs: [] }
     const cq = canon(q)
     // Thésaurus d'abord : les publications dont des éléments sont rattachés au(x) descripteur(s) trouvé(s).
     const thes = thesaurusLookup(data.thesaurus, q)
     const thesPubs = thes ? publicationsForCodes(data.thesaurus, thes.codes) : new Map()
+    const orgs = organismeLookup(data.organismes, q)
+    const orgPubs = orgs.length ? publicationsForOrganismes(data.organismes, new Set(orgs.map(o => o.code))) : new Map()
     const labelOf = new Map((data.nodes || []).map(n => [`${n.publication_id}|${n.node_id}`, n.libelle]))
     const m = searchMatcher(cq)
     const direct = t => m.testDirect(stripNarrower(canon(t), cq))
@@ -86,6 +89,8 @@ export default function Publications({ data, args = [] }) {
     for (const p of filtered) {
       const meta = [p.titre, p.organisme_producteur, p.domaine, p.type_document, p.publication_id].join(' ')
       const labels = labelsByPub.get(p.publication_id) || []
+      const op = orgPubs.get(p.publication_id)
+      if (op) { exact.push({ p, why: op.produit ? (op.cite ? 'produite par l’organisme, qui y est aussi cité' : 'produite par l’organisme') : 'l’organisme y est cité', rank: 0, n: 99 }); continue }
       const tn = thesPubs.get(p.publication_id)
       if (tn) { exact.push({ p, why: `par le thésaurus (${tn.length} élément${tn.length > 1 ? 's' : ''})`, sample: labelOf.get(`${p.publication_id}|${tn[0]}`) || '', rank: 0, n: tn.length }); continue }
       if (direct(meta)) { exact.push({ p, why: 'dans le titre ou la fiche', rank: 0 }); continue }
@@ -109,8 +114,8 @@ export default function Publications({ data, args = [] }) {
       if (count) inText.push({ p, why: `dans le texte (${count} passage${count > 1 ? 's' : ''})`, sample, n: count })
     }
     inText.sort((a, b) => b.n - a.n)
-    return { exact, near, inText, also: m.alsoSearched, thes }
-  }, [query, filtered, labelsByPub, textsByPub, data.thesaurus, data.nodes])
+    return { exact, near, inText, also: m.alsoSearched, thes, orgs }
+  }, [query, filtered, labelsByPub, textsByPub, data.thesaurus, data.organismes, data.nodes])
 
   // Recherche validée sans aucun résultat : signalée (anonymement) pour enrichir les familles de termes.
   const noResult = !!initialQuery && results.exact.length + results.near.length + results.inText.length === 0
@@ -161,6 +166,9 @@ export default function Publications({ data, args = [] }) {
 
     <section className="pl-results" aria-live="polite">
       <h2>{query.trim() ? <>{results.exact.length} publication{results.exact.length > 1 ? 's' : ''} sur « {query.trim()} »</> : <>{results.exact.length} publication{results.exact.length > 1 ? 's' : ''}</>}{theme ? <> · thème {theme}</> : ''}</h2>
+      {results.orgs?.length > 0 && <div className="pl-thes pl-org">
+        <p><span className="pl-thes-k">Organisme</span> {results.orgs.slice(0, 3).map((o, i) => <React.Fragment key={o.code}>{i ? ' · ' : ''}<strong>{o.nom}</strong>{o.sigle ? ` (${o.sigle})` : ''}<span className="pl-thes-ts"> — {o.categorie}</span></React.Fragment>)}</p>
+      </div>}
       {results.thes && <div className="pl-thes">
         <p><span className="pl-thes-k">Thésaurus</span> {results.thes.hit.slice(0, 3).map((d, i) => <React.Fragment key={d.code}>{i ? ' · ' : ''}<strong title={d.definition || ''}>{d.label}</strong></React.Fragment>)}{results.thes.hit.length > 3 && <span className="pl-thes-ts" title={results.thes.hit.slice(3).map(d => d.label).join(' · ')}> et {results.thes.hit.length - 3} autre{results.thes.hit.length > 4 ? 's' : ''}</span>}
           {results.thes.hit.some(d => (d.ts || []).length) && <span className="pl-thes-ts"> (avec ses sujets plus précis)</span>}</p>

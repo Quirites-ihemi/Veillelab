@@ -56,6 +56,7 @@ export function useData() {
         const loaded = Object.fromEntries(entries)
         // Thésaurus : facultatif, le site fonctionne sans.
         try { const t = await fetch('./data/thesaurus.json'); loaded.thesaurus = t.ok ? await t.json() : null } catch { loaded.thesaurus = null }
+        try { const t = await fetch('./data/organismes.json'); loaded.organismes = t.ok ? await t.json() : null } catch { loaded.organismes = null }
         loaded.publications = normalizePublicationImages(loaded.publications)
         setData(loaded)
       })
