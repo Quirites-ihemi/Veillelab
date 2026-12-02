@@ -1728,3 +1728,9 @@ body{color:var(--ink);font-size:16px;line-height:1.55}
 .t01-result small{display:block;font-size:10.5px;color:#3f5db8;margin-top:3px}
 .t01-result small.t01-unavailable{color:#8a5a16}
 .t01-browse{margin-top:10px;border:0;background:none;color:#3158ff;font:inherit;font-size:12px;font-weight:700;cursor:pointer;padding:4px 2px}
+
+/* Suggestions de mots dans les champs de recherche */
+.qvl-suggest{position:fixed;z-index:9999;margin:0;padding:.3rem;list-style:none;max-width:min(560px,92vw);background:#fff;border:1px solid #d5dce6;border-radius:8px;box-shadow:0 8px 24px rgba(20,35,60,.16);font-size:.92rem}
+.qvl-suggest li{display:flex;justify-content:space-between;gap:1rem;padding:.38rem .6rem;border-radius:5px;cursor:pointer;color:#1d2735;line-height:1.3}
+.qvl-suggest li small{flex:none;color:#7a8596;font-size:.75rem;max-width:45%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qvl-suggest li.on,.qvl-suggest li:hover{background:#eef3fa}

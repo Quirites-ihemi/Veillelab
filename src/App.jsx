@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react'
 import Header from './components/Header.jsx'
 import LandingPage from './LandingPage.jsx'
 import { useData } from './hooks/useData.js'
+import { setSuggestionVocabulary } from './lib/suggestions.js'
 import Explorer from './pages/Explorer.jsx'
 import Expertises from './pages/Expertises.jsx'
 import Atelier from './pages/Atelier.jsx'
@@ -37,6 +38,7 @@ export default function App(){
   const [showLanding,setShowLanding]=useState(() => !/^#\/[^/]+/.test(window.location.hash))
   const route=useHashRoute()
   const {data,error}=useData()
+  useEffect(()=>{ setSuggestionVocabulary(data) },[data])
   const active=VIEW_TO_TAB[route.view] ?? 'home'
 
   useEffect(()=>{

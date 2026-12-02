@@ -1,4 +1,5 @@
 import { installGlobalTracking } from './lib/analytics'
+import { installSuggestions } from './lib/suggestions'
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
@@ -25,6 +26,7 @@ try {
 } catch { /* adresse inhabituelle : on garde l'accueil */ }
 
 installGlobalTracking()
+installSuggestions()
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
