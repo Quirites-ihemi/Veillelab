@@ -14,11 +14,9 @@ export function thesaurusLookup(thesaurus, query) {
   // 1. Correspondance exacte avec un descripteur ou un terme équivalent.
   let hit = descs.filter(d => forms(d).some(f => sing(searchText(f)) === q))
   const m = searchMatcher(query)
-  // 2. Sinon : tous les mots tapés figurent dans un descripteur ou un terme équivalent.
-  if (!hit.length) hit = descs.filter(d => forms(d).some(f => m.testDirect(f)))
-  // 3. Dans les deux cas : on ajoute les descripteurs dont l'intitulé contient les mots tapés
-  //    (« corruption » → aussi « Corruption liée au narcotrafic »).
-  else hit = [...hit, ...descs.filter(d => !hit.includes(d) && m.testDirect(d.label))]
+  // 2. On ajoute les descripteurs dont l'intitulé ou un terme équivalent contient tous les mots tapés
+  //    (« corruption » → aussi « Corruption liée au narcotrafic » ; « deepfake » → aussi « deepfakes à caractère sexuel »).
+  hit = [...hit, ...descs.filter(d => !hit.includes(d) && forms(d).some(f => m.testDirect(f)))]
   if (!hit.length) return null
   const codes = new Set()
   const add = d => { if (!d || codes.has(d.code)) return; codes.add(d.code); (d.ts || []).forEach(l => add(byLabel.get(l))) }

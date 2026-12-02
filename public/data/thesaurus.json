@@ -1594,7 +1594,7 @@
     "cyberattaques à motivation politique"
    ],
    "ta": [
-    "Ingérences numériques étrangères (autre domaine)"
+    "Ingérences étrangères"
    ],
    "definition": "",
    "ts": []
@@ -1859,7 +1859,7 @@
     "actions violentes commanditées par un État"
    ],
    "ta": [
-    "Ingérences (autre domaine)"
+    "Ingérences étrangères"
    ],
    "definition": "",
    "ts": []
@@ -2163,6 +2163,328 @@
     "Qualification juridique du terrorisme"
    ],
    "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DSI00",
+   "label": "Fausses informations",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [],
+   "ep": [
+    "infox",
+    "fake news",
+    "informations hyperpartisanes",
+    "troubles de l'information"
+   ],
+   "ta": [
+    "Ingérences étrangères"
+   ],
+   "definition": "Ensemble des informations fausses ou trompeuses, diffusées volontairement (désinformation) ou non (mésinformation).",
+   "ts": [
+    "Désinformation",
+    "Mésinformation",
+    "Post-vérité"
+   ]
+  },
+  {
+   "code": "DSI01",
+   "label": "Désinformation",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [
+    "Fausses informations"
+   ],
+   "ep": [
+    "manipulation de l'information",
+    "diffusion volontaire de fausses informations",
+    "intention de tromper"
+   ],
+   "ta": [
+    "Mésinformation",
+    "Ingérences étrangères"
+   ],
+   "definition": "",
+   "ts": [
+    "Vulnérabilité à la désinformation",
+    "Récits et polarisation",
+    "Réponses à la désinformation"
+   ]
+  },
+  {
+   "code": "DSI02",
+   "label": "Mésinformation",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [
+    "Fausses informations"
+   ],
+   "ep": [
+    "diffusion involontaire de fausses informations",
+    "erreur partagée"
+   ],
+   "ta": [
+    "Désinformation"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DSI03",
+   "label": "Vulnérabilité à la désinformation",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [
+    "Désinformation"
+   ],
+   "ep": [
+    "crédulité",
+    "scepticisme envers le vrai",
+    "isolement social",
+    "solitude",
+    "précarité",
+    "facteurs de vulnérabilité"
+   ],
+   "ta": [
+    "Récits et polarisation"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DSI04",
+   "label": "Récits et polarisation",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [
+    "Désinformation"
+   ],
+   "ep": [
+    "polarisation",
+    "récits de désinformation",
+    "loyautés partisanes",
+    "fonctions identitaires des récits",
+    "complotisme",
+    "récits de manipulation"
+   ],
+   "ta": [
+    "Crise de l'autorité et de la confiance"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DSI05",
+   "label": "Réponses à la désinformation",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [
+    "Désinformation"
+   ],
+   "ep": [
+    "lutte contre la désinformation",
+    "stratégie nationale contre la désinformation",
+    "éducation aux médias",
+    "esprit critique",
+    "sensibilisation",
+    "correction des croyances"
+   ],
+   "ta": [
+    "Ingérences étrangères"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DSI06",
+   "label": "Post-vérité",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [
+    "Fausses informations"
+   ],
+   "ep": [
+    "post-réalité",
+    "brouillage entre vrai et faux",
+    "deepfakes",
+    "hypertrucages",
+    "rapport à la vérité",
+    "vérité-adéquation"
+   ],
+   "ta": [
+    "Usages criminels de l'IA"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DSI10",
+   "label": "Espace informationnel",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [],
+   "ep": [
+    "sphère informationnelle",
+    "écosystème de l'information",
+    "marché de l'information",
+    "transformation de l'espace informationnel"
+   ],
+   "ta": [
+    "Fausses informations"
+   ],
+   "definition": "Ensemble des sources, canaux et acteurs par lesquels l'information est produite et circule.",
+   "ts": [
+    "Réseaux sociaux et plateformes",
+    "Médias et information vérifiée",
+    "Contrôle de l'information par les régimes autoritaires"
+   ]
+  },
+  {
+   "code": "DSI11",
+   "label": "Réseaux sociaux et plateformes",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [
+    "Espace informationnel"
+   ],
+   "ep": [
+    "plateformes numériques",
+    "économie de l'attention",
+    "amplification des contenus",
+    "dérégulation de l'information"
+   ],
+   "ta": [
+    "Désinformation"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DSI12",
+   "label": "Médias et information vérifiée",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [
+    "Espace informationnel"
+   ],
+   "ep": [
+    "médias traditionnels",
+    "journalisme",
+    "information vérifiée",
+    "modèle économique de l'information"
+   ],
+   "ta": [
+    "Réponses à la désinformation"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DSI13",
+   "label": "Contrôle de l'information par les régimes autoritaires",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [
+    "Espace informationnel"
+   ],
+   "ep": [
+    "censure",
+    "contrôle d'Internet",
+    "souveraineté d'Internet",
+    "contrôle des contenus",
+    "régimes autoritaires"
+   ],
+   "ta": [
+    "Guerre informationnelle"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DSI20",
+   "label": "Ingérences étrangères",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [],
+   "ep": [
+    "ingérences numériques étrangères",
+    "opérations d'influence",
+    "manipulation de l'information d'origine étrangère",
+    "FIMI",
+    "Viginum"
+   ],
+   "ta": [
+    "Désinformation",
+    "Hacktivisme",
+    "Terrorisme d'État"
+   ],
+   "definition": "Actions d'un État ou d'un acteur étranger visant à peser de façon cachée ou déloyale sur le débat public, les décisions ou les institutions.",
+   "ts": [
+    "Guerre informationnelle",
+    "Espionnage et contre-espionnage"
+   ]
+  },
+  {
+   "code": "DSI21",
+   "label": "Guerre informationnelle",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [
+    "Ingérences étrangères"
+   ],
+   "ep": [
+    "confrontation informationnelle",
+    "stratégies d'influence",
+    "influence",
+    "sécurité informationnelle",
+    "conflictualité informationnelle",
+    "guerre cognitive"
+   ],
+   "ta": [
+    "Contrôle de l'information par les régimes autoritaires"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DSI22",
+   "label": "Espionnage et contre-espionnage",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [
+    "Ingérences étrangères"
+   ],
+   "ep": [
+    "espionnage",
+    "infiltration",
+    "services de renseignement étrangers",
+    "contre-espionnage"
+   ],
+   "ta": [],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DSI30",
+   "label": "Crise de l'autorité et de la confiance",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [],
+   "ep": [
+    "autorité",
+    "défiance envers les institutions",
+    "confiance dans les institutions",
+    "autorité épistémique",
+    "crise des autorités"
+   ],
+   "ta": [
+    "Récits et polarisation"
+   ],
+   "definition": "Remise en cause des autorités politiques, scientifiques, médiatiques ou éducatives et de la confiance qui leur est accordée.",
+   "ts": []
+  },
+  {
+   "code": "DSI31",
+   "label": "Prospective",
+   "domaine": "Désinformation et ingérences étrangères",
+   "tg": [],
+   "ep": [
+    "scénarios prospectifs",
+    "scénarios",
+    "horizon 2050",
+    "variables prospectives",
+    "futurs possibles"
+   ],
+   "ta": [
+    "Post-vérité",
+    "Crise de l'autorité et de la confiance"
+   ],
+   "definition": "Scénarios et variables décrivant des futurs possibles. Descripteur transversal, utilisable par les autres domaines.",
    "ts": []
   }
  ],
@@ -5567,7 +5889,7 @@
    "n": "N0092",
    "p": "PUB006",
    "d": "CYB06",
-   "s": ""
+   "s": "DSI21"
   },
   {
    "n": "N0093",
@@ -5603,7 +5925,7 @@
    "n": "N0098",
    "p": "PUB006",
    "d": "CYB07",
-   "s": ""
+   "s": "DSI21"
   },
   {
    "n": "N0099",
@@ -6449,6 +6771,390 @@
    "n": "N0998",
    "p": "PUB052",
    "d": "TER34",
+   "s": ""
+  },
+  {
+   "n": "N0310",
+   "p": "PUB011",
+   "d": "DSI10",
+   "s": ""
+  },
+  {
+   "n": "N0311",
+   "p": "PUB011",
+   "d": "DSI21",
+   "s": ""
+  },
+  {
+   "n": "N0312",
+   "p": "PUB011",
+   "d": "DSI21",
+   "s": ""
+  },
+  {
+   "n": "N0313",
+   "p": "PUB011",
+   "d": "DSI21",
+   "s": ""
+  },
+  {
+   "n": "N0314",
+   "p": "PUB011",
+   "d": "DSI21",
+   "s": ""
+  },
+  {
+   "n": "N0315",
+   "p": "PUB011",
+   "d": "DSI21",
+   "s": ""
+  },
+  {
+   "n": "N0316",
+   "p": "PUB011",
+   "d": "DSI13",
+   "s": ""
+  },
+  {
+   "n": "N0317",
+   "p": "PUB011",
+   "d": "DSI21",
+   "s": "DSI01"
+  },
+  {
+   "n": "N0318",
+   "p": "PUB011",
+   "d": "DSI21",
+   "s": ""
+  },
+  {
+   "n": "N0319",
+   "p": "PUB011",
+   "d": "DSI21",
+   "s": ""
+  },
+  {
+   "n": "N0320",
+   "p": "PUB011",
+   "d": "DSI13",
+   "s": ""
+  },
+  {
+   "n": "N0329",
+   "p": "PUB011",
+   "d": "DSI13",
+   "s": ""
+  },
+  {
+   "n": "N0330",
+   "p": "PUB011",
+   "d": "DSI13",
+   "s": ""
+  },
+  {
+   "n": "N0331",
+   "p": "PUB011",
+   "d": "DSI21",
+   "s": ""
+  },
+  {
+   "n": "N0332",
+   "p": "PUB011",
+   "d": "DSI13",
+   "s": ""
+  },
+  {
+   "n": "N0333",
+   "p": "PUB011",
+   "d": "DSI13",
+   "s": ""
+  },
+  {
+   "n": "N0334",
+   "p": "PUB011",
+   "d": "DSI13",
+   "s": ""
+  },
+  {
+   "n": "N1036",
+   "p": "PUB062",
+   "d": "DSI30",
+   "s": ""
+  },
+  {
+   "n": "N1037",
+   "p": "PUB062",
+   "d": "DSI30",
+   "s": ""
+  },
+  {
+   "n": "N1038",
+   "p": "PUB062",
+   "d": "DSI30",
+   "s": ""
+  },
+  {
+   "n": "N1039",
+   "p": "PUB062",
+   "d": "DSI30",
+   "s": ""
+  },
+  {
+   "n": "N1040",
+   "p": "PUB062",
+   "d": "DSI06",
+   "s": ""
+  },
+  {
+   "n": "N1041",
+   "p": "PUB062",
+   "d": "DSI00",
+   "s": ""
+  },
+  {
+   "n": "N1042",
+   "p": "PUB062",
+   "d": "DSI02",
+   "s": ""
+  },
+  {
+   "n": "N1043",
+   "p": "PUB062",
+   "d": "DSI01",
+   "s": ""
+  },
+  {
+   "n": "N1044",
+   "p": "PUB062",
+   "d": "DSI06",
+   "s": ""
+  },
+  {
+   "n": "N1045",
+   "p": "PUB062",
+   "d": "DSI06",
+   "s": ""
+  },
+  {
+   "n": "N1046",
+   "p": "PUB062",
+   "d": "DSI30",
+   "s": ""
+  },
+  {
+   "n": "N1047",
+   "p": "PUB062",
+   "d": "DSI30",
+   "s": ""
+  },
+  {
+   "n": "N1049",
+   "p": "PUB062",
+   "d": "DSI30",
+   "s": ""
+  },
+  {
+   "n": "N1050",
+   "p": "PUB062",
+   "d": "DSI05",
+   "s": ""
+  },
+  {
+   "n": "N1051",
+   "p": "PUB062",
+   "d": "DSI11",
+   "s": "DSI01"
+  },
+  {
+   "n": "N1052",
+   "p": "PUB062",
+   "d": "DSI11",
+   "s": ""
+  },
+  {
+   "n": "N1053",
+   "p": "PUB062",
+   "d": "DSI20",
+   "s": ""
+  },
+  {
+   "n": "N1054",
+   "p": "PUB062",
+   "d": "DSI20",
+   "s": ""
+  },
+  {
+   "n": "N1055",
+   "p": "PUB062",
+   "d": "DSI06",
+   "s": "DSI01"
+  },
+  {
+   "n": "N1056",
+   "p": "PUB062",
+   "d": "DSI31",
+   "s": "DSI06"
+  },
+  {
+   "n": "N1057",
+   "p": "PUB062",
+   "d": "DSI31",
+   "s": "DSI06"
+  },
+  {
+   "n": "N1058",
+   "p": "PUB062",
+   "d": "DSI31",
+   "s": "DSI30"
+  },
+  {
+   "n": "N1059",
+   "p": "PUB062",
+   "d": "DSI31",
+   "s": "DSI06"
+  },
+  {
+   "n": "N1060",
+   "p": "PUB062",
+   "d": "DSI05",
+   "s": ""
+  },
+  {
+   "n": "N1061",
+   "p": "PUB062",
+   "d": "DSI05",
+   "s": ""
+  },
+  {
+   "n": "N1062",
+   "p": "PUB062",
+   "d": "DSI31",
+   "s": "DSI30"
+  },
+  {
+   "n": "N1063",
+   "p": "PUB062",
+   "d": "DSI31",
+   "s": "DSI06"
+  },
+  {
+   "n": "N1384",
+   "p": "PUB117",
+   "d": "DSI01",
+   "s": ""
+  },
+  {
+   "n": "N1385",
+   "p": "PUB117",
+   "d": "DSI02",
+   "s": "DSI01"
+  },
+  {
+   "n": "N1386",
+   "p": "PUB117",
+   "d": "DSI01",
+   "s": ""
+  },
+  {
+   "n": "N1387",
+   "p": "PUB117",
+   "d": "DSI03",
+   "s": ""
+  },
+  {
+   "n": "N1388",
+   "p": "PUB117",
+   "d": "DSI05",
+   "s": ""
+  },
+  {
+   "n": "N1389",
+   "p": "PUB117",
+   "d": "DSI05",
+   "s": ""
+  },
+  {
+   "n": "N1390",
+   "p": "PUB117",
+   "d": "DSI04",
+   "s": ""
+  },
+  {
+   "n": "N1391",
+   "p": "PUB117",
+   "d": "DSI04",
+   "s": ""
+  },
+  {
+   "n": "N1392",
+   "p": "PUB117",
+   "d": "DSI04",
+   "s": ""
+  },
+  {
+   "n": "N1393",
+   "p": "PUB117",
+   "d": "DSI03",
+   "s": ""
+  },
+  {
+   "n": "N1394",
+   "p": "PUB117",
+   "d": "DSI03",
+   "s": ""
+  },
+  {
+   "n": "N1395",
+   "p": "PUB117",
+   "d": "DSI04",
+   "s": "DSI30"
+  },
+  {
+   "n": "N1396",
+   "p": "PUB117",
+   "d": "DSI10",
+   "s": ""
+  },
+  {
+   "n": "N1397",
+   "p": "PUB117",
+   "d": "DSI12",
+   "s": ""
+  },
+  {
+   "n": "N1399",
+   "p": "PUB117",
+   "d": "DSI12",
+   "s": ""
+  },
+  {
+   "n": "N1400",
+   "p": "PUB117",
+   "d": "DSI12",
+   "s": ""
+  },
+  {
+   "n": "N1401",
+   "p": "PUB117",
+   "d": "DSI10",
+   "s": ""
+  },
+  {
+   "n": "N1402",
+   "p": "PUB117",
+   "d": "DSI05",
+   "s": ""
+  },
+  {
+   "n": "N1403",
+   "p": "PUB117",
+   "d": "DSI05",
+   "s": ""
+  },
+  {
+   "n": "N1522",
+   "p": "PUB125",
+   "d": "DSI22",
    "s": ""
   }
  ]
