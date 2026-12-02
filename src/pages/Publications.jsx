@@ -162,7 +162,7 @@ export default function Publications({ data, args = [] }) {
     <section className="pl-results" aria-live="polite">
       <h2>{query.trim() ? <>{results.exact.length} publication{results.exact.length > 1 ? 's' : ''} sur « {query.trim()} »</> : <>{results.exact.length} publication{results.exact.length > 1 ? 's' : ''}</>}{theme ? <> · thème {theme}</> : ''}</h2>
       {results.thes && <div className="pl-thes">
-        <p><span className="pl-thes-k">Thésaurus</span> {results.thes.hit.map((d, i) => <React.Fragment key={d.code}>{i ? ' · ' : ''}<strong title={d.definition || ''}>{d.label}</strong></React.Fragment>)}
+        <p><span className="pl-thes-k">Thésaurus</span> {results.thes.hit.slice(0, 3).map((d, i) => <React.Fragment key={d.code}>{i ? ' · ' : ''}<strong title={d.definition || ''}>{d.label}</strong></React.Fragment>)}{results.thes.hit.length > 3 && <span className="pl-thes-ts" title={results.thes.hit.slice(3).map(d => d.label).join(' · ')}> et {results.thes.hit.length - 3} autre{results.thes.hit.length > 4 ? 's' : ''}</span>}
           {results.thes.hit.some(d => (d.ts || []).length) && <span className="pl-thes-ts"> (avec ses sujets plus précis)</span>}</p>
         {results.thes.related.length > 0 && <p className="pl-thes-ta">Voir aussi : {results.thes.related.map(l => <button key={l} type="button" onClick={() => { setQuery(l); navigate(['publications', 'recherche', l], { replace: true }) }}>{l}</button>)}</p>}
       </div>}

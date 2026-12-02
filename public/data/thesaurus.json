@@ -518,7 +518,7 @@
     "exploitation sexuelle forcée"
    ],
    "ta": [
-    "Traite des êtres humains (autre domaine)"
+    "Traite des êtres humains"
    ],
    "definition": "Exploitation de la sexualité d'autrui à des fins de profit, quel que soit l'âge de la victime.",
    "ts": [
@@ -1049,6 +1049,408 @@
    "ta": [
     "Médicaments détournés",
     "Criminalité environnementale (autre domaine)"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT01",
+   "label": "Criminalité organisée",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [],
+   "ep": [
+    "crime organisé",
+    "organisations criminelles",
+    "groupes criminels organisés",
+    "mafias"
+   ],
+   "ta": [
+    "Narcotrafic",
+    "Traite des êtres humains"
+   ],
+   "definition": "Activités criminelles menées de façon durable et structurée par des groupes organisés, en vue de profit ou de pouvoir. Distinct de Criminalités (ensemble des infractions).",
+   "ts": [
+    "Organisation des groupes criminels",
+    "Emprise territoriale de la criminalité organisée",
+    "Convergence des activités criminelles",
+    "Corruption et menace pour l'État",
+    "Infiltration de l'économie légale",
+    "Blanchiment et avoirs criminels",
+    "Lutte contre la criminalité organisée",
+    "Trafics illicites",
+    "Traite des êtres humains"
+   ]
+  },
+  {
+   "code": "COT02",
+   "label": "Organisation des groupes criminels",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Criminalité organisée"
+   ],
+   "ep": [
+    "structure des groupes criminels",
+    "division du travail criminel",
+    "intermédiaires criminels",
+    "dirigeants criminels",
+    "réseaux criminels"
+   ],
+   "ta": [
+    "Réseaux de trafic"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT03",
+   "label": "Emprise territoriale de la criminalité organisée",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Criminalité organisée"
+   ],
+   "ep": [
+    "extension territoriale",
+    "implantation locale des réseaux",
+    "imbrication avec la délinquance quotidienne"
+   ],
+   "ta": [
+    "Lutte contre la criminalité organisée"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT04",
+   "label": "Convergence des activités criminelles",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Criminalité organisée"
+   ],
+   "ep": [
+    "convergence des marchés illicites",
+    "diversification des activités criminelles",
+    "polycriminalité",
+    "économies criminelles"
+   ],
+   "ta": [
+    "Trafics illicites"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT05",
+   "label": "Corruption et menace pour l'État",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Criminalité organisée"
+   ],
+   "ep": [
+    "corruption",
+    "corruption systémique",
+    "souveraineté de l'État",
+    "quête de pouvoir des organisations criminelles"
+   ],
+   "ta": [
+    "Corruption liée au narcotrafic",
+    "Infiltration de l'économie légale"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT06",
+   "label": "Infiltration de l'économie légale",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Criminalité organisée"
+   ],
+   "ep": [
+    "porosité des économies légale et illégale",
+    "utilisation criminelle des infrastructures légales",
+    "zones franches",
+    "contournement des sanctions"
+   ],
+   "ta": [
+    "Blanchiment et avoirs criminels"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT07",
+   "label": "Blanchiment et avoirs criminels",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Criminalité organisée"
+   ],
+   "ep": [
+    "blanchiment d'argent",
+    "avoirs criminels",
+    "saisies des avoirs",
+    "confiscations",
+    "saisies patrimoniales",
+    "AGRASC",
+    "flux financiers illicites"
+   ],
+   "ta": [
+    "Infiltration de l'économie légale"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT08",
+   "label": "Lutte contre la criminalité organisée",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Criminalité organisée"
+   ],
+   "ep": [
+    "renseignement criminel",
+    "police judiciaire",
+    "ciblage des dirigeants",
+    "coordination de la lutte",
+    "coopération policière européenne",
+    "EMPACT"
+   ],
+   "ta": [
+    "Lutte contre le narcotrafic",
+    "Lutte contre la traite"
+   ],
+   "definition": "",
+   "ts": [
+    "Connaissance des marchés criminels",
+    "Lutte contre la traite"
+   ]
+  },
+  {
+   "code": "COT09",
+   "label": "Connaissance des marchés criminels",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Lutte contre la criminalité organisée"
+   ],
+   "ep": [
+    "estimation des marchés illicites",
+    "données sur les trafics",
+    "mesure des marchés criminels",
+    "ignorance stratégique"
+   ],
+   "ta": [
+    "Observation des drogues"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT10",
+   "label": "Trafics illicites",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Criminalité organisée"
+   ],
+   "ep": [
+    "trafics",
+    "commerce illicite",
+    "contrebande",
+    "marchés illicites"
+   ],
+   "ta": [
+    "Narcotrafic",
+    "Criminalité pharmaceutique"
+   ],
+   "definition": "Commerce de biens interdits ou soustraits aux règles. Les drogues relèvent de Narcotrafic, les faux médicaments de Criminalité pharmaceutique.",
+   "ts": [
+    "Commerce illicite du tabac",
+    "Vols et trafics de véhicules",
+    "Trafic d'espèces sauvages"
+   ]
+  },
+  {
+   "code": "COT11",
+   "label": "Commerce illicite du tabac",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Trafics illicites"
+   ],
+   "ep": [
+    "contrebande de tabac",
+    "contrebande de cigarettes",
+    "production clandestine de tabac",
+    "tabac de contrebande"
+   ],
+   "ta": [],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT12",
+   "label": "Vols et trafics de véhicules",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Trafics illicites"
+   ],
+   "ep": [
+    "vol organisé de véhicules",
+    "trafic de véhicules volés",
+    "fraude à l'identité des véhicules",
+    "criminalité d'acquisition"
+   ],
+   "ta": [],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT13",
+   "label": "Trafic d'espèces sauvages",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Trafics illicites"
+   ],
+   "ep": [
+    "braconnage",
+    "trafic de faune",
+    "trafic de cornes de rhinocéros",
+    "trafic d'ivoire"
+   ],
+   "ta": [
+    "Criminalité environnementale (autre domaine)"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT20",
+   "label": "Traite des êtres humains",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Criminalité organisée"
+   ],
+   "ep": [
+    "TEH",
+    "traite",
+    "esclavage moderne",
+    "trafiquants d'êtres humains",
+    "nouveaux esclavagistes"
+   ],
+   "ta": [
+    "Exploitation sexuelle"
+   ],
+   "definition": "Recrutement, transport ou hébergement d'une personne en vue de l'exploiter (sexuellement, par le travail, la mendicité, des délits forcés, le prélèvement d'organes). Distinct du passage clandestin de migrants.",
+   "ts": [
+    "Exploitation par le travail",
+    "Exploitation de la mendicité",
+    "Trafic d'organes",
+    "Victimes de la traite",
+    "Lutte contre la traite",
+    "Secteurs exposés à l'exploitation"
+   ]
+  },
+  {
+   "code": "COT21",
+   "label": "Exploitation par le travail",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Traite des êtres humains"
+   ],
+   "ep": [
+    "travail forcé",
+    "servitude",
+    "asservissement par la dette",
+    "conditions de travail indignes"
+   ],
+   "ta": [
+    "Secteurs exposés à l'exploitation"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT22",
+   "label": "Exploitation de la mendicité",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Traite des êtres humains"
+   ],
+   "ep": [
+    "mendicité forcée",
+    "contrainte à commettre des délits"
+   ],
+   "ta": [],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT23",
+   "label": "Trafic d'organes",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Traite des êtres humains"
+   ],
+   "ep": [
+    "prélèvement d'organes"
+   ],
+   "ta": [],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT24",
+   "label": "Victimes de la traite",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Traite des êtres humains"
+   ],
+   "ep": [
+    "repérage des victimes",
+    "identification des victimes",
+    "protection des victimes de la traite",
+    "multi-exploitation",
+    "multivictimation"
+   ],
+   "ta": [
+    "Mineurs victimes"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT25",
+   "label": "Lutte contre la traite",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Traite des êtres humains",
+    "Lutte contre la criminalité organisée"
+   ],
+   "ep": [
+    "répression de la traite",
+    "réponse pénale à la traite",
+    "sensibilisation à la traite"
+   ],
+   "ta": [
+    "Victimes de la traite"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "COT26",
+   "label": "Secteurs exposés à l'exploitation",
+   "domaine": "Criminalité organisée et traite des êtres humains",
+   "tg": [
+    "Traite des êtres humains"
+   ],
+   "ep": [
+    "secteurs à risque",
+    "agriculture",
+    "hôtellerie-restauration",
+    "construction",
+    "tourisme",
+    "fast fashion"
+   ],
+   "ta": [
+    "Exploitation par le travail"
    ],
    "definition": "",
    "ts": []
@@ -2043,13 +2445,13 @@
    "n": "N1979",
    "p": "PUB144",
    "d": "VSI28",
-   "s": ""
+   "s": "COT20"
   },
   {
    "n": "N1982",
    "p": "PUB144",
    "d": "VSI28",
-   "s": ""
+   "s": "COT20"
   },
   {
    "n": "N2037",
@@ -2271,7 +2673,7 @@
    "n": "N1716",
    "p": "PUB143",
    "d": "DRN08",
-   "s": ""
+   "s": "COT04"
   },
   {
    "n": "N1561",
@@ -2583,7 +2985,7 @@
    "n": "N2021",
    "p": "PUB145",
    "d": "DRN20",
-   "s": ""
+   "s": "COT20"
   },
   {
    "n": "N0598",
@@ -3057,7 +3459,7 @@
    "n": "N1554",
    "p": "PUB129",
    "d": "DRN25",
-   "s": ""
+   "s": "COT03"
   },
   {
    "n": "N1720",
@@ -3087,19 +3489,19 @@
    "n": "N0630",
    "p": "PUB024",
    "d": "DRN26",
-   "s": ""
+   "s": "COT05"
   },
   {
    "n": "N1555",
    "p": "PUB129",
    "d": "DRN26",
-   "s": ""
+   "s": "COT05"
   },
   {
    "n": "N1629",
    "p": "PUB129",
    "d": "DRN26",
-   "s": ""
+   "s": "COT05"
   },
   {
    "n": "N1718",
@@ -3111,7 +3513,7 @@
    "n": "N0599",
    "p": "PUB024",
    "d": "DRN27",
-   "s": ""
+   "s": "COT02"
   },
   {
    "n": "N0601",
@@ -3129,7 +3531,7 @@
    "n": "N0631",
    "p": "PUB024",
    "d": "DRN27",
-   "s": ""
+   "s": "COT02"
   },
   {
    "n": "N0635",
@@ -3189,7 +3591,7 @@
    "n": "N0632",
    "p": "PUB024",
    "d": "DRN29",
-   "s": ""
+   "s": "COT08"
   },
   {
    "n": "N0633",
@@ -3207,13 +3609,13 @@
    "n": "N1556",
    "p": "PUB129",
    "d": "DRN29",
-   "s": ""
+   "s": "COT08"
   },
   {
    "n": "N1557",
    "p": "PUB129",
    "d": "DRN29",
-   "s": ""
+   "s": "COT08"
   },
   {
    "n": "N1558",
@@ -3225,7 +3627,7 @@
    "n": "N1559",
    "p": "PUB129",
    "d": "DRN29",
-   "s": ""
+   "s": "COT08"
   },
   {
    "n": "N1738",
@@ -3267,13 +3669,13 @@
    "n": "N1926",
    "p": "PUB143",
    "d": "DRN30",
-   "s": ""
+   "s": "COT05"
   },
   {
    "n": "N1927",
    "p": "PUB143",
    "d": "DRN30",
-   "s": ""
+   "s": "COT05"
   },
   {
    "n": "N1928",
@@ -3357,6 +3759,1056 @@
    "n": "N1955",
    "p": "PUB143",
    "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N0104",
+   "p": "PUB006",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N0182",
+   "p": "PUB007",
+   "d": "COT01",
+   "s": ""
+  },
+  {
+   "n": "N0937",
+   "p": "PUB057",
+   "d": "COT07",
+   "s": ""
+  },
+  {
+   "n": "N0969",
+   "p": "PUB057",
+   "d": "COT07",
+   "s": ""
+  },
+  {
+   "n": "N1007",
+   "p": "PUB052",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1230",
+   "p": "PUB111",
+   "d": "COT20",
+   "s": "COT01"
+  },
+  {
+   "n": "N1321",
+   "p": "PUB115",
+   "d": "COT11",
+   "s": ""
+  },
+  {
+   "n": "N1322",
+   "p": "PUB115",
+   "d": "COT11",
+   "s": ""
+  },
+  {
+   "n": "N1323",
+   "p": "PUB115",
+   "d": "COT11",
+   "s": "COT02"
+  },
+  {
+   "n": "N1324",
+   "p": "PUB115",
+   "d": "COT11",
+   "s": ""
+  },
+  {
+   "n": "N1325",
+   "p": "PUB115",
+   "d": "COT11",
+   "s": ""
+  },
+  {
+   "n": "N1326",
+   "p": "PUB115",
+   "d": "COT11",
+   "s": ""
+  },
+  {
+   "n": "N1327",
+   "p": "PUB115",
+   "d": "COT11",
+   "s": ""
+  },
+  {
+   "n": "N1328",
+   "p": "PUB115",
+   "d": "COT11",
+   "s": ""
+  },
+  {
+   "n": "N1329",
+   "p": "PUB115",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1330",
+   "p": "PUB115",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1331",
+   "p": "PUB115",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1332",
+   "p": "PUB115",
+   "d": "COT06",
+   "s": ""
+  },
+  {
+   "n": "N1333",
+   "p": "PUB115",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1334",
+   "p": "PUB115",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1335",
+   "p": "PUB115",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1336",
+   "p": "PUB115",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1337",
+   "p": "PUB115",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1338",
+   "p": "PUB115",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1339",
+   "p": "PUB115",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1340",
+   "p": "PUB115",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1341",
+   "p": "PUB115",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1342",
+   "p": "PUB115",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1343",
+   "p": "PUB115",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1344",
+   "p": "PUB115",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1345",
+   "p": "PUB115",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1346",
+   "p": "PUB115",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1491",
+   "p": "PUB121",
+   "d": "COT01",
+   "s": ""
+  },
+  {
+   "n": "N1492",
+   "p": "PUB121",
+   "d": "COT05",
+   "s": ""
+  },
+  {
+   "n": "N1493",
+   "p": "PUB121",
+   "d": "COT05",
+   "s": ""
+  },
+  {
+   "n": "N1494",
+   "p": "PUB121",
+   "d": "COT03",
+   "s": ""
+  },
+  {
+   "n": "N1495",
+   "p": "PUB121",
+   "d": "COT03",
+   "s": ""
+  },
+  {
+   "n": "N1496",
+   "p": "PUB121",
+   "d": "COT05",
+   "s": ""
+  },
+  {
+   "n": "N1497",
+   "p": "PUB121",
+   "d": "COT03",
+   "s": ""
+  },
+  {
+   "n": "N1498",
+   "p": "PUB121",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1499",
+   "p": "PUB121",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1500",
+   "p": "PUB121",
+   "d": "COT04",
+   "s": ""
+  },
+  {
+   "n": "N1911",
+   "p": "PUB143",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1912",
+   "p": "PUB143",
+   "d": "COT06",
+   "s": ""
+  },
+  {
+   "n": "N1913",
+   "p": "PUB143",
+   "d": "COT06",
+   "s": ""
+  },
+  {
+   "n": "N1914",
+   "p": "PUB143",
+   "d": "COT04",
+   "s": ""
+  },
+  {
+   "n": "N1915",
+   "p": "PUB143",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1916",
+   "p": "PUB143",
+   "d": "COT06",
+   "s": ""
+  },
+  {
+   "n": "N1917",
+   "p": "PUB143",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1918",
+   "p": "PUB143",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1919",
+   "p": "PUB143",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1930",
+   "p": "PUB143",
+   "d": "COT06",
+   "s": ""
+  },
+  {
+   "n": "N1931",
+   "p": "PUB143",
+   "d": "COT04",
+   "s": ""
+  },
+  {
+   "n": "N1932",
+   "p": "PUB143",
+   "d": "COT10",
+   "s": ""
+  },
+  {
+   "n": "N1934",
+   "p": "PUB143",
+   "d": "COT06",
+   "s": ""
+  },
+  {
+   "n": "N1935",
+   "p": "PUB143",
+   "d": "COT13",
+   "s": ""
+  },
+  {
+   "n": "N1936",
+   "p": "PUB143",
+   "d": "COT13",
+   "s": ""
+  },
+  {
+   "n": "N1937",
+   "p": "PUB143",
+   "d": "COT13",
+   "s": ""
+  },
+  {
+   "n": "N1942",
+   "p": "PUB143",
+   "d": "COT03",
+   "s": ""
+  },
+  {
+   "n": "N1943",
+   "p": "PUB143",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1947",
+   "p": "PUB143",
+   "d": "COT13",
+   "s": ""
+  },
+  {
+   "n": "N1949",
+   "p": "PUB143",
+   "d": "COT13",
+   "s": ""
+  },
+  {
+   "n": "N1950",
+   "p": "PUB143",
+   "d": "COT07",
+   "s": ""
+  },
+  {
+   "n": "N1954",
+   "p": "PUB143",
+   "d": "COT13",
+   "s": ""
+  },
+  {
+   "n": "N1962",
+   "p": "PUB143",
+   "d": "COT02",
+   "s": ""
+  },
+  {
+   "n": "N1963",
+   "p": "PUB143",
+   "d": "COT02",
+   "s": ""
+  },
+  {
+   "n": "N1975",
+   "p": "PUB143",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1493",
+   "p": "PUB143",
+   "d": "COT05",
+   "s": ""
+  },
+  {
+   "n": "N1500",
+   "p": "PUB143",
+   "d": "COT04",
+   "s": ""
+  },
+  {
+   "n": "N1976",
+   "p": "PUB144",
+   "d": "COT20",
+   "s": ""
+  },
+  {
+   "n": "N1977",
+   "p": "PUB144",
+   "d": "COT20",
+   "s": ""
+  },
+  {
+   "n": "N1978",
+   "p": "PUB144",
+   "d": "COT21",
+   "s": ""
+  },
+  {
+   "n": "N1980",
+   "p": "PUB144",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N1981",
+   "p": "PUB144",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N1983",
+   "p": "PUB144",
+   "d": "COT21",
+   "s": ""
+  },
+  {
+   "n": "N1984",
+   "p": "PUB144",
+   "d": "COT21",
+   "s": ""
+  },
+  {
+   "n": "N1985",
+   "p": "PUB144",
+   "d": "COT23",
+   "s": ""
+  },
+  {
+   "n": "N1986",
+   "p": "PUB144",
+   "d": "COT26",
+   "s": ""
+  },
+  {
+   "n": "N1987",
+   "p": "PUB144",
+   "d": "COT26",
+   "s": ""
+  },
+  {
+   "n": "N1988",
+   "p": "PUB144",
+   "d": "COT26",
+   "s": ""
+  },
+  {
+   "n": "N1989",
+   "p": "PUB144",
+   "d": "COT26",
+   "s": ""
+  },
+  {
+   "n": "N1990",
+   "p": "PUB144",
+   "d": "COT26",
+   "s": ""
+  },
+  {
+   "n": "N1991",
+   "p": "PUB144",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N1992",
+   "p": "PUB144",
+   "d": "COT20",
+   "s": ""
+  },
+  {
+   "n": "N1994",
+   "p": "PUB144",
+   "d": "COT20",
+   "s": ""
+  },
+  {
+   "n": "N1996",
+   "p": "PUB144",
+   "d": "COT26",
+   "s": ""
+  },
+  {
+   "n": "N1997",
+   "p": "PUB144",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N1998",
+   "p": "PUB144",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N1999",
+   "p": "PUB144",
+   "d": "COT25",
+   "s": ""
+  },
+  {
+   "n": "N2000",
+   "p": "PUB144",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N1913",
+   "p": "PUB144",
+   "d": "COT06",
+   "s": ""
+  },
+  {
+   "n": "N1916",
+   "p": "PUB144",
+   "d": "COT06",
+   "s": ""
+  },
+  {
+   "n": "N2003",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2004",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2005",
+   "p": "PUB145",
+   "d": "COT21",
+   "s": ""
+  },
+  {
+   "n": "N2006",
+   "p": "PUB145",
+   "d": "VSI28",
+   "s": "COT20"
+  },
+  {
+   "n": "N2007",
+   "p": "PUB145",
+   "d": "COT21",
+   "s": ""
+  },
+  {
+   "n": "N2008",
+   "p": "PUB145",
+   "d": "COT22",
+   "s": ""
+  },
+  {
+   "n": "N2009",
+   "p": "PUB145",
+   "d": "COT21",
+   "s": ""
+  },
+  {
+   "n": "N2011",
+   "p": "PUB145",
+   "d": "VSI28",
+   "s": "COT20"
+  },
+  {
+   "n": "N2012",
+   "p": "PUB145",
+   "d": "VSI28",
+   "s": "COT20"
+  },
+  {
+   "n": "N2013",
+   "p": "PUB145",
+   "d": "VSI28",
+   "s": "COT20"
+  },
+  {
+   "n": "N2014",
+   "p": "PUB145",
+   "d": "VSI28",
+   "s": "COT20"
+  },
+  {
+   "n": "N2015",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2016",
+   "p": "PUB145",
+   "d": "VSI28",
+   "s": "COT20"
+  },
+  {
+   "n": "N2017",
+   "p": "PUB145",
+   "d": "VSI28",
+   "s": "COT20"
+  },
+  {
+   "n": "N2018",
+   "p": "PUB145",
+   "d": "VSI28",
+   "s": "COT20"
+  },
+  {
+   "n": "N2019",
+   "p": "PUB145",
+   "d": "COT20",
+   "s": ""
+  },
+  {
+   "n": "N2020",
+   "p": "PUB145",
+   "d": "COT20",
+   "s": ""
+  },
+  {
+   "n": "N2022",
+   "p": "PUB145",
+   "d": "VSI28",
+   "s": "COT20"
+  },
+  {
+   "n": "N2023",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2024",
+   "p": "PUB145",
+   "d": "VSI28",
+   "s": "COT20"
+  },
+  {
+   "n": "N2025",
+   "p": "PUB145",
+   "d": "COT21",
+   "s": ""
+  },
+  {
+   "n": "N2026",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2029",
+   "p": "PUB145",
+   "d": "COT25",
+   "s": ""
+  },
+  {
+   "n": "N2030",
+   "p": "PUB145",
+   "d": "COT25",
+   "s": ""
+  },
+  {
+   "n": "N2031",
+   "p": "PUB145",
+   "d": "COT25",
+   "s": ""
+  },
+  {
+   "n": "N2032",
+   "p": "PUB145",
+   "d": "COT25",
+   "s": ""
+  },
+  {
+   "n": "N2033",
+   "p": "PUB145",
+   "d": "COT25",
+   "s": "VSI28"
+  },
+  {
+   "n": "N2034",
+   "p": "PUB145",
+   "d": "COT25",
+   "s": "VSI28"
+  },
+  {
+   "n": "N2035",
+   "p": "PUB145",
+   "d": "COT25",
+   "s": ""
+  },
+  {
+   "n": "N2036",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2039",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2040",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2042",
+   "p": "PUB145",
+   "d": "COT25",
+   "s": ""
+  },
+  {
+   "n": "N2043",
+   "p": "PUB145",
+   "d": "COT25",
+   "s": ""
+  },
+  {
+   "n": "N2044",
+   "p": "PUB145",
+   "d": "COT26",
+   "s": ""
+  },
+  {
+   "n": "N2045",
+   "p": "PUB145",
+   "d": "COT26",
+   "s": ""
+  },
+  {
+   "n": "N2046",
+   "p": "PUB145",
+   "d": "COT26",
+   "s": ""
+  },
+  {
+   "n": "N2047",
+   "p": "PUB145",
+   "d": "COT26",
+   "s": ""
+  },
+  {
+   "n": "N2049",
+   "p": "PUB145",
+   "d": "COT07",
+   "s": ""
+  },
+  {
+   "n": "N2050",
+   "p": "PUB145",
+   "d": "COT07",
+   "s": ""
+  },
+  {
+   "n": "N2051",
+   "p": "PUB145",
+   "d": "COT07",
+   "s": ""
+  },
+  {
+   "n": "N2053",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2054",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2055",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2056",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2057",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2058",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N2059",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": "VSI28"
+  },
+  {
+   "n": "N2060",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N1976",
+   "p": "PUB145",
+   "d": "COT20",
+   "s": ""
+  },
+  {
+   "n": "N1978",
+   "p": "PUB145",
+   "d": "COT21",
+   "s": ""
+  },
+  {
+   "n": "N1985",
+   "p": "PUB145",
+   "d": "COT23",
+   "s": ""
+  },
+  {
+   "n": "N1991",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N1998",
+   "p": "PUB145",
+   "d": "COT24",
+   "s": ""
+  },
+  {
+   "n": "N0457",
+   "p": "PUB121",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N2246",
+   "p": "PUB150",
+   "d": "COT02",
+   "s": ""
+  },
+  {
+   "n": "N2247",
+   "p": "PUB150",
+   "d": "COT02",
+   "s": ""
+  },
+  {
+   "n": "N2248",
+   "p": "PUB150",
+   "d": "COT12",
+   "s": ""
+  },
+  {
+   "n": "N2252",
+   "p": "PUB150",
+   "d": "COT12",
+   "s": ""
+  },
+  {
+   "n": "N2253",
+   "p": "PUB150",
+   "d": "COT12",
+   "s": ""
+  },
+  {
+   "n": "N2254",
+   "p": "PUB150",
+   "d": "COT02",
+   "s": ""
+  },
+  {
+   "n": "N2255",
+   "p": "PUB150",
+   "d": "COT02",
+   "s": ""
+  },
+  {
+   "n": "N2256",
+   "p": "PUB150",
+   "d": "COT12",
+   "s": ""
+  },
+  {
+   "n": "N2257",
+   "p": "PUB150",
+   "d": "COT12",
+   "s": ""
+  },
+  {
+   "n": "N2258",
+   "p": "PUB150",
+   "d": "COT12",
+   "s": ""
+  },
+  {
+   "n": "N2259",
+   "p": "PUB150",
+   "d": "COT02",
+   "s": ""
+  },
+  {
+   "n": "N2260",
+   "p": "PUB150",
+   "d": "COT12",
+   "s": ""
+  },
+  {
+   "n": "N2261",
+   "p": "PUB150",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N2262",
+   "p": "PUB150",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N2263",
+   "p": "PUB150",
+   "d": "COT12",
+   "s": ""
+  },
+  {
+   "n": "N2264",
+   "p": "PUB150",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N2265",
+   "p": "PUB150",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N2266",
+   "p": "PUB150",
+   "d": "COT12",
+   "s": ""
+  },
+  {
+   "n": "N2267",
+   "p": "PUB150",
+   "d": "COT12",
+   "s": ""
+  },
+  {
+   "n": "N2268",
+   "p": "PUB150",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N2269",
+   "p": "PUB150",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N2270",
+   "p": "PUB150",
+   "d": "COT12",
+   "s": ""
+  },
+  {
+   "n": "N2271",
+   "p": "PUB150",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N2272",
+   "p": "PUB150",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N2273",
+   "p": "PUB150",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N2274",
+   "p": "PUB150",
+   "d": "COT08",
+   "s": ""
+  },
+  {
+   "n": "N1329",
+   "p": "PUB150",
+   "d": "COT09",
+   "s": ""
+  },
+  {
+   "n": "N1498",
+   "p": "PUB150",
+   "d": "COT08",
    "s": ""
   }
  ]
