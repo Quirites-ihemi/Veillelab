@@ -3,6 +3,7 @@ import { navigate } from '../lib/router.js'
 import { searchMatcher, searchText } from '../lib/searchFamilies.js'
 import { domainLabel } from './Home.jsx'
 import { track } from '../lib/analytics.js'
+import { thesaurusLookup, publicationsForCodes } from '../lib/thesaurus.js'
 import '../publications.css'
 
 // Thèmes d'une publication : son domaine, découpé quand il en réunit plusieurs
@@ -72,8 +73,12 @@ export default function Publications({ data, args = [] }) {
 
   const results = useMemo(() => {
     const q = query.trim()
-    if (!q) return { exact: filtered.map(p => ({ p })), near: [], inText: [], also: [] }
+    if (!q) return { exact: filtered.map(p => ({ p })), near: [], inText: [], also: [], thes: null }
     const cq = canon(q)
+    // Thésaurus d'abord : les publications dont des éléments sont rattachés au(x) descripteur(s) trouvé(s).
+    const thes = thesaurusLookup(data.thesaurus, q)
+    const thesPubs = thes ? publicationsForCodes(data.thesaurus, thes.codes) : new Map()
+    const labelOf = new Map((data.nodes || []).map(n => [`${n.publication_id}|${n.node_id}`, n.libelle]))
     const m = searchMatcher(cq)
     const direct = t => m.testDirect(stripNarrower(canon(t), cq))
     const loose = t => m.test(canon(t))
@@ -81,6 +86,8 @@ export default function Publications({ data, args = [] }) {
     for (const p of filtered) {
       const meta = [p.titre, p.organisme_producteur, p.domaine, p.type_document, p.publication_id].join(' ')
       const labels = labelsByPub.get(p.publication_id) || []
+      const tn = thesPubs.get(p.publication_id)
+      if (tn) { exact.push({ p, why: `par le thésaurus (${tn.length} élément${tn.length > 1 ? 's' : ''})`, sample: labelOf.get(`${p.publication_id}|${tn[0]}`) || '', rank: 0, n: tn.length }); continue }
       if (direct(meta)) { exact.push({ p, why: 'dans le titre ou la fiche', rank: 0 }); continue }
       const hits = labels.filter(l => direct(l.text))
       if (hits.length) { exact.push({ p, why: `dans ${hits.length} élément${hits.length > 1 ? 's' : ''} de la publication`, sample: hits[0].label, rank: 1, n: hits.length }); continue }
@@ -102,8 +109,8 @@ export default function Publications({ data, args = [] }) {
       if (count) inText.push({ p, why: `dans le texte (${count} passage${count > 1 ? 's' : ''})`, sample, n: count })
     }
     inText.sort((a, b) => b.n - a.n)
-    return { exact, near, inText, also: m.alsoSearched }
-  }, [query, filtered, labelsByPub, textsByPub])
+    return { exact, near, inText, also: m.alsoSearched, thes }
+  }, [query, filtered, labelsByPub, textsByPub, data.thesaurus, data.nodes])
 
   // Recherche validée sans aucun résultat : signalée (anonymement) pour enrichir les familles de termes.
   const noResult = !!initialQuery && results.exact.length + results.near.length + results.inText.length === 0
@@ -154,6 +161,11 @@ export default function Publications({ data, args = [] }) {
 
     <section className="pl-results" aria-live="polite">
       <h2>{query.trim() ? <>{results.exact.length} publication{results.exact.length > 1 ? 's' : ''} sur « {query.trim()} »</> : <>{results.exact.length} publication{results.exact.length > 1 ? 's' : ''}</>}{theme ? <> · thème {theme}</> : ''}</h2>
+      {results.thes && <div className="pl-thes">
+        <p><span className="pl-thes-k">Thésaurus</span> {results.thes.hit.map((d, i) => <React.Fragment key={d.code}>{i ? ' · ' : ''}<strong title={d.definition || ''}>{d.label}</strong></React.Fragment>)}
+          {results.thes.hit.some(d => (d.ts || []).length) && <span className="pl-thes-ts"> (avec ses sujets plus précis)</span>}</p>
+        {results.thes.related.length > 0 && <p className="pl-thes-ta">Voir aussi : {results.thes.related.map(l => <button key={l} type="button" onClick={() => { setQuery(l); navigate(['publications', 'recherche', l], { replace: true }) }}>{l}</button>)}</p>}
+      </div>}
       {results.exact.length ? <div className="pl-grid">{results.exact.map(r => <Card key={r.p.publication_id} {...r}/>)}</div>
         : (results.near.length || results.inText.length) ? <p className="pl-empty">Aucune publication ne traite directement de ce sujet ; voyez les résultats ci-dessous.</p> : null}
       {results.near.length > 0 && <>

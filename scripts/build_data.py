@@ -126,9 +126,25 @@ for (sn, label), g in TN.groupby([TN.suivi_id.str[:5], 'notion'], sort=True):
             sel[r.publication_id].append(r.node_id)
     notions.append({'sn': sn, 'label': label, 'selections': sel})
 
+# Thésaurus (facultatif) : descripteurs et rattachements des éléments.
+thesaurus = None
+if 'THESAURUS' in S and 'THESAURUS_RATTACHEMENTS' in S:
+    TH = S['THESAURUS'].dropna(how='all').fillna('')
+    TA_ = S['THESAURUS_RATTACHEMENTS'].dropna(how='all').fillna('')
+    split = lambda v: [x.strip() for x in str(v).split(';') if x.strip()]
+    descs = [{'code': r.code, 'label': r.descripteur, 'domaine': r.domaine, 'tg': split(r.terme_generique),
+              'ep': split(r.termes_equivalents), 'ta': split(r.termes_associes), 'definition': r.definition} for r in TH.itertuples()]
+    for d in descs:
+        d['ts'] = [x['label'] for x in descs if d['label'] in x['tg']]
+    thesaurus = {'descripteurs': descs,
+                 'rattachements': [{'n': r.node_id, 'p': r.publication_id, 'd': r.descripteur, 's': r.descripteur_secondaire} for r in TA_.itertuples()]}
+
 out_files = {'publications': publications, 'nodes': nodes, 'relations': rels, 'contents': contents,
              'treatments': treatments, 'expertise_nodes': expertise_nodes, 'expertise_edges': expertise_edges,
              'chronology_elements': chrono_el, 'chronology_provenances': chrono_pr, '_notions': notions}
 for k, v in out_files.items():
     json.dump(v, open(os.path.join(out, k + '.json'), 'w'), ensure_ascii=False, indent=2)
+if thesaurus:
+    json.dump(thesaurus, open(os.path.join(out, 'thesaurus.json'), 'w'), ensure_ascii=False, indent=1)
+    print('thesaurus', len(thesaurus['descripteurs']), len(thesaurus['rattachements']))
 print({k: len(v) for k, v in out_files.items()})

@@ -1,0 +1,3363 @@
+{
+ "descripteurs": [
+  {
+   "code": "VSI01",
+   "label": "Violences sexuelles",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Atteintes aux personnes"
+   ],
+   "ep": [
+    "infractions à caractère sexuel",
+    "actes sexuels non désirés",
+    "abus sexuels",
+    "atteintes sexuelles"
+   ],
+   "ta": [
+    "Révélation des violences",
+    "Prévention des violences sexuelles"
+   ],
+   "definition": "Tout acte à caractère sexuel commis sans consentement, en ligne ou hors ligne. Descripteur générique : préférer un spécifique quand c'est possible.",
+   "ts": [
+    "Viol",
+    "Agression sexuelle",
+    "Violences sexuelles sur mineurs",
+    "Violences sexuelles intrafamiliales",
+    "Cyberviolences sexuelles",
+    "Harcèlement sexuel",
+    "Exploitation sexuelle"
+   ]
+  },
+  {
+   "code": "VSI02",
+   "label": "Viol",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Violences sexuelles"
+   ],
+   "ep": [
+    "viols"
+   ],
+   "ta": [
+    "Agression sexuelle"
+   ],
+   "definition": "Acte de pénétration sexuelle ou bucco-génital commis avec violence, contrainte, menace ou surprise (définition élargie en 2021 pour les mineurs).",
+   "ts": []
+  },
+  {
+   "code": "VSI03",
+   "label": "Agression sexuelle",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Violences sexuelles"
+   ],
+   "ep": [
+    "agressions sexuelles",
+    "attouchements"
+   ],
+   "ta": [
+    "Viol"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "VSI04",
+   "label": "Violences sexuelles sur mineurs",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Violences sexuelles"
+   ],
+   "ep": [
+    "pédophilie",
+    "pédocriminalité",
+    "abus sexuels sur mineurs",
+    "infractions sexuelles sur mineurs",
+    "violences sexuelles sur enfants"
+   ],
+   "ta": [
+    "Mineurs victimes",
+    "Protection de l'enfance"
+   ],
+   "definition": "Violences sexuelles dont la victime a moins de 18 ans, quel que soit l'auteur.",
+   "ts": [
+    "Exploitation sexuelle des mineurs",
+    "Contenus d'abus sexuels sur mineurs",
+    "Exposition des mineurs à la pornographie"
+   ]
+  },
+  {
+   "code": "VSI05",
+   "label": "Violences sexuelles intrafamiliales",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Violences sexuelles"
+   ],
+   "ep": [
+    "inceste",
+    "violences sexuelles incestueuses"
+   ],
+   "ta": [
+    "Violences intrafamiliales",
+    "Violences sexuelles sur mineurs"
+   ],
+   "definition": "Violences sexuelles commises par un membre de la famille (parent, beau-parent, fratrie, cousins…).",
+   "ts": []
+  },
+  {
+   "code": "VSI06",
+   "label": "Exploitation sexuelle des mineurs",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Exploitation sexuelle",
+    "Violences sexuelles sur mineurs"
+   ],
+   "ep": [
+    "prostitution des mineurs",
+    "proxénétisme de mineurs",
+    "contrepartie à un acte sexuel"
+   ],
+   "ta": [
+    "Traite des êtres humains (autre domaine)"
+   ],
+   "definition": "Obtention d'actes ou de contenus sexuels d'un mineur contre rémunération, avantage ou promesse.",
+   "ts": []
+  },
+  {
+   "code": "VSI07",
+   "label": "Contenus d'abus sexuels sur mineurs",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Violences sexuelles sur mineurs"
+   ],
+   "ep": [
+    "pédopornographie",
+    "CSAM",
+    "images pédocriminelles"
+   ],
+   "ta": [
+    "Cyberviolences sexuelles",
+    "Cybercriminalité (autre domaine)"
+   ],
+   "definition": "Images ou vidéos représentant des abus sexuels sur mineurs, y compris générées par IA.",
+   "ts": []
+  },
+  {
+   "code": "VSI08",
+   "label": "Cyberviolences sexuelles",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Violences sexuelles"
+   ],
+   "ep": [
+    "violences sexuelles en ligne",
+    "contenus sexuels non sollicités",
+    "revenge porn",
+    "deepfakes sexuels",
+    "cyberharcèlement sexuel"
+   ],
+   "ta": [
+    "Sextorsion",
+    "Exposition à la pornographie"
+   ],
+   "definition": "Violences sexuelles commises au moyen d'outils numériques.",
+   "ts": [
+    "Sextorsion"
+   ]
+  },
+  {
+   "code": "VSI09",
+   "label": "Sextorsion",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Cyberviolences sexuelles"
+   ],
+   "ep": [
+    "extorsion sexuelle",
+    "chantage sexuel en ligne"
+   ],
+   "ta": [
+    "Contenus d'abus sexuels sur mineurs"
+   ],
+   "definition": "Chantage à la diffusion d'images intimes pour obtenir de l'argent ou d'autres contenus.",
+   "ts": []
+  },
+  {
+   "code": "VSI10",
+   "label": "Exposition des mineurs à la pornographie",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Violences sexuelles sur mineurs"
+   ],
+   "ep": [
+    "pornographie",
+    "accès des mineurs à la pornographie"
+   ],
+   "ta": [
+    "Cyberviolences sexuelles"
+   ],
+   "definition": "Exposition, subie ou recherchée, de mineurs à des contenus pornographiques.",
+   "ts": []
+  },
+  {
+   "code": "VSI11",
+   "label": "Violences intrafamiliales",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Atteintes aux personnes"
+   ],
+   "ep": [
+    "VIF",
+    "violences familiales",
+    "violences intrafamiliales non conjugales"
+   ],
+   "ta": [
+    "Violences sexuelles intrafamiliales",
+    "Protection de l'enfance"
+   ],
+   "definition": "Violences commises au sein de la famille. Les violences au sein du couple ont leur propre descripteur.",
+   "ts": [
+    "Violences intrafamiliales sur mineurs",
+    "Violences conjugales"
+   ]
+  },
+  {
+   "code": "VSI12",
+   "label": "Violences intrafamiliales sur mineurs",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Violences intrafamiliales"
+   ],
+   "ep": [
+    "maltraitance des enfants",
+    "violences physiques intrafamiliales sur mineurs",
+    "violences éducatives"
+   ],
+   "ta": [
+    "Mineurs victimes",
+    "Protection de l'enfance"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "VSI13",
+   "label": "Violences conjugales",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Violences intrafamiliales"
+   ],
+   "ep": [
+    "violences au sein du couple",
+    "violences entre partenaires",
+    "violences entre conjoints"
+   ],
+   "ta": [
+    "Homicide conjugal",
+    "Dispositifs de protection des victimes"
+   ],
+   "definition": "",
+   "ts": [
+    "Homicide conjugal"
+   ]
+  },
+  {
+   "code": "VSI14",
+   "label": "Homicide conjugal",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Violences conjugales"
+   ],
+   "ep": [
+    "féminicide",
+    "morts violentes au sein du couple",
+    "homicide au sein du couple",
+    "tentative d'homicide conjugal"
+   ],
+   "ta": [
+    "Violences conjugales"
+   ],
+   "definition": "Homicide ou tentative d'homicide commis par un conjoint ou ex-conjoint.",
+   "ts": []
+  },
+  {
+   "code": "VSI15",
+   "label": "Harcèlement",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Atteintes aux personnes"
+   ],
+   "ep": [
+    "harcèlement moral",
+    "harcèlement scolaire"
+   ],
+   "ta": [
+    "Cyberviolences sexuelles"
+   ],
+   "definition": "",
+   "ts": [
+    "Harcèlement sexuel"
+   ]
+  },
+  {
+   "code": "VSI16",
+   "label": "Mineurs victimes",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [],
+   "ep": [
+    "enfants victimes",
+    "victimes mineures"
+   ],
+   "ta": [
+    "Violences sexuelles sur mineurs",
+    "Violences intrafamiliales sur mineurs"
+   ],
+   "definition": "Descripteur de public : à utiliser quand l'élément porte sur les victimes mineures en général.",
+   "ts": []
+  },
+  {
+   "code": "VSI17",
+   "label": "Auteurs de violences sexuelles et intrafamiliales",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [],
+   "ep": [
+    "agresseurs",
+    "mis en cause",
+    "auteurs mineurs",
+    "violences agies"
+   ],
+   "ta": [
+    "Prévention des violences sexuelles"
+   ],
+   "definition": "Profil, nombre et caractéristiques des auteurs et des personnes mises en cause.",
+   "ts": []
+  },
+  {
+   "code": "VSI18",
+   "label": "Révélation des violences",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [],
+   "ep": [
+    "libération de la parole",
+    "dénonciation différée",
+    "signalement",
+    "dépôt de plainte",
+    "plainte"
+   ],
+   "ta": [
+    "Prise en charge des victimes"
+   ],
+   "definition": "Moment, destinataire et délai de la révélation ou du signalement des faits.",
+   "ts": []
+  },
+  {
+   "code": "VSI19",
+   "label": "Prévention des violences sexuelles",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [],
+   "ep": [
+    "prévention",
+    "repérage",
+    "détection des signaux faibles",
+    "éducation à la sexualité"
+   ],
+   "ta": [
+    "Protection de l'enfance",
+    "Formation des professionnels"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "VSI20",
+   "label": "Prise en charge des victimes",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [],
+   "ep": [
+    "accompagnement des victimes",
+    "accueil des victimes",
+    "soins",
+    "parcours de soins",
+    "réparation"
+   ],
+   "ta": [
+    "Révélation des violences",
+    "Conséquences sur la santé des victimes"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "VSI21",
+   "label": "Protection de l'enfance",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [],
+   "ep": [
+    "aide sociale à l'enfance",
+    "ASE",
+    "protection judiciaire de la jeunesse",
+    "PJJ"
+   ],
+   "ta": [
+    "Mineurs victimes",
+    "Prévention des violences sexuelles"
+   ],
+   "definition": "Dispositifs et institutions de protection des mineurs, et jeunes qu'ils suivent.",
+   "ts": []
+  },
+  {
+   "code": "VSI22",
+   "label": "Réponse pénale",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [],
+   "ep": [
+    "sanctions",
+    "poursuites",
+    "classement sans suite",
+    "justice pénale"
+   ],
+   "ta": [
+    "Révélation des violences"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "VSI23",
+   "label": "Dispositifs de protection des victimes",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [],
+   "ep": [
+    "ordonnance de protection",
+    "téléphone grave danger",
+    "bracelet anti-rapprochement"
+   ],
+   "ta": [
+    "Violences conjugales"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "VSI24",
+   "label": "Formation des professionnels",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [],
+   "ep": [
+    "formation",
+    "spécialisation des professionnels"
+   ],
+   "ta": [
+    "Prévention des violences sexuelles",
+    "Prise en charge des victimes"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "VSI25",
+   "label": "Conséquences sur la santé des victimes",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [],
+   "ep": [
+    "santé mentale des victimes",
+    "troubles psychiques",
+    "idées suicidaires",
+    "santé perçue"
+   ],
+   "ta": [
+    "Prise en charge des victimes"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "VSI26",
+   "label": "Mesure des violences",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [],
+   "ep": [
+    "statistiques",
+    "victimes enregistrées",
+    "enquêtes de victimation",
+    "enquête VAVISA",
+    "données de sécurité intérieure"
+   ],
+   "ta": [],
+   "definition": "Sources, méthodes et limites de la mesure statistique des violences.",
+   "ts": []
+  },
+  {
+   "code": "VSI27",
+   "label": "Harcèlement sexuel",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Violences sexuelles",
+    "Harcèlement"
+   ],
+   "ep": [
+    "outrage sexiste",
+    "harcèlement de rue"
+   ],
+   "ta": [
+    "Cyberviolences sexuelles"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "VSI28",
+   "label": "Exploitation sexuelle",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Violences sexuelles"
+   ],
+   "ep": [
+    "prostitution",
+    "proxénétisme",
+    "exploitation sexuelle forcée"
+   ],
+   "ta": [
+    "Traite des êtres humains (autre domaine)"
+   ],
+   "definition": "Exploitation de la sexualité d'autrui à des fins de profit, quel que soit l'âge de la victime.",
+   "ts": [
+    "Exploitation sexuelle des mineurs"
+   ]
+  },
+  {
+   "code": "DRN01",
+   "label": "Drogues",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [],
+   "ep": [
+    "stupéfiants",
+    "substances psychoactives",
+    "drogues illicites"
+   ],
+   "ta": [
+    "Narcotrafic"
+   ],
+   "definition": "Produits psychoactifs illicites ou détournés, leurs usages et leurs effets. Pour le trafic, voir Narcotrafic (descripteur distinct).",
+   "ts": [
+    "Cocaïne",
+    "Crack",
+    "Cannabis",
+    "Héroïne et opioïdes",
+    "Drogues de synthèse",
+    "Protoxyde d'azote",
+    "Médicaments détournés",
+    "Usages de drogues",
+    "Conséquences sanitaires des drogues"
+   ]
+  },
+  {
+   "code": "DRN02",
+   "label": "Cocaïne",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Drogues"
+   ],
+   "ep": [
+    "chlorhydrate de cocaïne"
+   ],
+   "ta": [
+    "Crack",
+    "Narcotrafic"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN03",
+   "label": "Crack",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Drogues"
+   ],
+   "ep": [
+    "cocaïne basée",
+    "free base"
+   ],
+   "ta": [
+    "Cocaïne",
+    "Scènes ouvertes de consommation"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN04",
+   "label": "Cannabis",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Drogues"
+   ],
+   "ep": [
+    "herbe",
+    "résine",
+    "haschich"
+   ],
+   "ta": [],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN05",
+   "label": "Héroïne et opioïdes",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Drogues"
+   ],
+   "ep": [
+    "héroïne",
+    "opium",
+    "opioïdes",
+    "fentanyl",
+    "nitazènes",
+    "orphines",
+    "opioïdes de synthèse"
+   ],
+   "ta": [
+    "Réduction des risques et soins"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN06",
+   "label": "Drogues de synthèse",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Drogues"
+   ],
+   "ep": [
+    "cathinones",
+    "MDMA",
+    "ecstasy",
+    "kétamine",
+    "amphétamines",
+    "méthamphétamine",
+    "cannabinoïdes de synthèse",
+    "nouveaux produits de synthèse",
+    "NPS",
+    "précurseurs"
+   ],
+   "ta": [
+    "Médicaments détournés"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN07",
+   "label": "Protoxyde d'azote",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Drogues"
+   ],
+   "ep": [
+    "proto",
+    "gaz hilarant"
+   ],
+   "ta": [
+    "Usages de drogues"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN08",
+   "label": "Médicaments détournés",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Drogues"
+   ],
+   "ep": [
+    "médicaments stupéfiants",
+    "mésusage de médicaments"
+   ],
+   "ta": [
+    "Criminalité pharmaceutique"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN09",
+   "label": "Usages de drogues",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Drogues"
+   ],
+   "ep": [
+    "consommation de drogues",
+    "usagers",
+    "consommateurs",
+    "polyconsommation",
+    "chemsex",
+    "usages festifs"
+   ],
+   "ta": [
+    "Conséquences sanitaires des drogues",
+    "Réduction des risques et soins"
+   ],
+   "definition": "",
+   "ts": [
+    "Scènes ouvertes de consommation"
+   ]
+  },
+  {
+   "code": "DRN10",
+   "label": "Scènes ouvertes de consommation",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Usages de drogues"
+   ],
+   "ep": [
+    "scènes de crack",
+    "consommation dans l'espace public"
+   ],
+   "ta": [
+    "Crack",
+    "Tranquillité publique (autre domaine)"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN11",
+   "label": "Conséquences sanitaires des drogues",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Drogues"
+   ],
+   "ep": [
+    "intoxications",
+    "overdoses",
+    "surdoses",
+    "décès liés aux drogues",
+    "addiction",
+    "dommages sanitaires"
+   ],
+   "ta": [
+    "Réduction des risques et soins"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN12",
+   "label": "Réduction des risques et soins",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Politiques des drogues"
+   ],
+   "ep": [
+    "RdR",
+    "naloxone",
+    "salles de consommation",
+    "haltes soins addictions",
+    "prise en charge des usagers",
+    "accès aux soins",
+    "prévention des addictions"
+   ],
+   "ta": [
+    "Usages de drogues"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN13",
+   "label": "Politiques des drogues",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [],
+   "ep": [
+    "prohibition",
+    "politique publique des drogues",
+    "réponses sanitaires et sécuritaires"
+   ],
+   "ta": [
+    "Répression de l'usage",
+    "Lutte contre le narcotrafic"
+   ],
+   "definition": "",
+   "ts": [
+    "Réduction des risques et soins",
+    "Répression de l'usage",
+    "Lutte contre le narcotrafic"
+   ]
+  },
+  {
+   "code": "DRN14",
+   "label": "Répression de l'usage",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Politiques des drogues"
+   ],
+   "ep": [
+    "amende forfaitaire délictuelle",
+    "AFD",
+    "infractions d'usage",
+    "usage de stupéfiants"
+   ],
+   "ta": [
+    "Lutte contre le narcotrafic"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN15",
+   "label": "Observation des drogues",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [],
+   "ep": [
+    "TREND",
+    "SINTES",
+    "surveillance des drogues",
+    "eaux usées",
+    "alerte précoce",
+    "indicateurs"
+   ],
+   "ta": [],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN20",
+   "label": "Narcotrafic",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Criminalité organisée (autre domaine)"
+   ],
+   "ep": [
+    "trafic de stupéfiants",
+    "trafic de drogue",
+    "ILS",
+    "infractions liées aux stupéfiants"
+   ],
+   "ta": [
+    "Drogues"
+   ],
+   "definition": "Production, transport et vente illicites de drogues. Distinct de Drogues (usages, santé).",
+   "ts": [
+    "Routes et logistique du trafic",
+    "Marchés de détail",
+    "Marchés de drogues en ligne",
+    "Violences liées au narcotrafic",
+    "Corruption liée au narcotrafic",
+    "Réseaux de trafic",
+    "Offre de drogues",
+    "Lutte contre le narcotrafic",
+    "Criminalité pharmaceutique"
+   ]
+  },
+  {
+   "code": "DRN21",
+   "label": "Routes et logistique du trafic",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Narcotrafic"
+   ],
+   "ep": [
+    "corridors",
+    "routes de la drogue",
+    "mules",
+    "fret maritime",
+    "conteneurs",
+    "semi-submersibles",
+    "drones"
+   ],
+   "ta": [
+    "Ports et vulnérabilités portuaires"
+   ],
+   "definition": "",
+   "ts": [
+    "Ports et vulnérabilités portuaires"
+   ]
+  },
+  {
+   "code": "DRN22",
+   "label": "Ports et vulnérabilités portuaires",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Routes et logistique du trafic"
+   ],
+   "ep": [
+    "contrôles portuaires",
+    "chaîne logistique portuaire",
+    "ports secondaires"
+   ],
+   "ta": [
+    "Corruption liée au narcotrafic"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN23",
+   "label": "Marchés de détail",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Narcotrafic"
+   ],
+   "ep": [
+    "points de deal",
+    "deal",
+    "livraison à domicile",
+    "vente de rue"
+   ],
+   "ta": [
+    "Violences liées au narcotrafic"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN24",
+   "label": "Marchés de drogues en ligne",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Narcotrafic"
+   ],
+   "ep": [
+    "darknet",
+    "dark web",
+    "dark markets",
+    "cryptomarchés",
+    "vente en ligne"
+   ],
+   "ta": [
+    "Cybercriminalité (autre domaine)"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN25",
+   "label": "Violences liées au narcotrafic",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Narcotrafic"
+   ],
+   "ep": [
+    "règlements de comptes",
+    "narchomicides",
+    "violences commanditées",
+    "recrutement de jeunes"
+   ],
+   "ta": [
+    "Marchés de détail"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN26",
+   "label": "Corruption liée au narcotrafic",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Narcotrafic"
+   ],
+   "ep": [
+    "corruption portuaire",
+    "corruption des institutions",
+    "État de droit"
+   ],
+   "ta": [
+    "Ports et vulnérabilités portuaires"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN27",
+   "label": "Réseaux de trafic",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Narcotrafic"
+   ],
+   "ep": [
+    "réseaux criminels",
+    "trafiquants",
+    "courtiers",
+    "organisations criminelles"
+   ],
+   "ta": [
+    "Lutte contre le narcotrafic"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN28",
+   "label": "Offre de drogues",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Narcotrafic"
+   ],
+   "ep": [
+    "saisies",
+    "prix",
+    "teneur",
+    "pureté",
+    "disponibilité des drogues",
+    "marché des drogues"
+   ],
+   "ta": [
+    "Observation des drogues"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN29",
+   "label": "Lutte contre le narcotrafic",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Politiques des drogues",
+    "Narcotrafic"
+   ],
+   "ep": [
+    "répression du trafic",
+    "enquêtes",
+    "démantèlement",
+    "coopération internationale",
+    "repentis",
+    "informateurs"
+   ],
+   "ta": [
+    "Corruption liée au narcotrafic"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "DRN30",
+   "label": "Criminalité pharmaceutique",
+   "domaine": "Drogues et narcotrafic",
+   "tg": [
+    "Narcotrafic"
+   ],
+   "ep": [
+    "faux médicaments",
+    "médicaments falsifiés",
+    "contrefaçon de médicaments"
+   ],
+   "ta": [
+    "Médicaments détournés",
+    "Criminalité environnementale (autre domaine)"
+   ],
+   "definition": "",
+   "ts": []
+  }
+ ],
+ "rattachements": [
+  {
+   "n": "N0220",
+   "p": "PUB008",
+   "d": "VSI01",
+   "s": ""
+  },
+  {
+   "n": "N0223",
+   "p": "PUB008",
+   "d": "VSI01",
+   "s": ""
+  },
+  {
+   "n": "N0224",
+   "p": "PUB008",
+   "d": "VSI01",
+   "s": ""
+  },
+  {
+   "n": "N0224",
+   "p": "PUB142",
+   "d": "VSI01",
+   "s": ""
+  },
+  {
+   "n": "N1852",
+   "p": "PUB142",
+   "d": "VSI01",
+   "s": ""
+  },
+  {
+   "n": "N1854",
+   "p": "PUB142",
+   "d": "VSI01",
+   "s": ""
+  },
+  {
+   "n": "N1855",
+   "p": "PUB142",
+   "d": "VSI01",
+   "s": ""
+  },
+  {
+   "n": "N1897",
+   "p": "PUB142",
+   "d": "VSI01",
+   "s": ""
+  },
+  {
+   "n": "N1898",
+   "p": "PUB142",
+   "d": "VSI04",
+   "s": ""
+  },
+  {
+   "n": "N0232",
+   "p": "PUB008",
+   "d": "VSI16",
+   "s": ""
+  },
+  {
+   "n": "N0235",
+   "p": "PUB008",
+   "d": "VSI16",
+   "s": ""
+  },
+  {
+   "n": "N1176",
+   "p": "PUB090",
+   "d": "VSI21",
+   "s": ""
+  },
+  {
+   "n": "N1171",
+   "p": "PUB090",
+   "d": "VSI22",
+   "s": ""
+  },
+  {
+   "n": "N0221",
+   "p": "PUB008",
+   "d": "VSI02",
+   "s": ""
+  },
+  {
+   "n": "N0231",
+   "p": "PUB008",
+   "d": "VSI02",
+   "s": "VSI04"
+  },
+  {
+   "n": "N0245",
+   "p": "PUB008",
+   "d": "VSI02",
+   "s": ""
+  },
+  {
+   "n": "N1853",
+   "p": "PUB142",
+   "d": "VSI02",
+   "s": ""
+  },
+  {
+   "n": "N0222",
+   "p": "PUB008",
+   "d": "VSI03",
+   "s": ""
+  },
+  {
+   "n": "N0230",
+   "p": "PUB008",
+   "d": "VSI04",
+   "s": "VSI26"
+  },
+  {
+   "n": "N0246",
+   "p": "PUB008",
+   "d": "VSI04",
+   "s": ""
+  },
+  {
+   "n": "N1091",
+   "p": "PUB031",
+   "d": "VSI04",
+   "s": "VSI18"
+  },
+  {
+   "n": "N1152",
+   "p": "PUB090",
+   "d": "VSI04",
+   "s": ""
+  },
+  {
+   "n": "N1154",
+   "p": "PUB090",
+   "d": "VSI04",
+   "s": ""
+  },
+  {
+   "n": "N1155",
+   "p": "PUB090",
+   "d": "VSI04",
+   "s": ""
+  },
+  {
+   "n": "N1157",
+   "p": "PUB090",
+   "d": "VSI04",
+   "s": ""
+  },
+  {
+   "n": "N1168",
+   "p": "PUB090",
+   "d": "VSI04",
+   "s": ""
+  },
+  {
+   "n": "N1088",
+   "p": "PUB031",
+   "d": "VSI05",
+   "s": "VSI04"
+  },
+  {
+   "n": "N1089",
+   "p": "PUB031",
+   "d": "VSI05",
+   "s": ""
+  },
+  {
+   "n": "N1093",
+   "p": "PUB031",
+   "d": "VSI05",
+   "s": "VSI04"
+  },
+  {
+   "n": "N1095",
+   "p": "PUB031",
+   "d": "VSI05",
+   "s": ""
+  },
+  {
+   "n": "N1097",
+   "p": "PUB031",
+   "d": "VSI05",
+   "s": ""
+  },
+  {
+   "n": "N1099",
+   "p": "PUB031",
+   "d": "VSI05",
+   "s": ""
+  },
+  {
+   "n": "N1875",
+   "p": "PUB142",
+   "d": "VSI05",
+   "s": ""
+  },
+  {
+   "n": "N1876",
+   "p": "PUB142",
+   "d": "VSI05",
+   "s": ""
+  },
+  {
+   "n": "N1877",
+   "p": "PUB142",
+   "d": "VSI05",
+   "s": ""
+  },
+  {
+   "n": "N1878",
+   "p": "PUB142",
+   "d": "VSI05",
+   "s": ""
+  },
+  {
+   "n": "N1879",
+   "p": "PUB142",
+   "d": "VSI05",
+   "s": ""
+  },
+  {
+   "n": "N1880",
+   "p": "PUB142",
+   "d": "VSI05",
+   "s": "VSI18"
+  },
+  {
+   "n": "N0225",
+   "p": "PUB008",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N0959",
+   "p": "PUB057",
+   "d": "VSI06",
+   "s": "VSI08"
+  },
+  {
+   "n": "N0225",
+   "p": "PUB142",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N1881",
+   "p": "PUB142",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N1882",
+   "p": "PUB142",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N1883",
+   "p": "PUB142",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N1884",
+   "p": "PUB142",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N1885",
+   "p": "PUB142",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N1886",
+   "p": "PUB142",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N1887",
+   "p": "PUB142",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N1888",
+   "p": "PUB142",
+   "d": "VSI06",
+   "s": "VSI21"
+  },
+  {
+   "n": "N1889",
+   "p": "PUB142",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N1890",
+   "p": "PUB142",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N0225",
+   "p": "PUB144",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N0225",
+   "p": "PUB145",
+   "d": "VSI06",
+   "s": ""
+  },
+  {
+   "n": "N2010",
+   "p": "PUB145",
+   "d": "VSI06",
+   "s": "VSI16"
+  },
+  {
+   "n": "N0957",
+   "p": "PUB057",
+   "d": "VSI07",
+   "s": ""
+  },
+  {
+   "n": "N0958",
+   "p": "PUB057",
+   "d": "VSI07",
+   "s": "VSI08"
+  },
+  {
+   "n": "N0960",
+   "p": "PUB057",
+   "d": "VSI07",
+   "s": ""
+  },
+  {
+   "n": "N0961",
+   "p": "PUB057",
+   "d": "VSI07",
+   "s": "VSI16"
+  },
+  {
+   "n": "N0970",
+   "p": "PUB057",
+   "d": "VSI07",
+   "s": ""
+  },
+  {
+   "n": "N1170",
+   "p": "PUB090",
+   "d": "VSI07",
+   "s": ""
+  },
+  {
+   "n": "N1867",
+   "p": "PUB142",
+   "d": "VSI08",
+   "s": ""
+  },
+  {
+   "n": "N1868",
+   "p": "PUB142",
+   "d": "VSI08",
+   "s": ""
+  },
+  {
+   "n": "N1869",
+   "p": "PUB142",
+   "d": "VSI08",
+   "s": ""
+  },
+  {
+   "n": "N1871",
+   "p": "PUB142",
+   "d": "VSI08",
+   "s": ""
+  },
+  {
+   "n": "N1872",
+   "p": "PUB142",
+   "d": "VSI08",
+   "s": ""
+  },
+  {
+   "n": "N1873",
+   "p": "PUB142",
+   "d": "VSI08",
+   "s": "VSI21"
+  },
+  {
+   "n": "N1874",
+   "p": "PUB142",
+   "d": "VSI08",
+   "s": ""
+  },
+  {
+   "n": "N1895",
+   "p": "PUB142",
+   "d": "VSI08",
+   "s": "VSI25"
+  },
+  {
+   "n": "N1903",
+   "p": "PUB142",
+   "d": "VSI08",
+   "s": ""
+  },
+  {
+   "n": "N0956",
+   "p": "PUB057",
+   "d": "VSI09",
+   "s": ""
+  },
+  {
+   "n": "N1870",
+   "p": "PUB142",
+   "d": "VSI09",
+   "s": ""
+  },
+  {
+   "n": "N1861",
+   "p": "PUB142",
+   "d": "VSI10",
+   "s": ""
+  },
+  {
+   "n": "N1862",
+   "p": "PUB142",
+   "d": "VSI10",
+   "s": ""
+  },
+  {
+   "n": "N1863",
+   "p": "PUB142",
+   "d": "VSI10",
+   "s": ""
+  },
+  {
+   "n": "N1864",
+   "p": "PUB142",
+   "d": "VSI10",
+   "s": ""
+  },
+  {
+   "n": "N1865",
+   "p": "PUB142",
+   "d": "VSI10",
+   "s": ""
+  },
+  {
+   "n": "N1866",
+   "p": "PUB142",
+   "d": "VSI10",
+   "s": "VSI21"
+  },
+  {
+   "n": "N1894",
+   "p": "PUB142",
+   "d": "VSI10",
+   "s": "VSI25"
+  },
+  {
+   "n": "N1901",
+   "p": "PUB142",
+   "d": "VSI10",
+   "s": ""
+  },
+  {
+   "n": "N1083",
+   "p": "PUB031",
+   "d": "VSI11",
+   "s": ""
+  },
+  {
+   "n": "N1084",
+   "p": "PUB031",
+   "d": "VSI11",
+   "s": "VSI26"
+  },
+  {
+   "n": "N1085",
+   "p": "PUB031",
+   "d": "VSI11",
+   "s": "VSI26"
+  },
+  {
+   "n": "N1101",
+   "p": "PUB031",
+   "d": "VSI11",
+   "s": "VSI16"
+  },
+  {
+   "n": "N1102",
+   "p": "PUB031",
+   "d": "VSI11",
+   "s": ""
+  },
+  {
+   "n": "N0233",
+   "p": "PUB008",
+   "d": "VSI12",
+   "s": ""
+  },
+  {
+   "n": "N0237",
+   "p": "PUB008",
+   "d": "VSI12",
+   "s": ""
+  },
+  {
+   "n": "N0241",
+   "p": "PUB008",
+   "d": "VSI12",
+   "s": ""
+  },
+  {
+   "n": "N1086",
+   "p": "PUB031",
+   "d": "VSI12",
+   "s": "VSI16"
+  },
+  {
+   "n": "N1094",
+   "p": "PUB031",
+   "d": "VSI12",
+   "s": ""
+  },
+  {
+   "n": "N1096",
+   "p": "PUB031",
+   "d": "VSI12",
+   "s": ""
+  },
+  {
+   "n": "N1514",
+   "p": "PUB124",
+   "d": "VSI14",
+   "s": ""
+  },
+  {
+   "n": "N1515",
+   "p": "PUB124",
+   "d": "VSI14",
+   "s": ""
+  },
+  {
+   "n": "N1516",
+   "p": "PUB124",
+   "d": "VSI14",
+   "s": ""
+  },
+  {
+   "n": "N1517",
+   "p": "PUB124",
+   "d": "VSI14",
+   "s": ""
+  },
+  {
+   "n": "N1518",
+   "p": "PUB124",
+   "d": "VSI14",
+   "s": ""
+  },
+  {
+   "n": "N1519",
+   "p": "PUB124",
+   "d": "VSI14",
+   "s": ""
+  },
+  {
+   "n": "N1520",
+   "p": "PUB124",
+   "d": "VSI14",
+   "s": "VSI16"
+  },
+  {
+   "n": "N0234",
+   "p": "PUB008",
+   "d": "VSI15",
+   "s": ""
+  },
+  {
+   "n": "N0251",
+   "p": "PUB008",
+   "d": "VSI15",
+   "s": ""
+  },
+  {
+   "n": "N0252",
+   "p": "PUB008",
+   "d": "VSI15",
+   "s": ""
+  },
+  {
+   "n": "N0253",
+   "p": "PUB008",
+   "d": "VSI15",
+   "s": ""
+  },
+  {
+   "n": "N0254",
+   "p": "PUB008",
+   "d": "VSI15",
+   "s": ""
+  },
+  {
+   "n": "N1259",
+   "p": "PUB112",
+   "d": "VSI15",
+   "s": ""
+  },
+  {
+   "n": "N0252",
+   "p": "PUB135",
+   "d": "VSI15",
+   "s": ""
+  },
+  {
+   "n": "N0209",
+   "p": "PUB008",
+   "d": "VSI16",
+   "s": ""
+  },
+  {
+   "n": "N0211",
+   "p": "PUB008",
+   "d": "VSI16",
+   "s": "VSI26"
+  },
+  {
+   "n": "N1087",
+   "p": "PUB031",
+   "d": "VSI16",
+   "s": ""
+  },
+  {
+   "n": "N1153",
+   "p": "PUB090",
+   "d": "VSI16",
+   "s": "VSI21"
+  },
+  {
+   "n": "N0238",
+   "p": "PUB008",
+   "d": "VSI17",
+   "s": "VSI04"
+  },
+  {
+   "n": "N1098",
+   "p": "PUB031",
+   "d": "VSI17",
+   "s": "VSI11"
+  },
+  {
+   "n": "N1856",
+   "p": "PUB142",
+   "d": "VSI17",
+   "s": "VSI13"
+  },
+  {
+   "n": "N1857",
+   "p": "PUB142",
+   "d": "VSI17",
+   "s": ""
+  },
+  {
+   "n": "N1900",
+   "p": "PUB142",
+   "d": "VSI17",
+   "s": ""
+  },
+  {
+   "n": "N0247",
+   "p": "PUB008",
+   "d": "VSI18",
+   "s": ""
+  },
+  {
+   "n": "N0249",
+   "p": "PUB008",
+   "d": "VSI18",
+   "s": ""
+  },
+  {
+   "n": "N1090",
+   "p": "PUB031",
+   "d": "VSI18",
+   "s": ""
+  },
+  {
+   "n": "N1163",
+   "p": "PUB090",
+   "d": "VSI18",
+   "s": ""
+  },
+  {
+   "n": "N1167",
+   "p": "PUB090",
+   "d": "VSI18",
+   "s": ""
+  },
+  {
+   "n": "N1859",
+   "p": "PUB142",
+   "d": "VSI18",
+   "s": ""
+  },
+  {
+   "n": "N1860",
+   "p": "PUB142",
+   "d": "VSI18",
+   "s": ""
+  },
+  {
+   "n": "N1899",
+   "p": "PUB142",
+   "d": "VSI18",
+   "s": ""
+  },
+  {
+   "n": "N1156",
+   "p": "PUB090",
+   "d": "VSI19",
+   "s": "VSI17"
+  },
+  {
+   "n": "N1161",
+   "p": "PUB090",
+   "d": "VSI19",
+   "s": ""
+  },
+  {
+   "n": "N1173",
+   "p": "PUB090",
+   "d": "VSI19",
+   "s": ""
+  },
+  {
+   "n": "N1174",
+   "p": "PUB090",
+   "d": "VSI19",
+   "s": ""
+  },
+  {
+   "n": "N1175",
+   "p": "PUB090",
+   "d": "VSI19",
+   "s": "VSI22"
+  },
+  {
+   "n": "N1180",
+   "p": "PUB090",
+   "d": "VSI19",
+   "s": "VSI24"
+  },
+  {
+   "n": "N1156",
+   "p": "PUB142",
+   "d": "VSI19",
+   "s": "VSI17"
+  },
+  {
+   "n": "N1902",
+   "p": "PUB142",
+   "d": "VSI19",
+   "s": ""
+  },
+  {
+   "n": "N1905",
+   "p": "PUB142",
+   "d": "VSI19",
+   "s": ""
+  },
+  {
+   "n": "N0248",
+   "p": "PUB008",
+   "d": "VSI20",
+   "s": ""
+  },
+  {
+   "n": "N0971",
+   "p": "PUB057",
+   "d": "VSI20",
+   "s": "VSI16"
+  },
+  {
+   "n": "N1159",
+   "p": "PUB090",
+   "d": "VSI20",
+   "s": ""
+  },
+  {
+   "n": "N1166",
+   "p": "PUB090",
+   "d": "VSI20",
+   "s": ""
+  },
+  {
+   "n": "N1169",
+   "p": "PUB090",
+   "d": "VSI20",
+   "s": ""
+  },
+  {
+   "n": "N1178",
+   "p": "PUB090",
+   "d": "VSI20",
+   "s": ""
+  },
+  {
+   "n": "N1179",
+   "p": "PUB090",
+   "d": "VSI20",
+   "s": ""
+  },
+  {
+   "n": "N0243",
+   "p": "PUB008",
+   "d": "VSI21",
+   "s": ""
+  },
+  {
+   "n": "N1158",
+   "p": "PUB090",
+   "d": "VSI21",
+   "s": ""
+  },
+  {
+   "n": "N1160",
+   "p": "PUB090",
+   "d": "VSI21",
+   "s": ""
+  },
+  {
+   "n": "N1165",
+   "p": "PUB090",
+   "d": "VSI21",
+   "s": ""
+  },
+  {
+   "n": "N1182",
+   "p": "PUB090",
+   "d": "VSI21",
+   "s": ""
+  },
+  {
+   "n": "N1184",
+   "p": "PUB090",
+   "d": "VSI21",
+   "s": ""
+  },
+  {
+   "n": "N1858",
+   "p": "PUB142",
+   "d": "VSI21",
+   "s": "VSI01"
+  },
+  {
+   "n": "N1164",
+   "p": "PUB090",
+   "d": "VSI22",
+   "s": ""
+  },
+  {
+   "n": "N1172",
+   "p": "PUB090",
+   "d": "VSI22",
+   "s": ""
+  },
+  {
+   "n": "N1181",
+   "p": "PUB090",
+   "d": "VSI22",
+   "s": ""
+  },
+  {
+   "n": "N1183",
+   "p": "PUB090",
+   "d": "VSI22",
+   "s": ""
+  },
+  {
+   "n": "N1521",
+   "p": "PUB124",
+   "d": "VSI23",
+   "s": ""
+  },
+  {
+   "n": "N1162",
+   "p": "PUB090",
+   "d": "VSI24",
+   "s": ""
+  },
+  {
+   "n": "N1177",
+   "p": "PUB090",
+   "d": "VSI24",
+   "s": "VSI18"
+  },
+  {
+   "n": "N1904",
+   "p": "PUB142",
+   "d": "VSI24",
+   "s": ""
+  },
+  {
+   "n": "N1891",
+   "p": "PUB142",
+   "d": "VSI25",
+   "s": "VSI01"
+  },
+  {
+   "n": "N1892",
+   "p": "PUB142",
+   "d": "VSI25",
+   "s": ""
+  },
+  {
+   "n": "N1893",
+   "p": "PUB142",
+   "d": "VSI25",
+   "s": ""
+  },
+  {
+   "n": "N0258",
+   "p": "PUB008",
+   "d": "VSI26",
+   "s": ""
+  },
+  {
+   "n": "N1092",
+   "p": "PUB031",
+   "d": "VSI26",
+   "s": ""
+  },
+  {
+   "n": "N1100",
+   "p": "PUB031",
+   "d": "VSI26",
+   "s": ""
+  },
+  {
+   "n": "N1906",
+   "p": "PUB142",
+   "d": "VSI26",
+   "s": ""
+  },
+  {
+   "n": "N1907",
+   "p": "PUB142",
+   "d": "VSI26",
+   "s": ""
+  },
+  {
+   "n": "N1908",
+   "p": "PUB142",
+   "d": "VSI26",
+   "s": ""
+  },
+  {
+   "n": "N1909",
+   "p": "PUB142",
+   "d": "VSI26",
+   "s": ""
+  },
+  {
+   "n": "N1254",
+   "p": "PUB112",
+   "d": "VSI27",
+   "s": ""
+  },
+  {
+   "n": "N1258",
+   "p": "PUB112",
+   "d": "VSI27",
+   "s": ""
+  },
+  {
+   "n": "N1979",
+   "p": "PUB144",
+   "d": "VSI28",
+   "s": ""
+  },
+  {
+   "n": "N1982",
+   "p": "PUB144",
+   "d": "VSI28",
+   "s": ""
+  },
+  {
+   "n": "N2037",
+   "p": "PUB145",
+   "d": "VSI28",
+   "s": "VSI20"
+  },
+  {
+   "n": "N2052",
+   "p": "PUB145",
+   "d": "VSI28",
+   "s": "VSI20"
+  },
+  {
+   "n": "N1220",
+   "p": "PUB111",
+   "d": "DRN20",
+   "s": ""
+  },
+  {
+   "n": "N1789",
+   "p": "PUB140",
+   "d": "DRN23",
+   "s": ""
+  },
+  {
+   "n": "N1788",
+   "p": "PUB140",
+   "d": "DRN27",
+   "s": ""
+  },
+  {
+   "n": "N0667",
+   "p": "PUB025",
+   "d": "DRN02",
+   "s": "DRN28"
+  },
+  {
+   "n": "N0668",
+   "p": "PUB025",
+   "d": "DRN02",
+   "s": ""
+  },
+  {
+   "n": "N0667",
+   "p": "PUB137",
+   "d": "DRN02",
+   "s": "DRN28"
+  },
+  {
+   "n": "N1721",
+   "p": "PUB137",
+   "d": "DRN02",
+   "s": "DRN09"
+  },
+  {
+   "n": "N0667",
+   "p": "PUB140",
+   "d": "DRN02",
+   "s": "DRN28"
+  },
+  {
+   "n": "N1790",
+   "p": "PUB140",
+   "d": "DRN02",
+   "s": "DRN28"
+  },
+  {
+   "n": "N0679",
+   "p": "PUB025",
+   "d": "DRN04",
+   "s": "DRN28"
+  },
+  {
+   "n": "N0680",
+   "p": "PUB025",
+   "d": "DRN04",
+   "s": ""
+  },
+  {
+   "n": "N0679",
+   "p": "PUB137",
+   "d": "DRN04",
+   "s": "DRN28"
+  },
+  {
+   "n": "N0688",
+   "p": "PUB025",
+   "d": "DRN05",
+   "s": "DRN28"
+  },
+  {
+   "n": "N0689",
+   "p": "PUB025",
+   "d": "DRN05",
+   "s": "DRN06"
+  },
+  {
+   "n": "N1726",
+   "p": "PUB137",
+   "d": "DRN05",
+   "s": ""
+  },
+  {
+   "n": "N1730",
+   "p": "PUB137",
+   "d": "DRN05",
+   "s": ""
+  },
+  {
+   "n": "N1791",
+   "p": "PUB140",
+   "d": "DRN05",
+   "s": ""
+  },
+  {
+   "n": "N1792",
+   "p": "PUB140",
+   "d": "DRN05",
+   "s": ""
+  },
+  {
+   "n": "N1798",
+   "p": "PUB140",
+   "d": "DRN05",
+   "s": "DRN02"
+  },
+  {
+   "n": "N0690",
+   "p": "PUB025",
+   "d": "DRN06",
+   "s": "DRN21"
+  },
+  {
+   "n": "N0691",
+   "p": "PUB025",
+   "d": "DRN06",
+   "s": ""
+  },
+  {
+   "n": "N0692",
+   "p": "PUB025",
+   "d": "DRN06",
+   "s": ""
+  },
+  {
+   "n": "N1723",
+   "p": "PUB137",
+   "d": "DRN06",
+   "s": ""
+  },
+  {
+   "n": "N1724",
+   "p": "PUB137",
+   "d": "DRN06",
+   "s": ""
+  },
+  {
+   "n": "N1725",
+   "p": "PUB137",
+   "d": "DRN06",
+   "s": "DRN12"
+  },
+  {
+   "n": "N1793",
+   "p": "PUB140",
+   "d": "DRN06",
+   "s": ""
+  },
+  {
+   "n": "N1794",
+   "p": "PUB140",
+   "d": "DRN06",
+   "s": ""
+  },
+  {
+   "n": "N1795",
+   "p": "PUB140",
+   "d": "DRN06",
+   "s": ""
+  },
+  {
+   "n": "N1803",
+   "p": "PUB140",
+   "d": "DRN06",
+   "s": ""
+  },
+  {
+   "n": "N1813",
+   "p": "PUB140",
+   "d": "DRN06",
+   "s": ""
+  },
+  {
+   "n": "N1796",
+   "p": "PUB140",
+   "d": "DRN07",
+   "s": ""
+  },
+  {
+   "n": "N1804",
+   "p": "PUB140",
+   "d": "DRN07",
+   "s": ""
+  },
+  {
+   "n": "N0681",
+   "p": "PUB025",
+   "d": "DRN08",
+   "s": ""
+  },
+  {
+   "n": "N1716",
+   "p": "PUB137",
+   "d": "DRN08",
+   "s": ""
+  },
+  {
+   "n": "N1716",
+   "p": "PUB143",
+   "d": "DRN08",
+   "s": ""
+  },
+  {
+   "n": "N1561",
+   "p": "PUB130",
+   "d": "DRN09",
+   "s": ""
+  },
+  {
+   "n": "N1734",
+   "p": "PUB137",
+   "d": "DRN09",
+   "s": "DRN04"
+  },
+  {
+   "n": "N1561",
+   "p": "PUB140",
+   "d": "DRN09",
+   "s": ""
+  },
+  {
+   "n": "N1797",
+   "p": "PUB140",
+   "d": "DRN09",
+   "s": ""
+  },
+  {
+   "n": "N1802",
+   "p": "PUB140",
+   "d": "DRN09",
+   "s": ""
+  },
+  {
+   "n": "N1722",
+   "p": "PUB137",
+   "d": "DRN10",
+   "s": "DRN03"
+  },
+  {
+   "n": "N1727",
+   "p": "PUB137",
+   "d": "DRN11",
+   "s": "DRN06"
+  },
+  {
+   "n": "N1728",
+   "p": "PUB137",
+   "d": "DRN11",
+   "s": "DRN02"
+  },
+  {
+   "n": "N1729",
+   "p": "PUB137",
+   "d": "DRN11",
+   "s": ""
+  },
+  {
+   "n": "N1731",
+   "p": "PUB137",
+   "d": "DRN11",
+   "s": "DRN05"
+  },
+  {
+   "n": "N1732",
+   "p": "PUB137",
+   "d": "DRN11",
+   "s": ""
+  },
+  {
+   "n": "N1733",
+   "p": "PUB137",
+   "d": "DRN11",
+   "s": "DRN02"
+  },
+  {
+   "n": "N1805",
+   "p": "PUB140",
+   "d": "DRN11",
+   "s": ""
+  },
+  {
+   "n": "N1812",
+   "p": "PUB140",
+   "d": "DRN11",
+   "s": "DRN06"
+  },
+  {
+   "n": "N1560",
+   "p": "PUB129",
+   "d": "DRN12",
+   "s": ""
+  },
+  {
+   "n": "N1560",
+   "p": "PUB130",
+   "d": "DRN12",
+   "s": ""
+  },
+  {
+   "n": "N1566",
+   "p": "PUB130",
+   "d": "DRN12",
+   "s": ""
+  },
+  {
+   "n": "N1736",
+   "p": "PUB137",
+   "d": "DRN12",
+   "s": ""
+  },
+  {
+   "n": "N1737",
+   "p": "PUB137",
+   "d": "DRN12",
+   "s": ""
+  },
+  {
+   "n": "N1560",
+   "p": "PUB140",
+   "d": "DRN12",
+   "s": ""
+  },
+  {
+   "n": "N1799",
+   "p": "PUB140",
+   "d": "DRN12",
+   "s": "DRN09"
+  },
+  {
+   "n": "N1800",
+   "p": "PUB140",
+   "d": "DRN12",
+   "s": ""
+  },
+  {
+   "n": "N1801",
+   "p": "PUB140",
+   "d": "DRN12",
+   "s": ""
+  },
+  {
+   "n": "N1808",
+   "p": "PUB140",
+   "d": "DRN12",
+   "s": ""
+  },
+  {
+   "n": "N1809",
+   "p": "PUB140",
+   "d": "DRN12",
+   "s": "DRN03"
+  },
+  {
+   "n": "N1810",
+   "p": "PUB140",
+   "d": "DRN12",
+   "s": "DRN03"
+  },
+  {
+   "n": "N1562",
+   "p": "PUB130",
+   "d": "DRN13",
+   "s": ""
+  },
+  {
+   "n": "N1563",
+   "p": "PUB130",
+   "d": "DRN13",
+   "s": ""
+  },
+  {
+   "n": "N1564",
+   "p": "PUB130",
+   "d": "DRN13",
+   "s": ""
+  },
+  {
+   "n": "N1565",
+   "p": "PUB130",
+   "d": "DRN13",
+   "s": ""
+  },
+  {
+   "n": "N1567",
+   "p": "PUB130",
+   "d": "DRN13",
+   "s": ""
+  },
+  {
+   "n": "N1568",
+   "p": "PUB130",
+   "d": "DRN13",
+   "s": ""
+  },
+  {
+   "n": "N0228",
+   "p": "PUB008",
+   "d": "DRN14",
+   "s": ""
+  },
+  {
+   "n": "N0250",
+   "p": "PUB008",
+   "d": "DRN14",
+   "s": ""
+  },
+  {
+   "n": "N0756",
+   "p": "PUB026",
+   "d": "DRN14",
+   "s": ""
+  },
+  {
+   "n": "N0693",
+   "p": "PUB025",
+   "d": "DRN15",
+   "s": ""
+  },
+  {
+   "n": "N1735",
+   "p": "PUB137",
+   "d": "DRN15",
+   "s": ""
+  },
+  {
+   "n": "N1806",
+   "p": "PUB140",
+   "d": "DRN15",
+   "s": ""
+  },
+  {
+   "n": "N1807",
+   "p": "PUB140",
+   "d": "DRN15",
+   "s": ""
+  },
+  {
+   "n": "N0227",
+   "p": "PUB008",
+   "d": "DRN20",
+   "s": "DRN14"
+  },
+  {
+   "n": "N0229",
+   "p": "PUB008",
+   "d": "DRN20",
+   "s": ""
+  },
+  {
+   "n": "N0239",
+   "p": "PUB008",
+   "d": "DRN20",
+   "s": ""
+  },
+  {
+   "n": "N0257",
+   "p": "PUB008",
+   "d": "DRN20",
+   "s": ""
+  },
+  {
+   "n": "N0682",
+   "p": "PUB025",
+   "d": "DRN20",
+   "s": "DRN02"
+  },
+  {
+   "n": "N0683",
+   "p": "PUB025",
+   "d": "DRN20",
+   "s": ""
+  },
+  {
+   "n": "N1003",
+   "p": "PUB052",
+   "d": "DRN20",
+   "s": ""
+  },
+  {
+   "n": "N1004",
+   "p": "PUB052",
+   "d": "DRN20",
+   "s": "DRN26"
+  },
+  {
+   "n": "N1553",
+   "p": "PUB129",
+   "d": "DRN20",
+   "s": ""
+  },
+  {
+   "n": "N0229",
+   "p": "PUB140",
+   "d": "DRN20",
+   "s": ""
+  },
+  {
+   "n": "N0229",
+   "p": "PUB141",
+   "d": "DRN20",
+   "s": ""
+  },
+  {
+   "n": "N1825",
+   "p": "PUB141",
+   "d": "DRN20",
+   "s": ""
+  },
+  {
+   "n": "N2021",
+   "p": "PUB145",
+   "d": "DRN20",
+   "s": ""
+  },
+  {
+   "n": "N0598",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0605",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0606",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0607",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0609",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0610",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0611",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0612",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0613",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0614",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0615",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0620",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0621",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0624",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0626",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0629",
+   "p": "PUB024",
+   "d": "DRN21",
+   "s": "DRN02"
+  },
+  {
+   "n": "N0666",
+   "p": "PUB025",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0669",
+   "p": "PUB025",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0670",
+   "p": "PUB025",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0673",
+   "p": "PUB025",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0675",
+   "p": "PUB025",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N1717",
+   "p": "PUB137",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N1719",
+   "p": "PUB137",
+   "d": "DRN21",
+   "s": ""
+  },
+  {
+   "n": "N0608",
+   "p": "PUB024",
+   "d": "DRN22",
+   "s": ""
+  },
+  {
+   "n": "N0634",
+   "p": "PUB024",
+   "d": "DRN22",
+   "s": "DRN26"
+  },
+  {
+   "n": "N0671",
+   "p": "PUB025",
+   "d": "DRN22",
+   "s": ""
+  },
+  {
+   "n": "N0672",
+   "p": "PUB025",
+   "d": "DRN22",
+   "s": ""
+  },
+  {
+   "n": "N0671",
+   "p": "PUB137",
+   "d": "DRN22",
+   "s": ""
+  },
+  {
+   "n": "N1780",
+   "p": "PUB140",
+   "d": "DRN23",
+   "s": ""
+  },
+  {
+   "n": "N1781",
+   "p": "PUB140",
+   "d": "DRN23",
+   "s": ""
+  },
+  {
+   "n": "N1782",
+   "p": "PUB140",
+   "d": "DRN23",
+   "s": ""
+  },
+  {
+   "n": "N1783",
+   "p": "PUB140",
+   "d": "DRN23",
+   "s": ""
+  },
+  {
+   "n": "N1784",
+   "p": "PUB140",
+   "d": "DRN23",
+   "s": ""
+  },
+  {
+   "n": "N0676",
+   "p": "PUB025",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N0677",
+   "p": "PUB025",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N0931",
+   "p": "PUB057",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N0932",
+   "p": "PUB057",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N0933",
+   "p": "PUB057",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N0972",
+   "p": "PUB057",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N0677",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N0932",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1815",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1816",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1817",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1818",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1819",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1820",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1821",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1822",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1823",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1824",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1826",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1827",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1828",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1829",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1830",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1831",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1832",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1833",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1834",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1835",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1836",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1837",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1838",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1839",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1840",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1841",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1842",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1843",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1844",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1845",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1846",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": "DRN27"
+  },
+  {
+   "n": "N1847",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1848",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1849",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1850",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N1851",
+   "p": "PUB141",
+   "d": "DRN24",
+   "s": ""
+  },
+  {
+   "n": "N0684",
+   "p": "PUB025",
+   "d": "DRN25",
+   "s": ""
+  },
+  {
+   "n": "N1554",
+   "p": "PUB129",
+   "d": "DRN25",
+   "s": ""
+  },
+  {
+   "n": "N1720",
+   "p": "PUB137",
+   "d": "DRN25",
+   "s": ""
+  },
+  {
+   "n": "N1785",
+   "p": "PUB140",
+   "d": "DRN25",
+   "s": ""
+  },
+  {
+   "n": "N1786",
+   "p": "PUB140",
+   "d": "DRN25",
+   "s": ""
+  },
+  {
+   "n": "N1787",
+   "p": "PUB140",
+   "d": "DRN25",
+   "s": ""
+  },
+  {
+   "n": "N0630",
+   "p": "PUB024",
+   "d": "DRN26",
+   "s": ""
+  },
+  {
+   "n": "N1555",
+   "p": "PUB129",
+   "d": "DRN26",
+   "s": ""
+  },
+  {
+   "n": "N1629",
+   "p": "PUB129",
+   "d": "DRN26",
+   "s": ""
+  },
+  {
+   "n": "N1718",
+   "p": "PUB137",
+   "d": "DRN26",
+   "s": "DRN22"
+  },
+  {
+   "n": "N0599",
+   "p": "PUB024",
+   "d": "DRN27",
+   "s": ""
+  },
+  {
+   "n": "N0601",
+   "p": "PUB024",
+   "d": "DRN27",
+   "s": "DRN26"
+  },
+  {
+   "n": "N0604",
+   "p": "PUB024",
+   "d": "DRN27",
+   "s": "DRN21"
+  },
+  {
+   "n": "N0631",
+   "p": "PUB024",
+   "d": "DRN27",
+   "s": ""
+  },
+  {
+   "n": "N0635",
+   "p": "PUB024",
+   "d": "DRN27",
+   "s": ""
+  },
+  {
+   "n": "N0627",
+   "p": "PUB024",
+   "d": "DRN28",
+   "s": "DRN02"
+  },
+  {
+   "n": "N0678",
+   "p": "PUB025",
+   "d": "DRN28",
+   "s": ""
+  },
+  {
+   "n": "N0685",
+   "p": "PUB025",
+   "d": "DRN28",
+   "s": "DRN04"
+  },
+  {
+   "n": "N0686",
+   "p": "PUB025",
+   "d": "DRN28",
+   "s": "DRN02"
+  },
+  {
+   "n": "N0687",
+   "p": "PUB025",
+   "d": "DRN28",
+   "s": "DRN02"
+  },
+  {
+   "n": "N0678",
+   "p": "PUB140",
+   "d": "DRN28",
+   "s": ""
+  },
+  {
+   "n": "N0687",
+   "p": "PUB140",
+   "d": "DRN28",
+   "s": "DRN02"
+  },
+  {
+   "n": "N0664",
+   "p": "PUB012",
+   "d": "DRN29",
+   "s": ""
+  },
+  {
+   "n": "N0632",
+   "p": "PUB024",
+   "d": "DRN29",
+   "s": ""
+  },
+  {
+   "n": "N0633",
+   "p": "PUB024",
+   "d": "DRN29",
+   "s": "DRN26"
+  },
+  {
+   "n": "N0674",
+   "p": "PUB025",
+   "d": "DRN29",
+   "s": "DRN21"
+  },
+  {
+   "n": "N1556",
+   "p": "PUB129",
+   "d": "DRN29",
+   "s": ""
+  },
+  {
+   "n": "N1557",
+   "p": "PUB129",
+   "d": "DRN29",
+   "s": ""
+  },
+  {
+   "n": "N1558",
+   "p": "PUB129",
+   "d": "DRN29",
+   "s": ""
+  },
+  {
+   "n": "N1559",
+   "p": "PUB129",
+   "d": "DRN29",
+   "s": ""
+  },
+  {
+   "n": "N1738",
+   "p": "PUB137",
+   "d": "DRN29",
+   "s": ""
+  },
+  {
+   "n": "N1921",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1922",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1923",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1924",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1925",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1926",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1927",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1928",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1929",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1938",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": "DRN20"
+  },
+  {
+   "n": "N1939",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1940",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1941",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1944",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1945",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1946",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1948",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": "DRN26"
+  },
+  {
+   "n": "N1951",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1952",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1953",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  },
+  {
+   "n": "N1955",
+   "p": "PUB143",
+   "d": "DRN30",
+   "s": ""
+  }
+ ]
+}

@@ -50,10 +50,12 @@ export function useData() {
       if (!r.ok) throw new Error(`Impossible de charger ${name}.json`)
       return [name, await r.json()]
     }))
-      .then(entries => {
+      .then(async entries => {
         if (!alive) return
 
         const loaded = Object.fromEntries(entries)
+        // Thésaurus : facultatif, le site fonctionne sans.
+        try { const t = await fetch('./data/thesaurus.json'); loaded.thesaurus = t.ok ? await t.json() : null } catch { loaded.thesaurus = null }
         loaded.publications = normalizePublicationImages(loaded.publications)
         setData(loaded)
       })
