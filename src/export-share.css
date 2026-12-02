@@ -49,3 +49,6 @@
 .atlas-toolbar>.qvl-scope-note,.orbit-toolbar>.qvl-scope-note,.qvl-scope-note{display:block!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;width:auto!important;height:auto!important;min-height:0!important;flex:1 1 420px;order:50;margin:0;align-self:center;font:500 14px/1.4 "Source Sans 3","Segoe UI",Arial,sans-serif;color:#ffd98a}
 .qvl-scope-note a{display:inline!important;color:#ffffff;font-weight:700}
 .qvl-scope-note+.qvl-export-share{order:51}
+/* Les barres de l'Atlas et de l'Explorer passent toujours à la ligne : la note de portée garde une largeur lisible. */
+.atlas-screen .atlas-toolbar,.orbit-screen .orbit-toolbar{flex-wrap:wrap!important;row-gap:8px}
+.atlas-toolbar>.qvl-scope-note,.orbit-toolbar>.qvl-scope-note{min-width:min(460px,100%)!important;flex:1 1 520px!important}
