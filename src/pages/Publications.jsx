@@ -2,6 +2,7 @@ import React, { useMemo, useState, useEffect } from 'react'
 import { navigate } from '../lib/router.js'
 import { searchMatcher, searchText } from '../lib/searchFamilies.js'
 import { domainLabel } from './Home.jsx'
+import { track } from '../lib/analytics.js'
 import '../publications.css'
 
 // Thèmes d'une publication : son domaine, découpé quand il en réunit plusieurs
@@ -21,7 +22,7 @@ const firstUrl = v => String(v || '').split(/\s+/).find(x => /^https?:\/\//i.tes
 const sortFr = (a, b) => a.localeCompare(b, 'fr')
 
 // Même sujet sous deux noms : comptés comme correspondance exacte.
-const canon = t => searchText(t).replace(/\bcrimes? organises?\b/g, 'criminalite organisee').replace(/\bstupefiants?\b/g, 'drogue')
+const canon = t => searchText(t).replace(/\bcrimes? organises?\b/g, 'criminalite organisee').replace(/\bstupefiants?\b/g, 'drogue').replace(/\bpedophil[a-z]*/g, 'pedocriminalite')
 // Thèmes voisins mais distincts : « criminalité organisée » n'est pas
 // « criminalités ». Tant que la recherche ne les nomme pas, ces expressions
 // sont retirées du texte pour la correspondance exacte.
@@ -52,6 +53,16 @@ export default function Publications({ data, args = [] }) {
     return m
   }, [data.nodes])
 
+  // Texte intégral des extraits, par publication : dernier recours de la recherche.
+  const textsByPub = useMemo(() => {
+    const m = new Map()
+    for (const c of data.contents || []) {
+      if (!m.has(c.publication_id)) m.set(c.publication_id, [])
+      m.get(c.publication_id).push(String(c.texte || ''))
+    }
+    return m
+  }, [data.contents])
+
   const facets = useMemo(() => {
     const count = (fn) => { const c = new Map(); pubs.forEach(p => [].concat(fn(p)).filter(Boolean).forEach(v => c.set(v, (c.get(v) || 0) + 1))); return [...c].sort((a, b) => b[1] - a[1] || sortFr(String(a[0]), String(b[0]))) }
     return { themes: count(themesOf), orgs: count(p => p.organisme_producteur), types: count(p => p.type_document), years: count(p => String(p['année_publication'] || '')).sort((a, b) => b[0].localeCompare(a[0])) }
@@ -61,7 +72,7 @@ export default function Publications({ data, args = [] }) {
 
   const results = useMemo(() => {
     const q = query.trim()
-    if (!q) return { exact: filtered.map(p => ({ p })), near: [], also: [] }
+    if (!q) return { exact: filtered.map(p => ({ p })), near: [], inText: [], also: [] }
     const cq = canon(q)
     const m = searchMatcher(cq)
     const direct = t => m.testDirect(stripNarrower(canon(t), cq))
@@ -77,8 +88,26 @@ export default function Publications({ data, args = [] }) {
       if (fam.length) near.push({ p, why: fam[0] === '__meta' ? 'dans le titre ou la fiche' : `dans ${fam.length} élément${fam.length > 1 ? 's' : ''}`, sample: fam[0] === '__meta' ? '' : fam[0].label })
     }
     exact.sort((a, b) => a.rank - b.rank || (b.n || 0) - (a.n || 0))
-    return { exact, near, also: m.alsoSearched }
-  }, [query, filtered, labelsByPub])
+    // Dernier recours : le mot (ou un terme de sa famille) figure dans le texte des extraits.
+    const seen = new Set([...exact, ...near].map(r => r.p.publication_id))
+    const inText = []
+    for (const p of filtered) {
+      if (seen.has(p.publication_id)) continue
+      const texts = textsByPub.get(p.publication_id) || []
+      let count = 0, sample = ''
+      for (const t of texts) {
+        const sentences = t.split(/(?<=[.!?;])\s+/)
+        for (const s of sentences) if (loose(s)) { count++; if (!sample) sample = s }
+      }
+      if (count) inText.push({ p, why: `dans le texte (${count} passage${count > 1 ? 's' : ''})`, sample, n: count })
+    }
+    inText.sort((a, b) => b.n - a.n)
+    return { exact, near, inText, also: m.alsoSearched }
+  }, [query, filtered, labelsByPub, textsByPub])
+
+  // Recherche validée sans aucun résultat : signalée (anonymement) pour enrichir les familles de termes.
+  const noResult = !!initialQuery && results.exact.length + results.near.length + results.inText.length === 0
+  useEffect(() => { if (noResult) track('Recherche sans résultat', { terme: initialQuery.trim().slice(0, 80) }) }, [noResult, initialQuery])
 
   const go = parts => e => { e.preventDefault(); navigate(parts) }
   const clearAll = () => { setQuery(''); setTheme(''); setOrg(''); setType(''); setYear(''); navigate(['publications'], { replace: true }) }
@@ -126,12 +155,18 @@ export default function Publications({ data, args = [] }) {
     <section className="pl-results" aria-live="polite">
       <h2>{query.trim() ? <>{results.exact.length} publication{results.exact.length > 1 ? 's' : ''} sur « {query.trim()} »</> : <>{results.exact.length} publication{results.exact.length > 1 ? 's' : ''}</>}{theme ? <> · thème {theme}</> : ''}</h2>
       {results.exact.length ? <div className="pl-grid">{results.exact.map(r => <Card key={r.p.publication_id} {...r}/>)}</div>
-        : <p className="pl-empty">Aucune publication ne traite directement de ce sujet{results.near.length ? ' ; voyez les thèmes voisins ci-dessous.' : '.'}</p>}
+        : (results.near.length || results.inText.length) ? <p className="pl-empty">Aucune publication ne traite directement de ce sujet ; voyez les résultats ci-dessous.</p> : null}
       {results.near.length > 0 && <>
         <h2 className="pl-near-title">Thèmes voisins <span>{results.near.length} publication{results.near.length > 1 ? 's' : ''}</span></h2>
         <p className="pl-near-lead">Ces publications ne traitent pas de « {query.trim()} » en tant que tel, mais d’un sujet voisin{results.also.length ? ` (${results.also.join(', ')})` : ''}.</p>
         <div className="pl-grid near">{results.near.map(r => <Card key={r.p.publication_id} {...r}/>)}</div>
       </>}
+      {results.inText.length > 0 && <>
+        <h2 className="pl-near-title">Mentionné dans le texte <span>{results.inText.length} publication{results.inText.length > 1 ? 's' : ''}</span></h2>
+        <p className="pl-near-lead">Le sujet n’est pas central dans ces publications, mais leur texte en parle.</p>
+        <div className="pl-grid near">{results.inText.map(r => <Card key={r.p.publication_id} {...r}/>)}</div>
+      </>}
+      {query.trim() && !results.exact.length && !results.near.length && !results.inText.length && <p className="pl-empty">Les {pubs.length} publications du Lab ne traitent pas encore de ce sujet. Essayez un mot voisin, ou <a href="#/documents/notions" onClick={go(['documents', 'notions'])}>parcourez les notions</a>.</p>}
     </section>
   </main>
 }

@@ -20,6 +20,8 @@ export const SEARCH_FAMILIES = [
   { id: 'securite-routiere', forms: ['sécurité routière', 'routier', 'routière', 'route'] },
   { id: 'jeunes', forms: ['jeune', 'mineur', 'adolescent'] },
   { id: 'incendies', forms: ['incendie', 'feux'] },
+  // Famille ajoutée le 2 décembre 2026 (retour d'usage : « pédophilie » ne donnait rien).
+  { id: 'violences-sexuelles-mineurs', forms: ['pédophilie', 'pédophile', 'pédocriminalité', 'pédocriminel', 'pédopornographie', 'violences sexuelles sur mineurs', 'violences sexuelles sur les mineurs', 'abus sexuels sur mineurs', 'exploitation sexuelle des mineurs', 'prostitution des mineurs', 'inceste'] },
 ]
 
 const STOP = new Set(['le', 'la', 'les', 'l', 'de', 'des', 'du', 'd', 'un', 'une', 'et', 'ou', 'en', 'au', 'aux', 'a', 'sur', 'pour', 'dans', 'par', 'avec'])
