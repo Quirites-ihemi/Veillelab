@@ -30,9 +30,9 @@ function statusClass(status){
   return 'context'
 }
 
-export default function GlossaryWorkspace({treatment,data,onBack}){
+export default function GlossaryWorkspace({treatment,data,onBack,initialPublication=''}){
   const publications=useMemo(()=>(data?.publications||[]).filter(p=>(p.chunk_count||0)>0),[data])
-  const [selected,setSelected]=useState([])
+  const [selected,setSelected]=useState(()=>publications.some(p=>p.publication_id===initialPublication)?[initialPublication]:[])
   const [pubSearch,setPubSearch]=useState('')
   const [angle,setAngle]=useState('')
   const [result,setResult]=useState(null)

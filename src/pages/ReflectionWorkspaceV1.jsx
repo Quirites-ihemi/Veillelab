@@ -288,7 +288,7 @@ function cardCenter(card) {
   return { x: Number(card.x || 0) + width / 2, y: Number(card.y || 0) + height / 2 }
 }
 
-export default function ReflectionWorkspaceV1({ onBack, data }) {
+export default function ReflectionWorkspaceV1({ onBack, data, initialPublication = '' }) {
   const initial = useMemo(() => restoreWorkspace(), [])
   const [cards, setCards] = useState(initial.cards)
   const [links, setLinks] = useState(initial.links)
@@ -372,6 +372,8 @@ export default function ReflectionWorkspaceV1({ onBack, data }) {
     showSelection({ ...selectTheme(index, label), subject: label })
   }
   const choosePublication = id => showSelection(selectPublication(index, id))
+  // Arrivée depuis une fiche du catalogue (« L’intégrer dans vos travaux ») : la publication est ouverte d’emblée.
+  useEffect(() => { if (initialPublication) choosePublication(initialPublication) }, [initialPublication]) // eslint-disable-line react-hooks/exhaustive-deps
   const chooseType = groupId => showSelection(selectType(index, groupId))
 
   const beginComposer = type => {

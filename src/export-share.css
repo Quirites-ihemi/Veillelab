@@ -43,3 +43,9 @@
 .t06v3-top>.qvl-export-share{margin-left:auto}
 @media(max-width:1100px){.qvl-export-share{margin-left:0}.qvl-action-hint{max-width:100%}.qvl-export-options{left:0;right:auto}.xda-home-actions{width:100%;justify-content:flex-start}}
 @media(max-width:760px){.qvl-action-button{font-size:13px;min-height:40px;padding:8px 11px}.qvl-export-share{gap:5px;padding:4px 5px}.qvl-export-share-waiting .qvl-action-hint{width:100%}.orbit-home-actions,.etb-home-actions{padding:8px 12px}}
+.qvl-export-share-video-only{background:transparent;border:0;box-shadow:none;padding:0}
+
+/* Portée de l'outil (Atlas, Explorer) : sur la ligne des actions, à gauche. */
+.atlas-toolbar>.qvl-scope-note,.orbit-toolbar>.qvl-scope-note,.qvl-scope-note{display:block!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;width:auto!important;height:auto!important;min-height:0!important;flex:1 1 420px;order:50;margin:0;align-self:center;font:500 14px/1.4 "Source Sans 3","Segoe UI",Arial,sans-serif;color:#ffd98a}
+.qvl-scope-note a{display:inline!important;color:#ffffff;font-weight:700}
+.qvl-scope-note+.qvl-export-share{order:51}

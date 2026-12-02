@@ -261,9 +261,8 @@ export default function Explorer({ data, onOpenAtlas, route = null, onRoute = nu
   const [resetToken, setResetToken] = useState(0)
   const [understandOpen, setUnderstandOpen] = useState(false)
   const [guideStep, setGuideStep] = useState(1)
-  const [guideCollapsed, setGuideCollapsed] = useState(() => {
-    try { return Boolean(window.sessionStorage.getItem(GUIDE_DONE_KEY)) } catch (_e) { return false }
-  })
+  // Le guide ne s'ouvre plus de lui-même : sa pastille permet de l'ouvrir.
+  const [guideCollapsed, setGuideCollapsed] = useState(true)
   const screenRef = useRef(null)
   const stageRef = useRef(null)
 
@@ -502,6 +501,8 @@ export default function Explorer({ data, onOpenAtlas, route = null, onRoute = nu
         <button type="button" className={`orbit-chat-pill ${chatOpen ? 'is-open' : ''}`} onClick={() => setChatOpen(v => !v)} aria-expanded={chatOpen}>
           <span className="orbit-chat-orb" aria-hidden="true" />Interroger le graphe (IA)
         </button>
+
+        <p className="qvl-scope-note">Cette page porte sur une seule publication : les questions au graphe ne concernent qu’elle, pas l’ensemble du corpus. Plusieurs publications → <a href="#/atelier">Atelier de veille</a> · tout le corpus → <a href="#/publications">Catalogue</a></p>
 
         <ExportShare
           shareParts={['explorer', selectedPub.publication_id, focusId || '']}

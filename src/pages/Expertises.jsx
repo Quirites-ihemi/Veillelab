@@ -88,9 +88,11 @@ function CommunitiesPanel({
 
   const visible = useMemo(() => {
     const q = normalize(query)
+    // Les familles sans expertise (avec les filtres en cours) ne sont pas listées.
+    const withItems = communities.filter(c => c.count !== 0)
     return q
-      ? communities.filter(c => normalize(c.label).includes(q))
-      : communities
+      ? withItems.filter(c => normalize(c.label).includes(q))
+      : withItems
   }, [communities, query])
 
   if (!open) {
@@ -349,7 +351,8 @@ export default function Expertises({ data, focusExpertiseId = null, focusToken =
   const [searchFocused, setSearchFocused] = useState(false)
   const [entity, setEntity] = useState(initialEntity || 'Toutes les entités')
   const [family, setFamily] = useState(initialFamily || 'Tous')
-  const [eclaireurCollapsed, setEclaireurCollapsed] = useState(false)
+  // Le guide ne s'ouvre plus de lui-même : sa pastille « ? » permet de l'ouvrir.
+  const [eclaireurCollapsed, setEclaireurCollapsed] = useState(true)
   const [eclaireurStep, setEclaireurStep] = useState(1)
   const [eclaireurCluster, setEclaireurCluster] = useState(null)
   const [understandOpen, setUnderstandOpen] = useState(false)
@@ -671,6 +674,8 @@ export default function Expertises({ data, focusExpertiseId = null, focusToken =
           <span aria-hidden="true">·</span>
           <span><strong>{visibleEdges.length}</strong> lien{visibleEdges.length > 1 ? 's' : ''}</span>
         </div>
+
+        <p className="qvl-scope-note">L’Atlas présente les expertises repérées dans les publications ; il ne permet pas d’interroger l’ensemble du corpus. Pour chercher un sujet dans toutes les publications → <a href="#/publications">Catalogue</a></p>
 
         <ExportShare
           shareParts={['atlas', 'vue', entity, family, selected?.id || '']}

@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import Icon from './Icon.jsx'
 import { buildHash } from '../lib/router.js'
+import VideoButton, { videoForTab, currentTab } from './VideoButton.jsx'
 import '../export-share.css'
 
 export function shareUrl(parts) {
@@ -13,7 +14,8 @@ export default function ExportShare({ shareParts = null, label = '', formats = [
   const [status, setStatus] = useState('')
   const [busy, setBusy] = useState(false)
   const hasShare = Boolean(shareParts)
-  if (!formats.length && !hasShare && !waitingFor) return null
+  const hasVideo = Boolean(videoForTab(currentTab()))
+  if (!formats.length && !hasShare && !waitingFor) return hasVideo ? <div className="qvl-export-share qvl-export-share-video-only"><VideoButton/></div> : null
   const link = hasShare ? shareUrl(shareParts) : ''
   const copy = async () => {
     try {
@@ -36,6 +38,7 @@ export default function ExportShare({ shareParts = null, label = '', formats = [
     finally { setBusy(false) }
   }
   return <div className={`qvl-export-share ${waitingFor ? 'qvl-export-share-waiting' : ''}`} aria-label="Actions pour exporter et partager">
+    <VideoButton/>
     {waitingFor && <><button className="qvl-action-button qvl-action-export" type="button" disabled title={waitingFor}><Icon name="download" size={17}/> Exporter</button>{showShareWhenWaiting && <button className="qvl-action-button qvl-action-share" type="button" disabled title={waitingFor}><Icon name="link" size={17}/> Partager</button>}<span className="qvl-action-hint">{waitingFor}</span></>}
     {formats.length > 0 && <details className="qvl-export-menu">
       <summary className="qvl-action-button qvl-action-export" aria-label="Choisir un format d’export"><Icon name="download" size={17}/> Exporter</summary>

@@ -41,3 +41,16 @@
   .qvl-video-never{margin-left:0}
 }
 @media(prefers-reduced-motion:reduce){.qvl-video-overlay,.qvl-video-card{animation:none}.qvl-video-thumb img{transition:none}}
+
+/* Gros bouton jaune « Voir la vidéo », présent sur chaque onglet qui a une vidéo. */
+.qvl-video-btn{display:inline-flex;align-items:center;gap:11px;min-height:52px;padding:6px 18px 6px 7px;border-radius:14px;background:#f2b440;color:#0b1a3d!important;text-decoration:none;font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;box-shadow:0 4px 14px rgba(242,180,64,.35);flex:none;white-space:nowrap}
+.qvl-video-btn:hover{background:#ffc75c;color:#0b1a3d}
+.qvl-video-btn:focus-visible{outline:3px solid #7fd0ff;outline-offset:3px}
+.qvl-video-btn-play{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#0b1a3d;color:#f2b440}
+.qvl-video-btn-play svg{margin-left:2px}
+.qvl-video-btn-text{display:flex;flex-direction:column;line-height:1.1}
+.qvl-video-btn-text strong{font-size:16px;font-weight:800}
+.qvl-video-btn-text small{font-size:13px;font-weight:700;opacity:.85}
+.qvl-video-pill{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;padding:5px 13px 5px 5px;border-radius:999px;background:#f2b440;color:#0b1a3d!important;font-size:14px;font-weight:800;text-decoration:none}
+.qvl-video-pill:hover{background:#ffc75c;color:#0b1a3d}
+.qvl-video-pill span{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#0b1a3d;color:#f2b440}

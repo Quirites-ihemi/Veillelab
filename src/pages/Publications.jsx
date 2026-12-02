@@ -38,6 +38,13 @@ export default function Publications({ data, args = [] }) {
   const pubs = data.publications || []
   const initialQuery = args[0] === 'recherche' ? args[1] || '' : ''
   const initialTheme = args[0] === 'theme' ? args[1] || '' : ''
+  // Domaine du thésaurus (depuis l'accueil) : #/publications/domaine/<nom du domaine>
+  const domain = args[0] === 'domaine' ? args[1] || '' : ''
+  const domainPubs = useMemo(() => {
+    if (!domain || !data.thesaurus) return null
+    const codes = new Set((data.thesaurus.descripteurs || []).filter(d => d.domaine === domain).map(d => d.code))
+    return new Set((data.thesaurus.rattachements || []).filter(r => codes.has(r.d)).map(r => r.p))
+  }, [domain, data.thesaurus])
   const [query, setQuery] = useState(initialQuery)
   const [theme, setTheme] = useState(initialTheme)
   const [org, setOrg] = useState('')
@@ -70,7 +77,7 @@ export default function Publications({ data, args = [] }) {
     return { themes: count(themesOf), orgs: count(p => p.organisme_producteur), types: count(p => p.type_document), years: count(p => String(p['année_publication'] || '')).sort((a, b) => b[0].localeCompare(a[0])) }
   }, [pubs])
 
-  const filtered = pubs.filter(p => (!theme || themesOf(p).includes(theme)) && (!org || p.organisme_producteur === org) && (!type || p.type_document === type) && (!year || String(p['année_publication']) === year))
+  const filtered = pubs.filter(p => (!domainPubs || domainPubs.has(p.publication_id)) && (!theme || themesOf(p).includes(theme)) && (!org || p.organisme_producteur === org) && (!type || p.type_document === type) && (!year || String(p['année_publication']) === year))
 
   const results = useMemo(() => {
     const q = query.trim()
@@ -92,10 +99,10 @@ export default function Publications({ data, args = [] }) {
       const op = orgPubs.get(p.publication_id)
       if (op) { exact.push({ p, why: op.produit ? (op.cite ? 'produite par l’organisme, qui y est aussi cité' : 'produite par l’organisme') : 'l’organisme y est cité', rank: 0, n: 99 }); continue }
       const tn = thesPubs.get(p.publication_id)
-      if (tn) { exact.push({ p, why: `par le thésaurus (${tn.length} élément${tn.length > 1 ? 's' : ''})`, sample: labelOf.get(`${p.publication_id}|${tn[0]}`) || '', rank: 0, n: tn.length }); continue }
-      if (direct(meta)) { exact.push({ p, why: 'dans le titre ou la fiche', rank: 0 }); continue }
+      if (tn) { exact.push({ p, why: `${tn.length} idée${tn.length > 1 ? 's' : ''} clé${tn.length > 1 ? 's' : ''} indexée${tn.length > 1 ? 's' : ''} sur ce sujet dans le thésaurus`, sample: labelOf.get(`${p.publication_id}|${tn[0]}`) || '', rank: 0, n: tn.length }); continue }
+      if (direct(meta)) { exact.push({ p, why: 'le sujet figure dans le titre ou la fiche', rank: 0 }); continue }
       const hits = labels.filter(l => direct(l.text))
-      if (hits.length) { exact.push({ p, why: `dans ${hits.length} élément${hits.length > 1 ? 's' : ''} de la publication`, sample: hits[0].label, rank: 1, n: hits.length }); continue }
+      if (hits.length) { exact.push({ p, why: `${hits.length} idée${hits.length > 1 ? 's' : ''} clé${hits.length > 1 ? 's' : ''} de la publication en parle${hits.length > 1 ? 'nt' : ''}`, sample: hits[0].label, rank: 1, n: hits.length }); continue }
       const fam = loose(meta) ? ['__meta'] : labels.filter(l => loose(l.text))
       if (fam.length) near.push({ p, why: fam[0] === '__meta' ? 'dans le titre ou la fiche' : `dans ${fam.length} élément${fam.length > 1 ? 's' : ''}`, sample: fam[0] === '__meta' ? '' : fam[0].label })
     }
@@ -111,7 +118,7 @@ export default function Publications({ data, args = [] }) {
         const sentences = t.split(/(?<=[.!?;])\s+/)
         for (const s of sentences) if (loose(s)) { count++; if (!sample) sample = s }
       }
-      if (count) inText.push({ p, why: `dans le texte (${count} passage${count > 1 ? 's' : ''})`, sample, n: count })
+      if (count) inText.push({ p, why: `${count} passage${count > 1 ? 's' : ''} du texte en parle${count > 1 ? 'nt' : ''}`, sample, n: count })
     }
     inText.sort((a, b) => b.n - a.n)
     return { exact, near, inText, also: m.alsoSearched, thes, orgs }
@@ -134,11 +141,18 @@ export default function Publications({ data, args = [] }) {
         <h3>{p.titre}</h3>
         <p className="pl-org">{p.organisme_producteur}</p>
         <div className="pl-themes">{themesOf(p).map(t => <button key={t} type="button" className={theme === t ? 'on' : ''} onClick={() => setTheme(theme === t ? '' : t)}>{t}</button>)}</div>
-        {why && <p className="pl-why">Trouvé {why}{sample ? <> : « {sample.trim().slice(0, 110)}{sample.trim().length > 110 ? '…' : ''} »</> : ''}</p>}
+        {why && <p className="pl-why"><strong>Pourquoi ce résultat :</strong> {why}{sample ? <> : « {sample.trim().slice(0, 110)}{sample.trim().length > 110 ? '…' : ''} »</> : ''}</p>}
         <div className="pl-actions">
-          {p.has_graph !== false && <a href={`#/explorer/${p.publication_id}`} onClick={go(['explorer', p.publication_id])}>Explorer la publication</a>}
-          <a href={`#/documents/recommandations/${p.publication_id}`} onClick={go(['documents', 'recommandations', p.publication_id])}>Voir son arbre</a>
-          {src && <a href={src} target="_blank" rel="noreferrer">Lire la source ↗</a>}
+          {p.has_graph !== false && <a className="pl-act main" href={`#/explorer/${p.publication_id}`} onClick={go(['explorer', p.publication_id])}><strong>Voir les idées clés</strong><small>Qui agit, quels problèmes, quelles réponses. Questions à l’IA sur cette publication.</small></a>}
+          {src && <a className="pl-act" href={src} target="_blank" rel="noreferrer"><strong>Lire le document original ↗</strong><small>Sur le site de l’éditeur.</small></a>}
+        </div>
+        <div className="pl-atelier" aria-label="Avec l’Atelier de veille">
+          <span className="pl-atelier-k">Avec l’Atelier de veille</span>
+          <div className="pl-atelier-row">
+            {(p.chunk_count || 0) > 0 && <a className="pl-act soft" href={`#/atelier/resume/${p.publication_id}`} onClick={go(['atelier', 'resume', p.publication_id])}><strong>En tirer un résumé</strong><small>L’essentiel, relié aux passages sources.</small></a>}
+            {(p.chunk_count || 0) > 0 && <a className="pl-act soft" href={`#/atelier/glossaire/${p.publication_id}`} onClick={go(['atelier', 'glossaire', p.publication_id])}><strong>En faire un glossaire</strong><small>Les termes clés, définis dans leur contexte.</small></a>}
+            {p.has_graph !== false && <a className="pl-act soft" href={`#/atelier/travaux/${p.publication_id}`} onClick={go(['atelier', 'travaux', p.publication_id])}><strong>L’intégrer dans vos travaux</strong><small>Dans votre espace de réflexion, avec d’autres publications.</small></a>}
+          </div>
         </div>
       </div>
     </article>
@@ -165,7 +179,8 @@ export default function Publications({ data, args = [] }) {
     </header>
 
     <section className="pl-results" aria-live="polite">
-      <h2>{query.trim() ? <>{results.exact.length} publication{results.exact.length > 1 ? 's' : ''} sur « {query.trim()} »</> : <>{results.exact.length} publication{results.exact.length > 1 ? 's' : ''}</>}{theme ? <> · thème {theme}</> : ''}</h2>
+      <h2>{query.trim() ? <>{results.exact.length} publication{results.exact.length > 1 ? 's' : ''} sur « {query.trim()} »</> : <>{results.exact.length} publication{results.exact.length > 1 ? 's' : ''}</>}{theme ? <> · thème {theme}</> : ''}{domain ? <> · domaine {domain}</> : ''}</h2>
+      {domain && <p className="pl-domain-note">Publications dont au moins une idée clé relève du domaine « {domain} » dans le thésaurus. <a href="#/publications" onClick={go(['publications'])}>Voir tout le catalogue</a></p>}
       {results.orgs?.length > 0 && <div className="pl-thes pl-org">
         <p><span className="pl-thes-k">Organisme</span> {results.orgs.slice(0, 3).map((o, i) => <React.Fragment key={o.code}>{i ? ' · ' : ''}<strong>{o.nom}</strong>{o.sigle ? ` (${o.sigle})` : ''}<span className="pl-thes-ts"> — {o.categorie}</span></React.Fragment>)}</p>
       </div>}

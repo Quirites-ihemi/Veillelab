@@ -12,7 +12,6 @@ import CrossDocuments from './pages/CrossDocuments.jsx'
 import Publications from './pages/Publications.jsx'
 import { MentionsLegales, Accessibilite, DonneesPersonnelles, Contact } from './pages/LegalPages.jsx'
 import { useHashRoute, navigate, VIEW_TO_TAB, TAB_TO_VIEW } from './lib/router.js'
-import VideoHint from './components/VideoHint.jsx'
 import './site.css'
 
 const FOOTER_TABS = new Set(['home', 'atelier', 'documents', 'publications', 'about', 'legal', 'accessibility', 'privacy', 'contact'])
@@ -79,7 +78,7 @@ export default function App(){
       route={a}
       onRoute={(parts,opts)=>navigate(['explorer',...parts],opts)}
       onOpenAtlas={id=>navigate(['atlas',id])}/>}
-    {active==='atelier'&&<Atelier data={data}/>}
+    {active==='atelier'&&<Atelier data={data} args={a}/>}
     {active==='documents'&&<CrossDocuments data={data} sub={a[0]||''} deepArgs={a.slice(1)} onSub={s=>navigate(['documents',s])} onDeepRoute={parts=>navigate(['documents',...parts],{replace:true})}/>}
     {active==='publications'&&<Publications data={data} args={a}/>}
     {active==='about'&&<About data={data}/>}
@@ -88,6 +87,5 @@ export default function App(){
     {active==='privacy'&&<DonneesPersonnelles/>}
     {active==='contact'&&<Contact/>}
     {FOOTER_TABS.has(active)&&<Footer/>}
-    <VideoHint tab={active}/>
   </>
 }

@@ -1,4 +1,5 @@
-import React, { useMemo, useState } from 'react'
+import React, { useEffect, useMemo, useState } from 'react'
+import { navigate } from '../lib/router.js'
 import Icon from '../components/Icon.jsx'
 import ExportShare from '../components/ExportShare.jsx'
 import { exportDocx, pubLabel, sourceLink } from '../utils/knowledgeExport.js'
@@ -53,12 +54,26 @@ const TOOL_FLOW={
   scenario:{input:'Votre besoin et vos choix successifs',output:'Une fiche de scénario : périmètre, axes, questions, experts et sources à suivre'}
 }
 
-export default function Atelier({data}){
+// Adresses directes depuis une fiche du catalogue : #/atelier/resume/PUB033, #/atelier/glossaire/PUB033, #/atelier/travaux/PUB033
+const DEEP_LINKS={resume:'resume',glossaire:'glossaire',travaux:'carte'}
+
+export default function Atelier({data,args=[]}){
   const [selected,setSelected]=useState(null),[need,setNeed]=useState('')
+  const [initialPub,setInitialPub]=useState('')
   const [preview,setPreview]=useState('carte')
   const six=useMemo(()=>resolveSixTreatments(data?.treatments||[]),[data])
+  const deepKey=DEEP_LINKS[args[0]]||'', deepPub=args[1]||''
+  useEffect(()=>{
+    if(!deepKey)return
+    const hit=six.find(x=>x.spec.key===deepKey)
+    if(!hit)return
+    setInitialPub(deepPub)
+    setNeed(deepKey==='resume'?'Résumer l’essentiel de cette publication.':'')
+    setSelected(hit.t)
+  },[deepKey,deepPub,six])
+  const back=()=>{setSelected(null);setInitialPub('');setNeed('');if(deepKey)navigate(['atelier'],{replace:true})}
   const corpus=useMemo(()=>{const p=(data?.publications||[]).filter(x=>x.has_graph);return {total:p.length,segmented:p.filter(x=>x.chunk_count>0).length}},[data])
-  if(selected) return <div className="atelier-screen"><Workspace treatment={selected} data={data} initialNeed={need} onBack={()=>setSelected(null)}/></div>
+  if(selected) return <div className="atelier-screen"><Workspace key={`${selected.traitement_id}|${initialPub}`} treatment={selected} data={data} initialNeed={need} initialPublication={initialPub} onBack={back}/></div>
   const current=six.find(x=>x.spec.key===preview)||six[0]
   const curRegime=current?(current.t.regime_IA||current.spec.fallbackRegime):''
   return <div className="atelier-screen"><main className="workshop-page qvl-v02 etb-home">
@@ -113,9 +128,9 @@ export default function Atelier({data}){
 
 function Regime({cls,title,children}){return <div className={`etb-regime-item ${cls}`}><span className="etb-regime-name"><i/>{title}</span><span className="etb-regime-desc">{children}</span></div>}
 
-function Workspace({treatment,data,onBack,initialNeed=''}){
- if(treatment.traitement_id==='T03') return <ReflectionWorkspaceV1 onBack={onBack} data={data}/>
- if(treatment.traitement_id==='T02') return <GlossaryWorkspace treatment={treatment} data={data} onBack={onBack}/>
+function Workspace({treatment,data,onBack,initialNeed='',initialPublication=''}){
+ if(treatment.traitement_id==='T03') return <ReflectionWorkspaceV1 onBack={onBack} data={data} initialPublication={initialPublication}/>
+ if(treatment.traitement_id==='T02') return <GlossaryWorkspace treatment={treatment} data={data} onBack={onBack} initialPublication={initialPublication}/>
  if(treatment.traitement_id==='T04') return <RecommendationWorkspaceV1 treatment={treatment} data={data} onBack={onBack}/>
  if(treatment.traitement_id==='T08') return <ExpertsWorkspace treatment={treatment} data={data} onBack={onBack}/>
  // T06 : la version 3 (test) ne s'affiche qu'avec « ?t06=v3 » dans l'adresse.
@@ -124,7 +139,8 @@ function Workspace({treatment,data,onBack,initialNeed=''}){
  const isT01=treatment.traitement_id==='T01'
  const firstChunkPub=pubs.find(p=>(p.chunk_count||0)>0)
  // Résumé : aucune publication imposée par défaut, le lecteur la cherche.
- const [selected,setSelected]=useState(isT01?[]:(firstChunkPub?[firstChunkPub.publication_id]:[]))
+ const startPub=pubs.find(p=>p.publication_id===initialPublication&&(p.chunk_count||0)>0)
+ const [selected,setSelected]=useState(startPub?[startPub.publication_id]:(isT01?[]:(firstChunkPub?[firstChunkPub.publication_id]:[])))
  const [need,setNeed]=useState(initialNeed)
  const [generation,setGeneration]=useState(null)
  const [loading,setLoading]=useState(false)
