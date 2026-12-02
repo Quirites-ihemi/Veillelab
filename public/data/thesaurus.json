@@ -118,7 +118,7 @@
     "contrepartie à un acte sexuel"
    ],
    "ta": [
-    "Traite des êtres humains (autre domaine)"
+    "Traite des êtres humains"
    ],
    "definition": "Obtention d'actes ou de contenus sexuels d'un mineur contre rémunération, avantage ou promesse.",
    "ts": []
@@ -1799,6 +1799,368 @@
    ],
    "ta": [
     "Souveraineté numérique (autre domaine)"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER01",
+   "label": "Terrorisme",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [],
+   "ep": [
+    "menace terroriste",
+    "actes terroristes",
+    "attentats",
+    "terroristes",
+    "groupes terroristes"
+   ],
+   "ta": [
+    "Radicalisation",
+    "Mouvances radicales"
+   ],
+   "definition": "Actes de violence commis dans le but de troubler gravement l'ordre public par l'intimidation ou la terreur, et menace qu'ils représentent.",
+   "ts": [
+    "Jihadisme",
+    "Terrorisme d'État",
+    "Usages terroristes de l'IA",
+    "Profils des auteurs",
+    "Propagande extrémiste"
+   ]
+  },
+  {
+   "code": "TER02",
+   "label": "Jihadisme",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Terrorisme"
+   ],
+   "ep": [
+    "djihadisme",
+    "salafisme djihadiste",
+    "menace jihadiste",
+    "terrorisme islamiste"
+   ],
+   "ta": [
+    "Radicalisation"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER03",
+   "label": "Terrorisme d'État",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Terrorisme"
+   ],
+   "ep": [
+    "terrorisme étatique",
+    "actions violentes commanditées par un État"
+   ],
+   "ta": [
+    "Ingérences (autre domaine)"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER04",
+   "label": "Usages terroristes de l'IA",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Terrorisme"
+   ],
+   "ep": [
+    "IA et terrorisme",
+    "IA conversationnelle",
+    "IA générative",
+    "grands modèles de langage",
+    "LLM",
+    "garde-fous de l'IA"
+   ],
+   "ta": [
+    "Usages criminels de l'IA",
+    "Propagande extrémiste"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER05",
+   "label": "Profils des auteurs",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Terrorisme"
+   ],
+   "ep": [
+    "rajeunissement des auteurs",
+    "acteurs isolés",
+    "loups solitaires",
+    "jeunes radicalisés",
+    "isolement social",
+    "imitation"
+   ],
+   "ta": [
+    "Radicalisation"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER10",
+   "label": "Mouvances radicales",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [],
+   "ep": [
+    "extrémisme violent",
+    "extrémisme",
+    "radicalités",
+    "extrémisme antigouvernemental",
+    "nouveaux extrémismes",
+    "polarisation"
+   ],
+   "ta": [
+    "Terrorisme",
+    "Radicalisation"
+   ],
+   "definition": "Idéologies et mouvances qui légitiment ou pratiquent la violence pour des fins politiques, religieuses ou idéologiques.",
+   "ts": [
+    "Ultra-droite",
+    "Ultra-gauche",
+    "Extrémisme violent nihiliste",
+    "Masculinisme violent"
+   ]
+  },
+  {
+   "code": "TER11",
+   "label": "Ultra-droite",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Mouvances radicales"
+   ],
+   "ep": [
+    "extrême droite violente",
+    "extrémisme d'ultradroite"
+   ],
+   "ta": [
+    "Ultra-gauche"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER12",
+   "label": "Ultra-gauche",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Mouvances radicales"
+   ],
+   "ep": [
+    "extrême gauche violente"
+   ],
+   "ta": [
+    "Ultra-droite"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER13",
+   "label": "Extrémisme violent nihiliste",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Mouvances radicales"
+   ],
+   "ep": [
+    "nihilisme violent",
+    "dilution des motivations idéologiques",
+    "communautés nihilistes en ligne"
+   ],
+   "ta": [
+    "Radicalisation en ligne"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER14",
+   "label": "Masculinisme violent",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Mouvances radicales"
+   ],
+   "ep": [
+    "masculinisme",
+    "incels",
+    "terrorisme masculiniste",
+    "misogynie violente",
+    "galaxie masculiniste"
+   ],
+   "ta": [
+    "Violences conjugales"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER20",
+   "label": "Radicalisation",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [],
+   "ep": [
+    "radicalisation violente",
+    "processus de radicalisation",
+    "passage à l'acte",
+    "passage à la violence",
+    "légitimation de la violence",
+    "renforcement des convictions extrémistes"
+   ],
+   "ta": [
+    "Mouvances radicales",
+    "Prévention de la radicalisation"
+   ],
+   "definition": "Processus par lequel une personne adopte des idées extrémistes pouvant la conduire à la violence.",
+   "ts": [
+    "Radicalisation en ligne",
+    "Propagande extrémiste",
+    "Prévention de la radicalisation"
+   ]
+  },
+  {
+   "code": "TER21",
+   "label": "Radicalisation en ligne",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Radicalisation"
+   ],
+   "ep": [
+    "chambres d'écho",
+    "contenus extrémistes en ligne",
+    "réseaux sociaux et radicalisation"
+   ],
+   "ta": [
+    "Propagande extrémiste"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER22",
+   "label": "Propagande extrémiste",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Radicalisation",
+    "Terrorisme"
+   ],
+   "ep": [
+    "propagande terroriste",
+    "manifestes extrémistes",
+    "diffusion de contenus extrémistes",
+    "automatisation de la propagande"
+   ],
+   "ta": [
+    "Radicalisation en ligne"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER30",
+   "label": "Lutte antiterroriste",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [],
+   "ep": [
+    "antiterrorisme",
+    "politiques antiterroristes",
+    "dispositif antiterroriste",
+    "services de sécurité",
+    "saisine antiterroriste"
+   ],
+   "ta": [
+    "Prévention de la radicalisation",
+    "Qualification juridique du terrorisme"
+   ],
+   "definition": "",
+   "ts": [
+    "Détection des projets terroristes",
+    "Prévention de la radicalisation",
+    "Qualification juridique du terrorisme",
+    "Antiterrorisme et libertés"
+   ]
+  },
+  {
+   "code": "TER31",
+   "label": "Détection des projets terroristes",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Lutte antiterroriste"
+   ],
+   "ep": [
+    "signaux précurseurs",
+    "divulgation d'intentions (leakage)",
+    "signalement aux autorités",
+    "saturation des services",
+    "fausses menaces"
+   ],
+   "ta": [
+    "Prévention de la radicalisation"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER32",
+   "label": "Prévention de la radicalisation",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Lutte antiterroriste",
+    "Radicalisation"
+   ],
+   "ep": [
+    "FSPRT",
+    "fichier des signalements",
+    "prévention de la radicalisation"
+   ],
+   "ta": [
+    "Détection des projets terroristes"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER33",
+   "label": "Qualification juridique du terrorisme",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Lutte antiterroriste"
+   ],
+   "ep": [
+    "définition juridique du terrorisme",
+    "article 421-1",
+    "qualification terroriste",
+    "procédures dérogatoires"
+   ],
+   "ta": [
+    "Antiterrorisme et libertés"
+   ],
+   "definition": "",
+   "ts": []
+  },
+  {
+   "code": "TER34",
+   "label": "Antiterrorisme et libertés",
+   "domaine": "Terrorisme et radicalisation",
+   "tg": [
+    "Lutte antiterroriste"
+   ],
+   "ep": [
+    "libertés publiques",
+    "libertés fondamentales",
+    "équilibre sécurité-libertés"
+   ],
+   "ta": [
+    "Qualification juridique du terrorisme"
    ],
    "definition": "",
    "ts": []
@@ -5643,6 +6005,450 @@
    "n": "N2212",
    "p": "PUB149",
    "d": "CYB10",
+   "s": "TER04"
+  },
+  {
+   "n": "N0048",
+   "p": "PUB003",
+   "d": "TER01",
+   "s": ""
+  },
+  {
+   "n": "N0049",
+   "p": "PUB003",
+   "d": "TER02",
+   "s": ""
+  },
+  {
+   "n": "N0050",
+   "p": "PUB003",
+   "d": "TER10",
+   "s": ""
+  },
+  {
+   "n": "N0051",
+   "p": "PUB003",
+   "d": "TER10",
+   "s": ""
+  },
+  {
+   "n": "N0052",
+   "p": "PUB003",
+   "d": "TER02",
+   "s": ""
+  },
+  {
+   "n": "N0053",
+   "p": "PUB003",
+   "d": "TER12",
+   "s": ""
+  },
+  {
+   "n": "N0054",
+   "p": "PUB003",
+   "d": "TER11",
+   "s": ""
+  },
+  {
+   "n": "N0055",
+   "p": "PUB003",
+   "d": "TER03",
+   "s": ""
+  },
+  {
+   "n": "N0056",
+   "p": "PUB003",
+   "d": "TER10",
+   "s": ""
+  },
+  {
+   "n": "N0057",
+   "p": "PUB003",
+   "d": "TER05",
+   "s": "TER20"
+  },
+  {
+   "n": "N0058",
+   "p": "PUB003",
+   "d": "TER01",
+   "s": ""
+  },
+  {
+   "n": "N0059",
+   "p": "PUB003",
+   "d": "TER13",
+   "s": ""
+  },
+  {
+   "n": "N0060",
+   "p": "PUB003",
+   "d": "TER20",
+   "s": "TER04"
+  },
+  {
+   "n": "N0061",
+   "p": "PUB003",
+   "d": "TER10",
+   "s": ""
+  },
+  {
+   "n": "N0062",
+   "p": "PUB003",
+   "d": "TER32",
+   "s": ""
+  },
+  {
+   "n": "N2203",
+   "p": "PUB149",
+   "d": "TER05",
+   "s": ""
+  },
+  {
+   "n": "N2204",
+   "p": "PUB149",
+   "d": "TER01",
+   "s": ""
+  },
+  {
+   "n": "N2205",
+   "p": "PUB149",
+   "d": "TER04",
+   "s": ""
+  },
+  {
+   "n": "N2206",
+   "p": "PUB149",
+   "d": "TER30",
+   "s": ""
+  },
+  {
+   "n": "N2207",
+   "p": "PUB149",
+   "d": "TER04",
+   "s": ""
+  },
+  {
+   "n": "N2208",
+   "p": "PUB149",
+   "d": "TER04",
+   "s": ""
+  },
+  {
+   "n": "N2209",
+   "p": "PUB149",
+   "d": "TER04",
+   "s": ""
+  },
+  {
+   "n": "N2210",
+   "p": "PUB149",
+   "d": "TER01",
+   "s": ""
+  },
+  {
+   "n": "N2211",
+   "p": "PUB149",
+   "d": "TER22",
+   "s": ""
+  },
+  {
+   "n": "N2213",
+   "p": "PUB149",
+   "d": "TER22",
+   "s": "TER04"
+  },
+  {
+   "n": "N2214",
+   "p": "PUB149",
+   "d": "TER22",
+   "s": ""
+  },
+  {
+   "n": "N2215",
+   "p": "PUB149",
+   "d": "TER20",
+   "s": ""
+  },
+  {
+   "n": "N2216",
+   "p": "PUB149",
+   "d": "TER05",
+   "s": "TER20"
+  },
+  {
+   "n": "N2217",
+   "p": "PUB149",
+   "d": "TER13",
+   "s": ""
+  },
+  {
+   "n": "N2218",
+   "p": "PUB149",
+   "d": "TER21",
+   "s": ""
+  },
+  {
+   "n": "N2219",
+   "p": "PUB149",
+   "d": "TER21",
+   "s": "TER04"
+  },
+  {
+   "n": "N2220",
+   "p": "PUB149",
+   "d": "TER20",
+   "s": ""
+  },
+  {
+   "n": "N2221",
+   "p": "PUB149",
+   "d": "TER20",
+   "s": ""
+  },
+  {
+   "n": "N2222",
+   "p": "PUB149",
+   "d": "TER05",
+   "s": ""
+  },
+  {
+   "n": "N0059",
+   "p": "PUB149",
+   "d": "TER13",
+   "s": ""
+  },
+  {
+   "n": "N2223",
+   "p": "PUB149",
+   "d": "TER14",
+   "s": ""
+  },
+  {
+   "n": "N2224",
+   "p": "PUB149",
+   "d": "TER10",
+   "s": ""
+  },
+  {
+   "n": "N2225",
+   "p": "PUB149",
+   "d": "TER11",
+   "s": ""
+  },
+  {
+   "n": "N2226",
+   "p": "PUB149",
+   "d": "TER02",
+   "s": ""
+  },
+  {
+   "n": "N2227",
+   "p": "PUB149",
+   "d": "TER31",
+   "s": ""
+  },
+  {
+   "n": "N2228",
+   "p": "PUB149",
+   "d": "TER31",
+   "s": ""
+  },
+  {
+   "n": "N2229",
+   "p": "PUB149",
+   "d": "TER31",
+   "s": ""
+  },
+  {
+   "n": "N2230",
+   "p": "PUB149",
+   "d": "TER04",
+   "s": ""
+  },
+  {
+   "n": "N2231",
+   "p": "PUB149",
+   "d": "TER31",
+   "s": ""
+  },
+  {
+   "n": "N2232",
+   "p": "PUB149",
+   "d": "TER04",
+   "s": ""
+  },
+  {
+   "n": "N2233",
+   "p": "PUB149",
+   "d": "TER04",
+   "s": ""
+  },
+  {
+   "n": "N2234",
+   "p": "PUB149",
+   "d": "TER34",
+   "s": ""
+  },
+  {
+   "n": "N2235",
+   "p": "PUB149",
+   "d": "TER01",
+   "s": ""
+  },
+  {
+   "n": "N2236",
+   "p": "PUB149",
+   "d": "TER31",
+   "s": ""
+  },
+  {
+   "n": "N2237",
+   "p": "PUB149",
+   "d": "TER31",
+   "s": "TER04"
+  },
+  {
+   "n": "N2238",
+   "p": "PUB149",
+   "d": "TER22",
+   "s": "TER04"
+  },
+  {
+   "n": "N2239",
+   "p": "PUB149",
+   "d": "TER05",
+   "s": ""
+  },
+  {
+   "n": "N2240",
+   "p": "PUB149",
+   "d": "TER30",
+   "s": ""
+  },
+  {
+   "n": "N1009",
+   "p": "PUB058",
+   "d": "TER14",
+   "s": ""
+  },
+  {
+   "n": "N1010",
+   "p": "PUB058",
+   "d": "TER14",
+   "s": ""
+  },
+  {
+   "n": "N1011",
+   "p": "PUB058",
+   "d": "TER14",
+   "s": ""
+  },
+  {
+   "n": "N1012",
+   "p": "PUB058",
+   "d": "TER14",
+   "s": "TER21"
+  },
+  {
+   "n": "N1013",
+   "p": "PUB058",
+   "d": "TER20",
+   "s": "TER14"
+  },
+  {
+   "n": "N1014",
+   "p": "PUB058",
+   "d": "TER14",
+   "s": ""
+  },
+  {
+   "n": "N1015",
+   "p": "PUB058",
+   "d": "TER14",
+   "s": ""
+  },
+  {
+   "n": "N1016",
+   "p": "PUB058",
+   "d": "TER20",
+   "s": "TER14"
+  },
+  {
+   "n": "N1017",
+   "p": "PUB058",
+   "d": "TER14",
+   "s": ""
+  },
+  {
+   "n": "N1018",
+   "p": "PUB058",
+   "d": "TER14",
+   "s": ""
+  },
+  {
+   "n": "N1019",
+   "p": "PUB058",
+   "d": "TER14",
+   "s": ""
+  },
+  {
+   "n": "N1020",
+   "p": "PUB058",
+   "d": "TER33",
+   "s": "TER14"
+  },
+  {
+   "n": "N1021",
+   "p": "PUB058",
+   "d": "TER33",
+   "s": ""
+  },
+  {
+   "n": "N1022",
+   "p": "PUB058",
+   "d": "TER33",
+   "s": "TER14"
+  },
+  {
+   "n": "N1023",
+   "p": "PUB058",
+   "d": "TER33",
+   "s": ""
+  },
+  {
+   "n": "N1024",
+   "p": "PUB058",
+   "d": "TER34",
+   "s": ""
+  },
+  {
+   "n": "N1025",
+   "p": "PUB058",
+   "d": "TER34",
+   "s": ""
+  },
+  {
+   "n": "N1026",
+   "p": "PUB058",
+   "d": "TER14",
+   "s": ""
+  },
+  {
+   "n": "N0985",
+   "p": "PUB052",
+   "d": "TER30",
+   "s": ""
+  },
+  {
+   "n": "N0988",
+   "p": "PUB052",
+   "d": "TER33",
+   "s": ""
+  },
+  {
+   "n": "N0998",
+   "p": "PUB052",
+   "d": "TER34",
    "s": ""
   }
  ]
