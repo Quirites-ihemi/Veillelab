@@ -1377,3 +1377,5 @@
 .atlas-screen .atlas-guide.atlas-guide-compact{cursor:grab;touch-action:none}
 .atlas-screen .atlas-guide-head button,
 .atlas-screen .atlas-guide.atlas-guide-compact button{cursor:pointer}
+.atlas-screen .atlas-label-clickable{pointer-events:all!important;cursor:pointer}
+.atlas-screen .atlas-label-clickable:hover{fill:#ffe7a3}

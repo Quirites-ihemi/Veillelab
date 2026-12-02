@@ -1089,8 +1089,11 @@ export default function ExpertiseConstellation({
     }
   }, [activeCluster, clusterStats, positionedNodes, unit, scale, viewport, openFrame, view, viewCenter])
 
+  const labelDownRef = useRef(null)
   const onPointerDown = event => {
     if (event.button !== 0) return
+    // Nom cliqué : mémorisé avant la capture du pointeur (qui redirige le clic vers le graphe).
+    labelDownRef.current = event.target?.closest?.('[data-node-id]')?.getAttribute('data-node-id') || null
 
     const rect = svgRef.current?.getBoundingClientRect()
     if (!rect) return
@@ -1116,6 +1119,9 @@ export default function ExpertiseConstellation({
   // chevauchaient : le dernier nœud dessiné « volait » le clic de son voisin.
   // -------------------------------------------------------------------------
   const nodeAtPointer = event => {
+    // Un nom d'expertise est cliquable comme son point.
+    const labelId = event.target?.closest?.('[data-node-id]')?.getAttribute('data-node-id') || (event.type === 'click' ? labelDownRef.current : null)
+    if (labelId && byId.get(labelId)) return byId.get(labelId)
     const svg = svgRef.current
     const group = groupRef.current
     const ctm = group?.getScreenCTM?.()
@@ -1891,10 +1897,11 @@ export default function ExpertiseConstellation({
                     />
 
                     <text
+                      data-node-id={item.node.id}
                       x={textX}
                       y={item.y - ((lines.length - 1) * openLine) / 2 + openFont * 0.35}
                       textAnchor={item.side === 'left' ? 'end' : 'start'}
-                      className="entry-open-node-label atlas-open-label"
+                      className="entry-open-node-label atlas-open-label atlas-label-clickable"
                       style={{ fontSize: `${openFont}px` }}
                     >
                       {lines.map((line, index) => (
@@ -1926,10 +1933,11 @@ export default function ExpertiseConstellation({
               {overviewLabels.items.map(item => (
                 <text
                   key={`overview-label-${item.id}`}
+                  data-node-id={item.id}
                   x={item.x}
                   y={item.y}
                   textAnchor={item.anchor}
-                  className={`atlas-overview-label ${item.selected ? 'is-selected' : ''}`}
+                  className={`atlas-overview-label atlas-label-clickable ${item.selected ? 'is-selected' : ''}`}
                   style={{ fontSize: `${item.font}px` }}
                 >
                   <title>{item.full}</title>

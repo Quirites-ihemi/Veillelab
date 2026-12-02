@@ -688,6 +688,9 @@ export default function PublicationOrbit({
 
   // ------------------------------------------------------ interactions
   const nodeAt = event => {
+    // Un nom d'élément est cliquable comme son point.
+    const labelId = event.target?.closest?.('[data-node-id]')?.getAttribute('data-node-id') || (event.type === 'click' ? labelDownRef.current : null)
+    if (labelId) { const hit = nodes.find(n => n.node_id === labelId); if (hit) return hit }
     const svg = svgRef.current
     const ctm = groupRef.current?.getScreenCTM?.()
     const M = model || ov
@@ -709,8 +712,11 @@ export default function PublicationOrbit({
     return best
   }
 
+  const labelDownRef = useRef(null)
   const onPointerDown = e => {
     if (e.button !== 0 || e.target.closest?.('.orbit-pill')) return
+    // Nom cliqué : mémorisé avant la capture du pointeur (qui redirige le clic vers le graphe).
+    labelDownRef.current = e.target?.closest?.('[data-node-id]')?.getAttribute('data-node-id') || null
     dragRef.current = { id: e.pointerId, sx: e.clientX, sy: e.clientY, px: pan.x, py: pan.y, moved: 0 }
     e.currentTarget.setPointerCapture?.(e.pointerId)
   }
@@ -860,13 +866,13 @@ export default function PublicationOrbit({
 
             <g key="ov-labels" className={`orbit-labels${near.size ? ' is-dim' : ''}`}>
               {outerLabels.map(L => (
-                <text key={`outer-${L.id}`} className={`orbit-label orbit-label-outer ring-3${near.size && !near.has(L.id) ? ' is-dim' : ''}`} x={L.tx} y={L.ty} textAnchor={L.anchor} style={{ fontSize: `${L.size}px` }}>
+                <text key={`outer-${L.id}`} data-node-id={L.id} className={`orbit-label orbit-label-outer is-clickable ring-3${near.size && !near.has(L.id) ? ' is-dim' : ''}`} x={L.tx} y={L.ty} textAnchor={L.anchor} style={{ fontSize: `${L.size}px` }}>
                   <title>{L.full}</title>
                   {L.text}
                 </text>
               ))}
               {[...labels.entries()].map(([id, L]) => (
-                <text key={id} className={`orbit-label${near.size && !near.has(id) ? ' is-dim' : ''}`} x={L.tx} y={L.ty} textAnchor={L.anchor} style={{ fontSize: `${L.size}px` }}>
+                <text key={id} data-node-id={id} className={`orbit-label is-clickable${near.size && !near.has(id) ? ' is-dim' : ''}`} x={L.tx} y={L.ty} textAnchor={L.anchor} style={{ fontSize: `${L.size}px` }}>
                   {L.lines.map((line, i) => <tspan key={i} x={L.tx} dy={i ? L.lineH : 0}>{line}</tspan>)}
                 </text>
               ))}
@@ -1012,7 +1018,7 @@ export default function PublicationOrbit({
 
           <g key={`labels-${focusId}`} className="orbit-labels">
             {outerLabels.map(L => (
-              <text key={`outer-${L.id}`} className={`orbit-label orbit-label-outer ring-${L.ring}`} x={L.tx} y={L.ty} textAnchor={L.anchor} style={{ fontSize: `${L.size}px` }}>
+              <text key={`outer-${L.id}`} data-node-id={L.id} className={`orbit-label orbit-label-outer is-clickable ring-${L.ring}`} x={L.tx} y={L.ty} textAnchor={L.anchor} style={{ fontSize: `${L.size}px` }}>
                 <title>{L.full}</title>
                 {L.text}
               </text>
@@ -1021,7 +1027,7 @@ export default function PublicationOrbit({
               const L = labels.get(n.node_id)
               if (!L) return null
               return (
-                <text key={n.node_id} className="orbit-label" x={L.tx} y={L.ty} textAnchor={L.anchor} style={{ fontSize: `${L.size}px` }}>
+                <text key={n.node_id} data-node-id={n.node_id} className="orbit-label is-clickable" x={L.tx} y={L.ty} textAnchor={L.anchor} style={{ fontSize: `${L.size}px` }}>
                   {L.lines.map((line, i) => <tspan key={i} x={L.tx} dy={i ? L.lineH : 0}>{line}</tspan>)}
                 </text>
               )
