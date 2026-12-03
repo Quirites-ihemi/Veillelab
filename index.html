@@ -10,6 +10,22 @@
     <meta name="description" content="Quiritès Veille Lab — explorer des publications, des expertises et des productions de veille." />
     <title>Quiritès Veille Lab</title>
     <!-- Mesure d'audience : Umami (sans cookie), limitée à l'adresse publique du site -->
+    <script>
+      // Exclure ce navigateur de la mesure d'audience : ouvrir une fois le site avec ?ne-pas-compter
+      // (et ?compter pour annuler). Le paramètre est ensuite retiré de l'adresse.
+      (function () {
+        try {
+          var p = new URLSearchParams(location.search)
+          if (p.has('ne-pas-compter')) localStorage.setItem('umami.disabled', '1')
+          if (p.has('compter')) localStorage.removeItem('umami.disabled')
+          if (p.has('ne-pas-compter') || p.has('compter')) {
+            p.delete('ne-pas-compter'); p.delete('compter')
+            var q = p.toString()
+            history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash)
+          }
+        } catch (e) {}
+      })()
+    </script>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="128ccb75-e05c-4ae1-8c23-2cf94c67724a" data-domains="quirites-ihemi.github.io"></script>
   </head>
   <body>

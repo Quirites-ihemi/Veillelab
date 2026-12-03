@@ -1,6 +1,6 @@
 import React, { useMemo, useState, useEffect } from 'react'
 import { navigate } from '../lib/router.js'
-import { searchMatcher, searchText } from '../lib/searchFamilies.js'
+import { looksLikeQuestion, searchMatcher, searchText } from '../lib/searchFamilies.js'
 import { domainLabel } from './Home.jsx'
 import { track } from '../lib/analytics.js'
 import { thesaurusLookup, publicationsForCodes } from '../lib/thesaurus.js'
@@ -81,7 +81,8 @@ export default function Publications({ data, args = [] }) {
 
   const results = useMemo(() => {
     const q = query.trim()
-    if (!q) return { exact: filtered.map(p => ({ p })), near: [], inText: [], also: [], thes: null, orgs: [] }
+    if (!q) return { exact: filtered.map(p => ({ p })), near: [], inText: [], partial: [], words: [], question: false, also: [], thes: null, orgs: [] }
+    const question = looksLikeQuestion(q)
     const cq = canon(q)
     // Thésaurus d'abord : les publications dont des éléments sont rattachés au(x) descripteur(s) trouvé(s).
     const thes = thesaurusLookup(data.thesaurus, q)
@@ -89,7 +90,7 @@ export default function Publications({ data, args = [] }) {
     const orgs = organismeLookup(data.organismes, q)
     const orgPubs = orgs.length ? publicationsForOrganismes(data.organismes, new Set(orgs.map(o => o.code))) : new Map()
     const labelOf = new Map((data.nodes || []).map(n => [`${n.publication_id}|${n.node_id}`, n.libelle]))
-    const m = searchMatcher(cq)
+    const m = searchMatcher(cq, { question, source: q })
     const direct = t => m.testDirect(stripNarrower(canon(t), cq))
     const loose = t => m.test(canon(t))
     const exact = [], near = []
@@ -121,11 +122,33 @@ export default function Publications({ data, args = [] }) {
       if (count) inText.push({ p, why: `${count} passage${count > 1 ? 's' : ''} du texte en parle${count > 1 ? 'nt' : ''}`, sample, n: count })
     }
     inText.sort((a, b) => b.n - a.n)
-    return { exact, near, inText, also: m.alsoSearched, thes, orgs }
+    // Question en langage naturel, ou recherche de plusieurs mots sans assez de résultats :
+    // publications qui contiennent une partie des mots importants (au moins la moitié, et au moins deux).
+    const partial = []
+    const words = m.words
+    if (words.length >= 2 && (question || exact.length + near.length + inText.length < 3)) {
+      const need = Math.max(2, Math.ceil(words.length / 2))
+      const seen2 = new Set([...exact, ...near, ...inText].map(r => r.p.publication_id))
+      for (const p of filtered) {
+        if (seen2.has(p.publication_id)) continue
+        // Les mots doivent se trouver ensemble : dans le titre, une même idée clé ou une même phrase.
+        const units = [{ text: p.titre, label: '' }, ...(labelsByPub.get(p.publication_id) || []).map(l => ({ text: l.text, label: l.label }))]
+        for (const t of textsByPub.get(p.publication_id) || []) for (const sent of t.split(/(?<=[.!?;])\s+/)) units.push({ text: sent, label: sent })
+        let best = [], sample = '', strong = 0
+        for (const u of units) {
+          const w = m.matchedWords(canon(u.text))
+          if (w.length >= need) strong++
+          if (w.length > best.length) { best = w; sample = u.label }
+        }
+        if (best.length >= need) partial.push({ p, why: `${best.length} des mots recherchés réunis (${best.join(', ')})`, sample, n: best.length * 1000 + strong })
+      }
+      partial.sort((a, b) => b.n - a.n)
+    }
+    return { exact, near, inText, partial: partial.slice(0, 12), words, question, also: m.alsoSearched, thes, orgs }
   }, [query, filtered, labelsByPub, textsByPub, data.thesaurus, data.organismes, data.nodes])
 
   // Recherche validée sans aucun résultat : signalée (anonymement) pour enrichir les familles de termes.
-  const noResult = !!initialQuery && results.exact.length + results.near.length + results.inText.length === 0
+  const noResult = !!initialQuery && results.exact.length + results.near.length + results.inText.length + results.partial.length === 0
   useEffect(() => { if (noResult) track('Recherche sans résultat', { terme: initialQuery.trim().slice(0, 80) }) }, [noResult, initialQuery])
 
   const go = parts => e => { e.preventDefault(); navigate(parts) }
@@ -201,7 +224,13 @@ export default function Publications({ data, args = [] }) {
         <p className="pl-near-lead">Le sujet n’est pas central dans ces publications, mais leur texte en parle.</p>
         <div className="pl-grid near">{results.inText.map(r => <Card key={r.p.publication_id} {...r}/>)}</div>
       </>}
-      {query.trim() && !results.exact.length && !results.near.length && !results.inText.length && <p className="pl-empty">Les {pubs.length} publications du Lab ne traitent pas encore de ce sujet. Essayez un mot voisin, ou <a href="#/documents/notions" onClick={go(['documents', 'notions'])}>parcourez les notions</a>.</p>}
+      {results.question && <p className="pl-question">Votre recherche ressemble à une question. Le catalogue cherche des publications, pas des réponses : il a retenu les mots <strong>{results.words.join(', ')}</strong>. Pour une réponse rédigée à partir des publications, posez votre question dans l’<a href="#/atelier" onClick={go(['atelier'])}>Atelier de veille</a>.</p>}
+      {results.partial.length > 0 && <>
+        <h2 className="pl-near-title">Une partie de votre recherche <span>{results.partial.length} publication{results.partial.length > 1 ? 's' : ''}</span></h2>
+        <p className="pl-near-lead">Ces publications contiennent plusieurs des mots recherchés, sans les contenir tous.</p>
+        <div className="pl-grid near">{results.partial.map(r => <Card key={r.p.publication_id} {...r}/>)}</div>
+      </>}
+      {query.trim() && !results.exact.length && !results.near.length && !results.inText.length && !results.partial.length && <p className="pl-empty">Les {pubs.length} publications du Lab ne traitent pas encore de ce sujet. Essayez un mot voisin, ou <a href="#/documents/notions" onClick={go(['documents', 'notions'])}>parcourez les notions</a>.</p>}
     </section>
   </main>
 }

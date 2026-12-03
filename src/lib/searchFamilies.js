@@ -25,6 +25,9 @@ export const SEARCH_FAMILIES = [
 ]
 
 const STOP = new Set(['le', 'la', 'les', 'l', 'de', 'des', 'du', 'd', 'un', 'une', 'et', 'ou', 'en', 'au', 'aux', 'a', 'sur', 'pour', 'dans', 'par', 'avec'])
+// Mots d'une question tapée en langage naturel (« je fais une recherche sur… ») : ignorés seulement dans ce cas.
+const QUESTION_STOP = new Set(['je', 'j', 'tu', 'il', 'elle', 'on', 'nous', 'vous', 'ils', 'elles', 'me', 'm', 'se', 's', 'y', 'ce', 'c', 'ces', 'cet', 'cette', 'mon', 'ma', 'mes', 'son', 'sa', 'ses', 'notre', 'nos', 'votre', 'vos', 'leur', 'leurs', 'qui', 'que', 'qu', 'quoi', 'quel', 'quelle', 'quels', 'quelles', 'comment', 'pourquoi', 'quand', 'ou', 'est', 'sont', 'etre', 'ai', 'as', 'avons', 'avez', 'ont', 'fais', 'fait', 'faire', 'faites', 'cherche', 'chercher', 'recherche', 'recherches', 'travaille', 'travailler', 'besoin', 'voudrais', 'veux', 'souhaite', 'aimerais', 'trouver', 'savoir', 'informations', 'information', 'sujet', 'concernant', 'propos', 'ne', 'pas', 'plus', 'tres', 'tout', 'tous', 'toute', 'toutes', 'entre', 'chez', 'sans', 'sous', 'vers', 'depuis', 'si', 'mais', 'donc', 'car', 'ni', 'merci', 'bonjour'])
+export const looksLikeQuestion = query => /\?/.test(query) || String(query || '').trim().split(/\s+/).length >= 5
 
 // Texte comparable : sans accents ni ponctuation ; « narco-trafic » = « narcotrafic ».
 export const searchText = value =>
@@ -57,26 +60,29 @@ const FAMILY_FORMS = SEARCH_FAMILIES.map(f => ({ ...f, keys: f.forms.map(searchT
  *   testDirect(texte)  → correspondance avec les seuls mots tapés
  *   alsoSearched       → autres termes cherchés, pour l'afficher au lecteur
  */
-export function searchMatcher(query) {
+export function searchMatcher(query, { question = false, source = '' } = {}) {
   let q = ` ${searchText(query)} `
+  const stop = question ? new Set([...STOP, ...QUESTION_STOP]) : STOP
+  const original = String(source || query || '').split(/[\s’'.,;:!?()«»"]+/).filter(Boolean)
   const units = []
   const also = []
   // Les expressions de plusieurs mots d'abord (« intelligence artificielle »).
   const candidates = FAMILY_FORMS.flatMap(f => f.keys.map((key, i) => ({ f, key, i })))
     .sort((a, b) => b.key.split(' ').length - a.key.split(' ').length || b.key.length - a.key.length)
-  for (const { f, key } of candidates) {
+  for (const { f, key, i } of candidates) {
     const re = new RegExp(` ${phrasePattern(key)} `)
     if (!re.test(q)) continue
     q = q.replace(re, ' ')
     units.push({
       direct: toRegex(phrasePattern(key)),
       family: toRegex(f.keys.map(phrasePattern).join('|')),
+      label: f.forms[i] || key,
     })
     f.forms.forEach((form, i) => { if (f.keys[i] !== key && !also.includes(form)) also.push(form) })
   }
-  q.split(' ').filter(w => w && !STOP.has(w)).forEach(w => {
+  q.split(' ').filter(w => w && !stop.has(w)).forEach(w => {
     const re = toRegex(wordPattern(w))
-    units.push({ direct: re, family: re })
+    units.push({ direct: re, family: re, label: original.find(o => searchText(o).trim() === w) || w })
   })
   const run = (text, key) => {
     if (!units.length) return false
@@ -88,5 +94,8 @@ export function searchMatcher(query) {
     test: text => run(text, 'family'),
     testDirect: text => run(text, 'direct'),
     alsoSearched: also,
+    // Recherche partielle (questions) : quels mots de la recherche figurent dans le texte.
+    words: units.map(u => u.label),
+    matchedWords: text => { const t = ` ${searchText(text)} `.trim(); return units.filter(u => u.family.test(t)).map(u => u.label) },
   }
 }
