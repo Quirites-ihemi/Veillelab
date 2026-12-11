@@ -9,7 +9,7 @@ import { normalize } from './text.js'
 // dans le graphe et ne modifie aucune donnée.
 // ---------------------------------------------------------------------------
 export const SEARCH_FAMILIES = [
-  { id: 'drogues', forms: ['drogue', 'stupéfiant', 'narcotrafic', 'cocaïne', 'cannabis', 'héroïne', 'crack', 'opium'] },
+  { id: 'drogues', forms: ['drogue', 'stupéfiant', 'narcotrafic', 'narcotrafiquant', 'cocaïne', 'cannabis', 'héroïne', 'crack', 'opium'] },
   { id: 'ia', forms: ['IA', 'intelligence artificielle'] },
   { id: 'crime-organise', forms: ['crime organisé', 'criminalité organisée'] },
   { id: 'feminicide', forms: ['féminicide', 'violences conjugales', 'violences intrafamiliales', 'au sein du couple'] },

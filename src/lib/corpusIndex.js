@@ -55,6 +55,9 @@ export function normalize(text) {
 
 const STOP = new Set(['les', 'des', 'une', 'aux', 'dans', 'sur', 'pour', 'par', 'avec', 'que', 'qui', 'quoi', 'est', 'sont', 'ces', 'cette', 'son', 'ses', 'leur', 'leurs', 'entre', 'plus', 'moins', 'comme', 'face', 'quel', 'quels', 'quelle', 'quelles', 'comment', 'pourquoi', 'and', 'the'])
 
+// Mots de deux lettres qui ne sont pas des sigles : ils ne sont jamais cherchés.
+const SHORT_WORDS = new Set(['de', 'la', 'le', 'du', 'en', 'et', 'un', 'au', 'ou', 'on', 'il', 'ce', 'se', 'ne', 'sa', 'ma', 'ta', 'si', 'ni', 'ca', 'je', 'tu', 'me', 'te', 'qu', 'lo', 'va', 'vu', 'eu', 'ai', 'as', 'es', 'nu', 'of', 'to', 'in', 'is', 'it', 'at', 'an', 'be', 'or', 'by', 'we', 'no', 'so', 'do', 'up', 'my', 'he', 'us', 'am', 'if'])
+
 // Texte cherchable : sans accents, en minuscules, et toute ponctuation remplacée
 // par une espace, caractère pour caractère. Ainsi « sapeurs-pompiers » contient
 // le mot « pompiers », « (IA) » le mot « ia », et les positions restent celles
@@ -74,9 +77,9 @@ export function searchable(text) {
 export function queryTerms(query) {
   // Pluriels simples : « drogues » cherche aussi « drogue », « élus » « élu », « feux » « feu ».
   const stem = term => term.length >= 4 && !/\d/.test(term) ? term.replace(/(?:s|x)$/, '') : term
-  // Les sigles de deux lettres tapés en majuscules (IA, UE…) sont gardés.
-  const acronyms = new Set((String(query || '').match(/\b[A-Z]{2}\b/g) || []).map(normalize))
-  return [...new Set(searchable(query).split(/\s+/).filter(term => (term.length >= 3 || acronyms.has(term)) && !STOP.has(term)).map(stem))]
+  // Les sigles de deux lettres (IA, UE, JO…) sont gardés, en majuscules comme en
+  // minuscules (« ia ») ; les petits mots courants de deux lettres sont ignorés.
+  return [...new Set(searchable(query).split(/\s+/).filter(term => (term.length >= 3 || (term.length === 2 && !/\d/.test(term) && !SHORT_WORDS.has(term))) && !STOP.has(term)).map(stem))]
 }
 
 // Un terme d'au moins 5 lettres correspond s'il commence un mot (« incendi »
@@ -374,16 +377,43 @@ const TYPE_WORDS = [
   { group: 'notions', re: /\bnotions?\b|\bconcepts?\b/ },
 ]
 
-export function parseQuery(query) {
-  let text = ` ${searchable(canonicalQuery(query)).replace(/\s+/g, ' ')} `
-  const groups = []
-  for (const { group, re } of TYPE_WORDS) {
-    const m = text.match(re)
-    if (!m) continue
-    groups.push(group)
-    text = text.replace(re, ' ')
+// Un mot de type n'oriente vers un onglet que s'il ouvre la recherche
+// (« tendances du narcotrafic », « quelles sont les tendances… ») : au milieu
+// d'une expression (« plan d'action »), il est cherché comme un mot ordinaire.
+// Il reste aussi un mot ordinaire quand il forme avec le mot suivant une
+// expression courante de la base (« action publique »).
+const LEADING_WORDS = /^(?:(?:quels?|quelles?|sont|les|des|la|le|du|de|d|l|un|une|je|cherche|chercher|trouver|montre|montrer|moi|donne|donner|voir|liste|lister)\s+)*/
+const CONNECTORS = new Set(['de', 'du', 'des', 'd', 'en', 'sur', 'dans', 'pour', 'contre', 'et', 'a', 'au', 'aux', 'la', 'le', 'les', 'l'])
+
+function isExpression(index, typeWord, nextWord) {
+  if (!index || !nextWord || CONNECTORS.has(nextWord) || nextWord.length < 3) return false
+  const head = typeWord.replace(/(?:s|x)$/, '')
+  const next = nextWord.replace(/(?:s|x)$/, '')
+  const re = new RegExp(`(?<![a-z0-9])${head}(?:s|x)? ${next}(?:s|x|e|es)?(?![a-z0-9])`)
+  let count = 0
+  for (const item of [...index.elements, ...index.passages]) {
+    if (re.test(item._norm) && (count += 1) >= 2) return true
   }
-  return { groups, rest: text.replace(/\s+/g, ' ').trim() }
+  return false
+}
+
+export function parseQuery(query, index = null) {
+  let text = searchable(canonicalQuery(query)).replace(/\s+/g, ' ').trim()
+  const groups = []
+  const lead = text.match(LEADING_WORDS)[0]
+  let body = text.slice(lead.length)
+  for (const { group, re } of TYPE_WORDS) {
+    const anchored = new RegExp(`^(?:${re.source.replace(/\\b/g, '')})(?![a-z0-9])`)
+    const m = body.match(anchored)
+    if (!m) continue
+    const after = body.slice(m[0].length).trim()
+    if (isExpression(index, m[0].split(' ')[0], after.split(' ')[0])) break
+    groups.push(group)
+    body = after
+    break
+  }
+  if (!groups.length) return { groups, rest: text }
+  return { groups, rest: body.replace(/\s+/g, ' ').trim() }
 }
 
 // --- Correction des fautes de frappe ----------------------------------------
@@ -404,7 +434,8 @@ function distance(a, b, max) {
 }
 
 // Un mot de la requête absent de toute la base est remplacé par le mot le plus
-// proche et le plus fréquent de la base (une ou deux lettres d'écart).
+// proche et le plus fréquent de la base (une ou deux lettres d'écart, même
+// première lettre).
 function correctQuery(index, query) {
   const vocab = index.vocabulary
   if (!vocab) return { query, corrections: [] }
@@ -414,9 +445,12 @@ function correctQuery(index, query) {
     if (word.length < 5 || /\d/.test(word) || STOP.has(word)) return word
     const stem = word.replace(/(?:s|x)$/, '')
     for (const known of vocab.keys()) if (known.startsWith(stem)) return word
-    const max = word.length >= 8 ? 2 : 1
+    // Deux lettres d'écart seulement pour les mots longs : « femicide » n'est pas « félicité ».
+    const max = word.length >= 10 ? 2 : 1
     let best = null
     for (const [known, count] of vocab) {
+      // Même première lettre : « narcotrafoc » → « narcotrafic », mais pas « wagner » → « gagner ».
+      if (known[0] !== word[0]) continue
       const d = distance(word, known, max)
       if (d <= max && (!best || d < best.d || (d === best.d && count > best.count))) best = { known, d, count }
     }
@@ -434,7 +468,7 @@ function correctQuery(index, query) {
 // presque tous sont proposés, en le signalant.
 export function searchIndex(index, rawQuery) {
   const typed = String(rawQuery || '').trim()
-  const { groups, rest } = parseQuery(typed)
+  const { groups, rest } = parseQuery(typed, index)
   // Seulement un type (« tendances ») : on parcourt ce type dans toute la base.
   if (groups.length && !queryTerms(rest).length) {
     return { ...selectType(index, groups[0]), subject: typed }
