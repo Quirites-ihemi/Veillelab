@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
+import NoteText from '../lib/noteCalls.jsx'
 import Icon from '../components/Icon.jsx'
 import ExportShare from '../components/ExportShare.jsx'
 import { exportDocx, exportSvgPng, printSvgPdf, pubLabel, sourceLink } from '../utils/knowledgeExport.js'
@@ -709,7 +710,7 @@ export default function Explorer({ data, onOpenAtlas, route = null, onRoute = nu
                 {chunk ? (
                   <>
                     <b>{['Preuve', locatorLabel(chunk.page_debut, chunk.page_fin), chunk.section].filter(Boolean).join(' · ')}</b>
-                    <p>{chunk.texte.replace(/\s+/g, ' ').slice(0, 320)}{chunk.texte.length > 320 ? '…' : ''}</p>
+                    <p><NoteText text={chunk.texte.replace(/\s+/g, ' ').slice(0, 320)}/>{chunk.texte.length > 320 ? '…' : ''}</p>
                   </>
                 ) : (
                   <p>Aucun extrait associé n’est disponible pour cet élément.</p>

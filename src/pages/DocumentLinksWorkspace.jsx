@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react'
+import NoteText from '../lib/noteCalls.jsx'
 import Icon from '../components/Icon.jsx'
 import ExportShare from '../components/ExportShare.jsx'
 import { exportDocx, pubLabel, sourceLink } from '../utils/knowledgeExport.js'
@@ -40,7 +41,7 @@ function Passage({ nodeIds = [], publicationId, publication, nodesByKey, content
     <small>{label}</small>
     {nodes.length ? nodes.map(n => <strong key={n.node_id}>{n.libelle}</strong>) : <strong>—</strong>}
     <span className="nb-passage-meta">{publicationId} · {titleOf(publication, publicationId)}{node && pagesOf(node) ? ` · ${pagesOf(node)}` : ''}</span>
-    {chunk ? <blockquote>{chunk.texte}</blockquote> : <p className="nb-muted">Pas d’extrait disponible pour cette publication.</p>}
+    {chunk ? <blockquote><NoteText text={chunk.texte}/></blockquote> : <p className="nb-muted">Pas d’extrait disponible pour cette publication.</p>}
   </div>
 }
 

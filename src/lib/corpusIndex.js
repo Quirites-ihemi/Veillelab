@@ -323,7 +323,8 @@ export const SYNONYM_GROUPS = SEARCH_FAMILIES.map(family => family.forms)
 
 // Variantes d'écriture d'un même mot, ramenées à une seule forme.
 function canonicalQuery(query) {
-  return String(query || '').replace(/\bnarco[\s-]+(trafics?|trafiquants?)\b/gi, 'narco$1')
+  // « narco trafic », « narco-trafic », « narco traffic » (orthographe anglaise) → « narcotrafic ».
+  return String(query || '').replace(/\bnarco[\s-]*traf{1,2}(ics?|iquants?)\b/gi, 'narcotraf$1')
 }
 
 const squash = text => ` ${searchable(text).split(/\s+/).filter(Boolean).join(' ')} `

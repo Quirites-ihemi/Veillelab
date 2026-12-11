@@ -1,15 +1,16 @@
 import React, { useMemo } from 'react'
+import NoteText from '../lib/noteCalls.jsx'
 import Icon from './Icon.jsx'
 import { sentenceCase } from '../lib/text.js'
 import { verbLabel, locatorLabel } from './PublicationOrbit.jsx'
 
 function Highlighted({text,terms}){
   const clean=terms.filter(Boolean).map(x=>String(x).trim()).filter(x=>x.length>2).slice(0,4)
-  if(!clean.length) return <>{text}</>
+  if(!clean.length) return <NoteText text={text}/>
   const esc=clean.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'))
   const re=new RegExp(`(${esc.join('|')})`,'gi')
   const parts=String(text).split(re)
-  return <>{parts.map((p,i)=>clean.some(t=>t.toLowerCase()===p.toLowerCase())?<mark key={i}>{p}</mark>:p)}</>
+  return <>{parts.map((p,i)=>clean.some(t=>t.toLowerCase()===p.toLowerCase())?<mark key={i}>{p}</mark>:<NoteText key={i} text={p}/>)}</>
 }
 
 export default function ProofModal({proof,publication,contents,nodeMap,onClose}){

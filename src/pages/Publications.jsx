@@ -1,4 +1,5 @@
 import React, { useMemo, useState, useEffect } from 'react'
+import NoteText from '../lib/noteCalls.jsx'
 import { navigate } from '../lib/router.js'
 import { looksLikeQuestion, searchMatcher, searchText } from '../lib/searchFamilies.js'
 import { domainLabel } from './Home.jsx'
@@ -164,7 +165,7 @@ export default function Publications({ data, args = [] }) {
         <h3>{p.titre}</h3>
         <p className="pl-org">{p.organisme_producteur}</p>
         <div className="pl-themes">{themesOf(p).map(t => <button key={t} type="button" className={theme === t ? 'on' : ''} onClick={() => setTheme(theme === t ? '' : t)}>{t}</button>)}</div>
-        {why && <p className="pl-why"><strong>Pourquoi ce résultat :</strong> {why}{sample ? <> : « {sample.trim().slice(0, 110)}{sample.trim().length > 110 ? '…' : ''} »</> : ''}</p>}
+        {why && <p className="pl-why"><strong>Pourquoi ce résultat :</strong> {why}{sample ? <> : « <NoteText text={sample.trim().slice(0, 110)}/>{sample.trim().length > 110 ? '…' : ''} »</> : ''}</p>}
         <div className="pl-actions">
           {p.has_graph !== false && <a className="pl-act main" href={`#/explorer/${p.publication_id}`} onClick={go(['explorer', p.publication_id])}><strong>Voir les idées clés</strong><small>Qui agit, quels problèmes, quelles réponses. Questions à l’IA sur cette publication.</small></a>}
           {src && <a className="pl-act" href={src} target="_blank" rel="noreferrer"><strong>Lire le document original ↗</strong><small>Sur le site de l’éditeur.</small></a>}

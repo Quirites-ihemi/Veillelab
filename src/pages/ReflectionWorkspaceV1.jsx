@@ -1,4 +1,5 @@
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import NoteText, { stripNoteCalls } from '../lib/noteCalls.jsx'
 import Icon from '../components/Icon.jsx'
 import ExportShare from '../components/ExportShare.jsx'
 import { exportCanvasPng, exportCanvasPdf, exportCanvasWord } from '../utils/canvasExport.js'
@@ -189,7 +190,7 @@ function ProofText({ text }) {
   let bulletGroup = []
   const flushBullets = key => {
     if (!bulletGroup.length) return
-    items.push(<ul key={`proof-list-${key}`} className="qvl-proof-list">{bulletGroup.map((value, index) => <li key={`${key}-${index}`}>{value}</li>)}</ul>)
+    items.push(<ul key={`proof-list-${key}`} className="qvl-proof-list">{bulletGroup.map((value, index) => <li key={`${key}-${index}`}><NoteText text={value}/></li>)}</ul>)
     bulletGroup = []
   }
   blocks.forEach((block, index) => {
@@ -198,8 +199,8 @@ function ProofText({ text }) {
       return
     }
     flushBullets(index)
-    if (block.type === 'heading') items.push(<h4 key={`proof-heading-${index}`}>{block.text}</h4>)
-    else items.push(<p key={`proof-paragraph-${index}`}>{block.text}</p>)
+    if (block.type === 'heading') items.push(<h4 key={`proof-heading-${index}`}><NoteText text={block.text}/></h4>)
+    else items.push(<p key={`proof-paragraph-${index}`}><NoteText text={block.text}/></p>)
   })
   flushBullets('end')
   return <div className="qvl-proof-text">{items}</div>
@@ -282,8 +283,12 @@ function buildCanvasContext(cards, selectedIds = []) {
     .map(({ createdAt, ...card }) => card)
 }
 
+// Largeur d'un post-it : réglable en tirant son bord droit.
+const CARD_MIN_WIDTH = 200
+const CARD_MAX_WIDTH = 900
+
 function cardCenter(card) {
-  const width = 260
+  const width = Number(card.w) || 260
   const height = card.collapsed ? 68 : (card.title ? 198 : 176)
   return { x: Number(card.x || 0) + width / 2, y: Number(card.y || 0) + height / 2 }
 }
@@ -313,6 +318,7 @@ export default function ReflectionWorkspaceV1({ onBack, data, initialPublication
   const canvasRef = useRef(null)
   const cardEditRef = useRef(null)
   const dragRef = useRef(null)
+  const resizeRef = useRef(null)
   const searchInputRef = useRef(null)
 
   // Index local de la base : thèmes, types et nombres sont recalculés à chaque
@@ -325,8 +331,39 @@ export default function ReflectionWorkspaceV1({ onBack, data, initialPublication
     try { sessionStorage.setItem(STORAGE_KEY, JSON.stringify({ cards, links, activeSubject })) } catch {}
   }, [cards, links, activeSubject])
 
+  // Le canevas s'agrandit pour qu'un long extrait reste lisible jusqu'au bout.
+  const [canvasHeight, setCanvasHeight] = useState(0)
+  useLayoutEffect(() => {
+    const canvas = canvasRef.current
+    if (!canvas) return
+    const elements = [...canvas.querySelectorAll('.qvl-canvas-card')]
+    const measure = () => {
+      let bottom = 0
+      elements.forEach(element => { bottom = Math.max(bottom, element.offsetTop + element.offsetHeight) })
+      const next = bottom ? bottom + 40 : 0
+      setCanvasHeight(value => Math.abs(value - next) > 2 ? next : value)
+    }
+    measure()
+    // La hauteur d'un post-it change aussi quand les polices finissent de charger.
+    if (typeof ResizeObserver === 'undefined') return
+    const observer = new ResizeObserver(measure)
+    elements.forEach(element => observer.observe(element))
+    return () => observer.disconnect()
+  }, [cards, editingCardId])
+
   useEffect(() => {
     const onMove = event => {
+      const resize = resizeRef.current
+      if (resize && canvasRef.current) {
+        const rect = canvasRef.current.getBoundingClientRect()
+        setCards(list => list.map(card => {
+          if (card.id !== resize.id) return card
+          const room = Math.max(CARD_MIN_WIDTH, rect.width - Number(card.x || 0) - 12)
+          const w = Math.round(Math.min(CARD_MAX_WIDTH, room, Math.max(CARD_MIN_WIDTH, resize.width + event.clientX - resize.startX)))
+          return { ...card, w }
+        }))
+        return
+      }
       const drag = dragRef.current
       if (!drag || !canvasRef.current) return
       const rect = canvasRef.current.getBoundingClientRect()
@@ -338,7 +375,9 @@ export default function ReflectionWorkspaceV1({ onBack, data, initialPublication
     }
     const onUp = () => {
       dragRef.current = null
+      resizeRef.current = null
       document.body.classList.remove('qvl-reflection-dragging')
+      document.body.classList.remove('qvl-reflection-resizing')
     }
     window.addEventListener('pointermove', onMove)
     window.addEventListener('pointerup', onUp)
@@ -531,6 +570,24 @@ export default function ReflectionWorkspaceV1({ onBack, data, initialPublication
     element.setPointerCapture?.(event.pointerId)
   }
 
+  // Bord droit : on élargit (ou rétrécit) le post-it ; le texte se remet en page.
+  // Double-clic sur le bord : retour à la largeur d'origine.
+  const startResize = (event, card) => {
+    if (event.button !== 0) return
+    event.stopPropagation()
+    event.preventDefault()
+    const element = event.currentTarget.closest('.qvl-canvas-card')
+    const rect = element.getBoundingClientRect()
+    resizeRef.current = { id: card.id, startX: event.clientX, width: rect.width }
+    document.body.classList.add('qvl-reflection-resizing')
+    event.currentTarget.setPointerCapture?.(event.pointerId)
+  }
+  const resetCardSize = cardId => setCards(list => list.map(card => {
+    if (card.id !== cardId) return card
+    const { w, ...rest } = card
+    return rest
+  }))
+
   const createLink = () => {
     if (selectedIds.length !== 2) return
     const [source, target] = selectedIds
@@ -637,7 +694,7 @@ export default function ReflectionWorkspaceV1({ onBack, data, initialPublication
         </div>}
 
         <div className="qvl-canvas-stage">
-          <div className={`qvl-canvas ${cards.length ? 'has-cards' : ''} ${linkMode ? 'link-mode' : ''}`} ref={canvasRef} onClick={event => { if (event.target === event.currentTarget) setSelectedIds([]) }}>
+          <div className={`qvl-canvas ${cards.length ? 'has-cards' : ''} ${linkMode ? 'link-mode' : ''}`} ref={canvasRef} style={canvasHeight ? { '--canvas-h': `${canvasHeight}px`, minHeight: `${canvasHeight}px` } : undefined} onClick={event => { if (event.target === event.currentTarget) setSelectedIds([]) }}>
             <svg className="qvl-links-layer" width="100%" height="100%" aria-hidden="true">
               <defs><marker id="qvl-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
               {links.map(link => {
@@ -668,7 +725,7 @@ export default function ReflectionWorkspaceV1({ onBack, data, initialPublication
               const meta = card.material ? publicationMeta(card.material) : null
               const locator = card.material ? locatorOf(card.material) : null
               const editing = editingCardId === card.id
-              return <article key={card.id} className={`qvl-canvas-card ${card.tone} ${selected ? 'selected' : ''} ${linkIndex ? 'link-selected' : ''} ${card.materialId ? 'corpus-card' : ''} ${card.userEdited ? 'user-edited' : ''} ${editing ? 'editing' : ''} ${card.collapsed ? 'collapsed' : ''}`} style={{ left: card.x, top: card.y }} onClick={event => { event.stopPropagation(); if (!editing) toggleSelection(card, event) }} onPointerDown={event => startDrag(event, card)}>
+              return <article key={card.id} className={`qvl-canvas-card ${card.tone} ${selected ? 'selected' : ''} ${linkIndex ? 'link-selected' : ''} ${card.materialId ? 'corpus-card' : ''} ${card.userEdited ? 'user-edited' : ''} ${editing ? 'editing' : ''} ${card.collapsed ? 'collapsed' : ''}`} style={{ left: card.x, top: card.y, ...(card.w ? { '--card-w': `${card.w}px` } : {}) }} onClick={event => { event.stopPropagation(); if (!editing) toggleSelection(card, event) }} onPointerDown={event => startDrag(event, card)}>
                 {linkIndex > 0 && <span className="qvl-link-order" aria-hidden="true">{linkIndex}</span>}
                 <header>
                   <span>{card.kind}{card.userEdited ? ' · modifié' : ''}</span>
@@ -678,13 +735,13 @@ export default function ReflectionWorkspaceV1({ onBack, data, initialPublication
                     <button type="button" aria-label="Supprimer la carte" title="Supprimer" onClick={event => { event.stopPropagation(); deleteCard(card.id) }}><Icon name="close" size={13}/></button>
                   </div>
                 </header>
-                {card.collapsed ? <p title={card.title || card.text}>{shortText(card.title || card.text, 110)}</p> : editing ? <div className="qvl-card-editor" onClick={event => event.stopPropagation()} onPointerDown={event => event.stopPropagation()}>
+                {card.collapsed ? <p title={stripNoteCalls(card.title || card.text)}><NoteText text={shortText(card.title || card.text, 110)}/></p> : editing ? <div className="qvl-card-editor" onClick={event => event.stopPropagation()} onPointerDown={event => event.stopPropagation()}>
                   <input maxLength={120} value={editDraft.title} onChange={event => setEditDraft(value => ({ ...value, title: event.target.value }))} placeholder="Titre du post-it (facultatif)"/>
                   <textarea ref={cardEditRef} value={editDraft.text} onChange={event => setEditDraft(value => ({ ...value, text: event.target.value }))} onKeyDown={event => { if (event.key === 'Escape') cancelCardEdit(); if ((event.ctrlKey || event.metaKey) && event.key === 'Enter') saveCardEdit(card.id) }} aria-label="Texte du post-it"/>
                   <div className="qvl-card-edit-actions"><button type="button" onClick={cancelCardEdit}>Annuler</button><button type="button" className="primary" disabled={!editDraft.text.trim()} onClick={() => saveCardEdit(card.id)}>Enregistrer</button></div>
                 </div> : <>
                   {card.title && <strong className="qvl-card-title-display">{card.title}</strong>}
-                  <p>{card.text}</p>
+                  <p><NoteText text={card.text}/></p>
                 </>}
                 {!card.collapsed && card.material && <footer>
                   <strong>{meta?.title || meta?.id}</strong>
@@ -692,6 +749,7 @@ export default function ReflectionWorkspaceV1({ onBack, data, initialPublication
                   <span>{[locator?.label, provenanceLevelOf(card.material) ? `provenance ${provenanceLevelOf(card.material)}` : ''].filter(Boolean).join(' · ')}</span>
                   {card.userEdited && <span className="qvl-card-edit-note">Texte modifié dans le canevas · preuve source inchangée</span>}
                 </footer>}
+                {!linkMode && <span className="qvl-card-resize" role="presentation" title="Tirer pour élargir ou rétrécir · double-clic : largeur d'origine" onPointerDown={event => startResize(event, card)} onClick={event => event.stopPropagation()} onDoubleClick={event => { event.stopPropagation(); resetCardSize(card.id) }}/>}
               </article>
             })}
           </div>
@@ -1077,7 +1135,7 @@ function ResultItem({ item, kept, onKeep, onProof, hidePublication = false }) {
   const where = [hidePublication ? '' : displayPubTitle(item.publication_title), item.pages].filter(Boolean).join(' · ')
   return <article className={`qce-item ${isPassage ? 'passage' : ''}`}>
     <div className="qce-item-text">
-      <p>{text}</p>
+      <p><NoteText text={text}/></p>
       {where && <small>{where}</small>}
       {item.viaPublication && <small className="qce-via" title="Le sujet est traité dans les passages de cette publication ; cet élément du graphe n’en reprend pas les mots.">Même publication · le sujet y est traité dans le texte</small>}
     </div>

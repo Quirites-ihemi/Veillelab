@@ -33,7 +33,7 @@ export const looksLikeQuestion = query => /\?/.test(query) || String(query || ''
 export const searchText = value =>
   normalize(String(value || '').replace(/[’']/g, ' '))
     .replace(/-/g, ' ')
-    .replace(/\bnarco\s+(trafics?|trafiquants?)\b/g, 'narco$1')
+    .replace(/\bnarco\s*traf{1,2}(ics?|iquants?)\b/g, 'narcotraf$1')
     .replace(/\s+/g, ' ')
     .trim()
 

@@ -1,4 +1,5 @@
 import RAPPROCHEMENTS from '../data_rapprochements.json'
+import NoteText from '../lib/noteCalls.jsx'
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import Icon from '../components/Icon.jsx'
 import ExportShare from '../components/ExportShare.jsx'
@@ -1248,7 +1249,7 @@ function NotionWorkspace({ data, onBack }) {
               <div className="notion-panel-proof-list">
                 {proofChunks.length ? proofChunks.map(chunk => <article key={chunk.chunk_id}>
                   <header><b>{chunk.chunk_id}</b><span>{chunk.section || `p. ${chunk.page_debut || ''}`}</span></header>
-                  <p>{chunk.texte}</p>
+                  <p><NoteText text={chunk.texte}/></p>
                 </article>) : <p className="notion-no-proof">Aucun extrait source disponible dans les données chargées.</p>}
               </div>
               {activePublication?.publication && cleanUrl(activePublication.publication.url_contenu || activePublication.publication.url_source)
@@ -2024,7 +2025,7 @@ function NotionSpace({ data, onBack, initialNotionId = '', onNotionChange = null
               {src && <a className="xd-mini" href={src} target="_blank" rel="noreferrer">Source ↗</a>}
             </div>
             <h3>Preuve</h3>
-            {chunks.length ? chunks.slice(0, 2).map(chunk => <article key={chunk.chunk_id} className="xd-proof"><header><b>{chunk.chunk_id}</b><span>{chunk.section || `p. ${chunk.page_debut || ''}`}</span></header><p>{chunk.texte}</p></article>)
+            {chunks.length ? chunks.slice(0, 2).map(chunk => <article key={chunk.chunk_id} className="xd-proof"><header><b>{chunk.chunk_id}</b><span>{chunk.section || `p. ${chunk.page_debut || ''}`}</span></header><p><NoteText text={chunk.texte}/></p></article>)
               : <p className="xd-hint">Aucun extrait source disponible dans les données chargées.</p>}
             {chunks.length > 2 && <p className="xd-hint">{chunks.length - 2} autre{chunks.length - 2 > 1 ? 's' : ''} extrait{chunks.length - 2 > 1 ? 's' : ''} dans la publication.</p>}
           </>
@@ -2065,7 +2066,7 @@ function NotionSpace({ data, onBack, initialNotionId = '', onNotionChange = null
                 <button type="button" className="xd-mini" onClick={() => copyCitation(node, eclStop.publication)}>{copied === node.node_id ? 'Copié ✓' : 'Copier la référence'}</button>
               </span>
               {open && chunks.slice(0, 2).map(chunk => <article key={chunk.chunk_id} className="xd-proof">
-                <header><b>{chunk.chunk_id}</b><span>{chunk.section || `p. ${chunk.page_debut || ''}`}</span></header><p>{chunk.texte}</p>
+                <header><b>{chunk.chunk_id}</b><span>{chunk.section || `p. ${chunk.page_debut || ''}`}</span></header><p><NoteText text={chunk.texte}/></p>
               </article>)}
             </li>
           })}</ul>
@@ -2140,7 +2141,7 @@ function NotionSpace({ data, onBack, initialNotionId = '', onNotionChange = null
             <dl><dt>Publication</dt><dd>{selectedStop?.id} · {selectedStop?.publication.titre}</dd><dt>Pages</dt><dd>{selectedNode.page_source || '—'}</dd><dt>Extraits</dt><dd>{selectedNode.chunk_id_source || '—'}</dd></dl>
             <h3>Preuve principale</h3>
             {proofChunks.length ? proofChunks.map(chunk => <article key={chunk.chunk_id} className="xd-proof">
-              <header><b>{chunk.chunk_id}</b><span>{chunk.section || `p. ${chunk.page_debut || ''}`}</span></header><p>{chunk.texte}</p>
+              <header><b>{chunk.chunk_id}</b><span>{chunk.section || `p. ${chunk.page_debut || ''}`}</span></header><p><NoteText text={chunk.texte}/></p>
             </article>) : <p className="xd-hint">Aucun extrait source disponible dans les données chargées.</p>}
             <div className="xd-item-actions">
               {selectedStop && <button type="button" className="xd-mini" onClick={() => copyCitation(selectedNode, selectedStop.publication)}>{copied === selectedNode.node_id ? 'Copié ✓' : 'Copier la référence'}</button>}

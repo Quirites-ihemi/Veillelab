@@ -1,4 +1,5 @@
 import React from 'react'
+import NoteText from '../lib/noteCalls.jsx'
 import Icon from './Icon.jsx'
 import './corpus-proof-modal.css'
 
@@ -57,7 +58,7 @@ export default function CorpusProofModal({source,onClose,contextLabel='',context
               <div><strong>{source.section||'Extrait source'}</strong>{chunkId&&<small>{chunkId}</small>}</div>
               {locator&&<span>{locator}</span>}
             </div>
-            {excerpt?<p>{excerpt}</p>:<p className="qvl-corpus-proof-unavailable">Aucun extrait textuel fin n’est disponible pour cette source.</p>}
+            {excerpt?<p><NoteText text={excerpt}/></p>:<p className="qvl-corpus-proof-unavailable">Aucun extrait textuel fin n’est disponible pour cette source.</p>}
           </article>
         </section>
 
