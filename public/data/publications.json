@@ -1364,8 +1364,8 @@
     "relation_count": 12,
     "chunk_count": 8,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB151.png"
   },
   {
     "publication_id": "PUB152",
@@ -1382,8 +1382,8 @@
     "relation_count": 15,
     "chunk_count": 14,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB152.png"
   },
   {
     "publication_id": "PUB153",
@@ -1400,8 +1400,8 @@
     "relation_count": 28,
     "chunk_count": 22,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB153.png"
   },
   {
     "publication_id": "PUB154",
@@ -1436,8 +1436,8 @@
     "relation_count": 35,
     "chunk_count": 21,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB155.png"
   },
   {
     "publication_id": "PUB156",
@@ -1472,8 +1472,8 @@
     "relation_count": 16,
     "chunk_count": 12,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB157.png"
   },
   {
     "publication_id": "PUB158",
@@ -1490,8 +1490,8 @@
     "relation_count": 27,
     "chunk_count": 10,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB158.png"
   },
   {
     "publication_id": "PUB159",
@@ -1508,8 +1508,8 @@
     "relation_count": 27,
     "chunk_count": 14,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB159.png"
   },
   {
     "publication_id": "PUB160",
@@ -1526,7 +1526,7 @@
     "relation_count": 13,
     "chunk_count": 17,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB160.png"
   }
 ]
