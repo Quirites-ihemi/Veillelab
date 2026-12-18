@@ -1418,8 +1418,8 @@
     "relation_count": 52,
     "chunk_count": 25,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB154.png"
   },
   {
     "publication_id": "PUB155",
@@ -1454,8 +1454,8 @@
     "relation_count": 27,
     "chunk_count": 1,
     "has_graph": true,
-    "has_image": false,
-    "image_path": ""
+    "has_image": true,
+    "image_path": "/images/publications/PUB156.png"
   },
   {
     "publication_id": "PUB157",
