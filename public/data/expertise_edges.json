@@ -193,10 +193,26 @@
   },
   {
     "source": "ME014",
+    "target": "ME039",
+    "count": 1,
+    "publication_ids": [
+      "PUB151"
+    ]
+  },
+  {
+    "source": "ME014",
     "target": "ME117",
     "count": 1,
     "publication_ids": [
       "PUB015"
+    ]
+  },
+  {
+    "source": "ME014",
+    "target": "ME130",
+    "count": 1,
+    "publication_ids": [
+      "PUB151"
     ]
   },
   {
@@ -268,9 +284,10 @@
   {
     "source": "ME018",
     "target": "ME064",
-    "count": 1,
+    "count": 2,
     "publication_ids": [
-      "PUB011"
+      "PUB011",
+      "PUB152"
     ]
   },
   {
@@ -343,6 +360,14 @@
     "count": 1,
     "publication_ids": [
       "PUB022"
+    ]
+  },
+  {
+    "source": "ME019",
+    "target": "ME130",
+    "count": 1,
+    "publication_ids": [
+      "PUB151"
     ]
   },
   {
@@ -715,6 +740,14 @@
   },
   {
     "source": "ME045",
+    "target": "ME066",
+    "count": 1,
+    "publication_ids": [
+      "PUB151"
+    ]
+  },
+  {
+    "source": "ME045",
     "target": "ME074",
     "count": 1,
     "publication_ids": [
@@ -727,6 +760,14 @@
     "count": 1,
     "publication_ids": [
       "PUB018"
+    ]
+  },
+  {
+    "source": "ME045",
+    "target": "ME130",
+    "count": 1,
+    "publication_ids": [
+      "PUB151"
     ]
   },
   {
@@ -968,6 +1009,22 @@
     "count": 1,
     "publication_ids": [
       "PUB011"
+    ]
+  },
+  {
+    "source": "ME064",
+    "target": "ME144",
+    "count": 1,
+    "publication_ids": [
+      "PUB152"
+    ]
+  },
+  {
+    "source": "ME064",
+    "target": "ME145",
+    "count": 1,
+    "publication_ids": [
+      "PUB152"
     ]
   },
   {

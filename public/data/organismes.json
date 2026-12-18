@@ -997,6 +997,48 @@
    "sigle": "",
    "categorie": "Organisations criminelles et terroristes",
    "formes": []
+  },
+  {
+   "code": "ORG124",
+   "nom": "Agence nationale de la sécurité des systèmes d’information",
+   "sigle": "",
+   "categorie": "Administration de l’État",
+   "formes": []
+  },
+  {
+   "code": "ORG125",
+   "nom": "Direction générale de la sécurité intérieure",
+   "sigle": "",
+   "categorie": "Ministère de l’Intérieur",
+   "formes": []
+  },
+  {
+   "code": "ORG126",
+   "nom": "Direction générale de la sécurité extérieure",
+   "sigle": "",
+   "categorie": "Administration de l’État",
+   "formes": []
+  },
+  {
+   "code": "ORG127",
+   "nom": "Commandement de la cyberdéfense",
+   "sigle": "",
+   "categorie": "Administration de l’État",
+   "formes": []
+  },
+  {
+   "code": "ORG128",
+   "nom": "Service de vigilance et de protection contre les ingérences numériques étrangères",
+   "sigle": "",
+   "categorie": "Administration de l’État",
+   "formes": []
+  },
+  {
+   "code": "ORG129",
+   "nom": "Division nationale de lutte contre la maltraitance animale",
+   "sigle": "",
+   "categorie": "Gendarmerie nationale",
+   "formes": []
   }
  ],
  "liens": [
@@ -2217,6 +2259,84 @@
    "p": "PUB143",
    "r": "cité",
    "n": "N1963"
+  },
+  {
+   "o": "ORG007",
+   "p": "PUB151",
+   "r": "producteur",
+   "n": ""
+  },
+  {
+   "o": "ORG006",
+   "p": "PUB152",
+   "r": "producteur",
+   "n": ""
+  },
+  {
+   "o": "ORG112",
+   "p": "PUB153",
+   "r": "producteur",
+   "n": ""
+  },
+  {
+   "o": "ORG006",
+   "p": "PUB154",
+   "r": "producteur",
+   "n": ""
+  },
+  {
+   "o": "ORG128",
+   "p": "PUB152",
+   "r": "cité",
+   "n": "N1054"
+  },
+  {
+   "o": "ORG124",
+   "p": "PUB153",
+   "r": "cité",
+   "n": "N2309"
+  },
+  {
+   "o": "ORG126",
+   "p": "PUB153",
+   "r": "cité",
+   "n": "N2310"
+  },
+  {
+   "o": "ORG125",
+   "p": "PUB153",
+   "r": "cité",
+   "n": "N2311"
+  },
+  {
+   "o": "ORG127",
+   "p": "PUB153",
+   "r": "cité",
+   "n": "N2312"
+  },
+  {
+   "o": "ORG129",
+   "p": "PUB154",
+   "r": "cité",
+   "n": "N2347"
+  },
+  {
+   "o": "ORG125",
+   "p": "PUB052",
+   "r": "cité",
+   "n": "N0999"
+  },
+  {
+   "o": "ORG125",
+   "p": "PUB058",
+   "r": "cité",
+   "n": "N1010"
+  },
+  {
+   "o": "ORG128",
+   "p": "PUB062",
+   "r": "cité",
+   "n": "N1054"
   }
  ]
 }

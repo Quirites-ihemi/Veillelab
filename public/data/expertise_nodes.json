@@ -186,7 +186,7 @@
         "organisme": "Délégation aux victimes (DAV) — Police nationale",
         "image_path": "/images/publications/PUB124.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.vie-publique.fr/files/rapport/pdf/305074.pdf",
         "has_graph": true
       }
     ],
@@ -393,10 +393,12 @@
     "family": "Méthode / savoir-faire",
     "definition": "",
     "entities": [
-      "Revue du Grasco"
+      "Revue du Grasco",
+      "Service statistique ministériel de la sécurité intérieure (SSMSI)"
     ],
     "domains": [
-      "Criminologie"
+      "Criminologie",
+      "Sécurité publique / Délinquance enregistrée"
     ],
     "publications": [
       {
@@ -408,16 +410,34 @@
         "url_contenu": "https://larevuedugrasco.eu/2026/06/05/n46-juin-2026/",
         "url_source": "https://larevuedugrasco.eu/2026/06/05/n46-juin-2026/",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB151",
+        "titre": "Délinquance enregistrée en marge du mouvement social et lycéen de l’automne 2026",
+        "annee": "2026",
+        "organisme": "Service statistique ministériel de la sécurité intérieure (SSMSI)",
+        "image_path": "",
+        "url_contenu": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-12/IR%20N%C2%B072%20La%20d%C3%A9linquance%20enregistr%C3%A9e%20en%20marge%20du%20mouvement%20social%20et%20lyc%C3%A9en%20de%20l%E2%80%99automne%202026%20et%20dans%20les%20quartiers%20de%20reconqu%C3%AAte%20r%C3%A9publicaine.pdf",
+        "url_source": "https://statistiques.interieur.gouv.fr/ssmsi/publications/delinquance-enregistree-en-marge-du-mouvement-social-et-lyceen-de-lautomne-2026",
+        "has_graph": true
       }
     ],
     "associated": [
       {
+        "id": "ME039",
+        "count": 1
+      },
+      {
         "id": "ME117",
+        "count": 1
+      },
+      {
+        "id": "ME130",
         "count": 1
       }
     ],
-    "publication_count": 1,
-    "degree": 1
+    "publication_count": 2,
+    "degree": 3
   },
   {
     "id": "ME015",
@@ -562,10 +582,12 @@
     "family": "Méthode / savoir-faire",
     "definition": "",
     "entities": [
-      "Centre de recherche de la Gendarmerie nationale"
+      "Centre de recherche de la Gendarmerie nationale",
+      "Institut des hautes études du ministère de l’Intérieur (IHEMI), Département de l’analyse, Centre de réflexion"
     ],
     "domains": [
-      "Démocraties et sujets informationnels"
+      "Démocraties et sujets informationnels",
+      "Désinformation / Viralité numérique / Ordre public / Stratégies informationnelles"
     ],
     "publications": [
       {
@@ -577,6 +599,16 @@
         "url_contenu": "https://www.calameo.com/read/00271929242a5433e0d29",
         "url_source": "https://www.calameo.com/read/00271929242a5433e0d29",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB152",
+        "titre": "Désinformation : lutter contre la viralité",
+        "annee": "2026",
+        "organisme": "Institut des hautes études du ministère de l’Intérieur (IHEMI), Département de l’analyse, Centre de réflexion",
+        "image_path": "",
+        "url_contenu": "https://ihemi.interieur.gouv.fr/sites/ihemi/files/medias/documents/2026-12/Rep%C3%A8res_num%C3%A9ro%201_novembre%2026.pdf",
+        "url_source": "https://www.ihemi.interieur.gouv.fr/actualites/reperes/reperes-ndeg1-desinformation-lutter-contre-viralite",
+        "has_graph": true
       }
     ],
     "associated": [
@@ -586,7 +618,7 @@
       },
       {
         "id": "ME064",
-        "count": 1
+        "count": 2
       },
       {
         "id": "ME115",
@@ -597,7 +629,7 @@
         "count": 1
       }
     ],
-    "publication_count": 1,
+    "publication_count": 2,
     "degree": 4
   },
   {
@@ -616,7 +648,8 @@
       "Migrations/intégration",
       "Sécurité publique",
       "Administration territoriale de l'État",
-      "Criminologie"
+      "Criminologie",
+      "Sécurité publique / Délinquance enregistrée"
     ],
     "publications": [
       {
@@ -688,6 +721,16 @@
         "url_contenu": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-09/IA84.pdf",
         "url_source": "https://statistiques.interieur.gouv.fr/ssmsi/publications/panorama-departemental-des-victimations-declarees-et-des-craintes-exprimees-dans",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB151",
+        "titre": "Délinquance enregistrée en marge du mouvement social et lycéen de l’automne 2026",
+        "annee": "2026",
+        "organisme": "Service statistique ministériel de la sécurité intérieure (SSMSI)",
+        "image_path": "",
+        "url_contenu": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-12/IR%20N%C2%B072%20La%20d%C3%A9linquance%20enregistr%C3%A9e%20en%20marge%20du%20mouvement%20social%20et%20lyc%C3%A9en%20de%20l%E2%80%99automne%202026%20et%20dans%20les%20quartiers%20de%20reconqu%C3%AAte%20r%C3%A9publicaine.pdf",
+        "url_source": "https://statistiques.interieur.gouv.fr/ssmsi/publications/delinquance-enregistree-en-marge-du-mouvement-social-et-lyceen-de-lautomne-2026",
+        "has_graph": true
       }
     ],
     "associated": [
@@ -720,6 +763,10 @@
         "count": 1
       },
       {
+        "id": "ME130",
+        "count": 1
+      },
+      {
         "id": "ME139",
         "count": 1
       },
@@ -732,8 +779,8 @@
         "count": 1
       }
     ],
-    "publication_count": 7,
-    "degree": 10
+    "publication_count": 8,
+    "degree": 11
   },
   {
     "id": "ME020",
@@ -875,7 +922,7 @@
         "organisme": "Réseau européen des migrations (REM) / Organisation de coopération et de développement économiques (OCDE)",
         "image_path": "/images/publications/PUB134.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/etude-favoriser-lintegration-durable-des-ressortissants-de-pays-tiers-sur-marche-du-travail.html",
         "has_graph": true
       },
       {
@@ -885,7 +932,7 @@
         "organisme": "Service statistique ministériel de la sécurité intérieure (SSMSI)",
         "image_path": "/images/publications/PUB138.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/delinquance-enregistree-contre-elus-remuneres-en-2023",
         "has_graph": true
       },
       {
@@ -1307,7 +1354,8 @@
       "Service statistique ministériel de la sécurité intérieure (SSMSI)"
     ],
     "domains": [
-      "Sécurité publique"
+      "Sécurité publique",
+      "Sécurité publique / Délinquance enregistrée"
     ],
     "publications": [
       {
@@ -1319,11 +1367,25 @@
         "url_contenu": "https://www.interieur.gouv.fr/content/download/139681/1101889/file/IA81%20Panorama%2010%20ans.pdf",
         "url_source": "https://www.interieur.gouv.fr/Interstats/Actualites/Victimes-et-mis-en-cause-mineurs-enregistres-par-les-services-de-securite-interieure-etat-des-lieux-sur-dix-ans",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB151",
+        "titre": "Délinquance enregistrée en marge du mouvement social et lycéen de l’automne 2026",
+        "annee": "2026",
+        "organisme": "Service statistique ministériel de la sécurité intérieure (SSMSI)",
+        "image_path": "",
+        "url_contenu": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-12/IR%20N%C2%B072%20La%20d%C3%A9linquance%20enregistr%C3%A9e%20en%20marge%20du%20mouvement%20social%20et%20lyc%C3%A9en%20de%20l%E2%80%99automne%202026%20et%20dans%20les%20quartiers%20de%20reconqu%C3%AAte%20r%C3%A9publicaine.pdf",
+        "url_source": "https://statistiques.interieur.gouv.fr/ssmsi/publications/delinquance-enregistree-en-marge-du-mouvement-social-et-lyceen-de-lautomne-2026",
+        "has_graph": true
       }
     ],
     "associated": [
       {
         "id": "ME006",
+        "count": 1
+      },
+      {
+        "id": "ME014",
         "count": 1
       },
       {
@@ -1335,8 +1397,8 @@
         "count": 1
       }
     ],
-    "publication_count": 1,
-    "degree": 3
+    "publication_count": 2,
+    "degree": 4
   },
   {
     "id": "ME040",
@@ -1471,7 +1533,8 @@
       "Service statistique ministériel de la sécurité intérieure (SSMSI)"
     ],
     "domains": [
-      "Sécurité publique"
+      "Sécurité publique",
+      "Sécurité publique / Délinquance enregistrée"
     ],
     "publications": [
       {
@@ -1493,11 +1556,25 @@
         "url_contenu": "https://www.interieur.gouv.fr/sites/minint/files/medias/documents/2026-09/IR67%20La%20de%CC%81linquance%20enregistre%CC%81e%20dans%20les%20transports%20en%20commun%20poursuit%20sa%20baisse%20en%202025.pdf",
         "url_source": "https://statistiques.interieur.gouv.fr/ssmsi/publications/la-delinquance-enregistree-dans-les-reseaux-de-transports-en-commun-en-2025",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB151",
+        "titre": "Délinquance enregistrée en marge du mouvement social et lycéen de l’automne 2026",
+        "annee": "2026",
+        "organisme": "Service statistique ministériel de la sécurité intérieure (SSMSI)",
+        "image_path": "",
+        "url_contenu": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-12/IR%20N%C2%B072%20La%20d%C3%A9linquance%20enregistr%C3%A9e%20en%20marge%20du%20mouvement%20social%20et%20lyc%C3%A9en%20de%20l%E2%80%99automne%202026%20et%20dans%20les%20quartiers%20de%20reconqu%C3%AAte%20r%C3%A9publicaine.pdf",
+        "url_source": "https://statistiques.interieur.gouv.fr/ssmsi/publications/delinquance-enregistree-en-marge-du-mouvement-social-et-lyceen-de-lautomne-2026",
+        "has_graph": true
       }
     ],
     "associated": [
       {
         "id": "ME038",
+        "count": 1
+      },
+      {
+        "id": "ME066",
         "count": 1
       },
       {
@@ -1509,12 +1586,16 @@
         "count": 1
       },
       {
+        "id": "ME130",
+        "count": 1
+      },
+      {
         "id": "ME157",
         "count": 1
       }
     ],
-    "publication_count": 2,
-    "degree": 4
+    "publication_count": 3,
+    "degree": 6
   },
   {
     "id": "ME046",
@@ -1654,7 +1735,7 @@
         "organisme": "Délégation aux victimes (DAV) — Police nationale",
         "image_path": "/images/publications/PUB124.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.vie-publique.fr/files/rapport/pdf/305074.pdf",
         "has_graph": true
       },
       {
@@ -2242,10 +2323,12 @@
     "family": "Problème public",
     "definition": "",
     "entities": [
-      "Centre de recherche de la Gendarmerie nationale"
+      "Centre de recherche de la Gendarmerie nationale",
+      "Institut des hautes études du ministère de l’Intérieur (IHEMI), Département de l’analyse, Centre de réflexion"
     ],
     "domains": [
-      "Démocraties et sujets informationnels"
+      "Démocraties et sujets informationnels",
+      "Désinformation / Viralité numérique / Ordre public / Stratégies informationnelles"
     ],
     "publications": [
       {
@@ -2257,6 +2340,16 @@
         "url_contenu": "https://www.calameo.com/read/00271929242a5433e0d29",
         "url_source": "https://www.calameo.com/read/00271929242a5433e0d29",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB152",
+        "titre": "Désinformation : lutter contre la viralité",
+        "annee": "2026",
+        "organisme": "Institut des hautes études du ministère de l’Intérieur (IHEMI), Département de l’analyse, Centre de réflexion",
+        "image_path": "",
+        "url_contenu": "https://ihemi.interieur.gouv.fr/sites/ihemi/files/medias/documents/2026-12/Rep%C3%A8res_num%C3%A9ro%201_novembre%2026.pdf",
+        "url_source": "https://www.ihemi.interieur.gouv.fr/actualites/reperes/reperes-ndeg1-desinformation-lutter-contre-viralite",
+        "has_graph": true
       }
     ],
     "associated": [
@@ -2266,15 +2359,23 @@
       },
       {
         "id": "ME018",
-        "count": 1
+        "count": 2
       },
       {
         "id": "ME127",
         "count": 1
+      },
+      {
+        "id": "ME144",
+        "count": 1
+      },
+      {
+        "id": "ME145",
+        "count": 1
       }
     ],
-    "publication_count": 1,
-    "degree": 3
+    "publication_count": 2,
+    "degree": 5
   },
   {
     "id": "ME065",
@@ -2338,7 +2439,8 @@
     ],
     "domains": [
       "Sécurité publique",
-      "Sécurité routière"
+      "Sécurité routière",
+      "Sécurité publique / Délinquance enregistrée"
     ],
     "publications": [
       {
@@ -2370,11 +2472,25 @@
         "url_contenu": "",
         "url_source": "https://www.lgdj.fr/cahiers-francais-mai-juin-2026-n451-9782111743533.html",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB151",
+        "titre": "Délinquance enregistrée en marge du mouvement social et lycéen de l’automne 2026",
+        "annee": "2026",
+        "organisme": "Service statistique ministériel de la sécurité intérieure (SSMSI)",
+        "image_path": "",
+        "url_contenu": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-12/IR%20N%C2%B072%20La%20d%C3%A9linquance%20enregistr%C3%A9e%20en%20marge%20du%20mouvement%20social%20et%20lyc%C3%A9en%20de%20l%E2%80%99automne%202026%20et%20dans%20les%20quartiers%20de%20reconqu%C3%AAte%20r%C3%A9publicaine.pdf",
+        "url_source": "https://statistiques.interieur.gouv.fr/ssmsi/publications/delinquance-enregistree-en-marge-du-mouvement-social-et-lyceen-de-lautomne-2026",
+        "has_graph": true
       }
     ],
     "associated": [
       {
         "id": "ME040",
+        "count": 1
+      },
+      {
+        "id": "ME045",
         "count": 1
       },
       {
@@ -2398,8 +2514,8 @@
         "count": 1
       }
     ],
-    "publication_count": 3,
-    "degree": 6
+    "publication_count": 4,
+    "degree": 7
   },
   {
     "id": "ME067",
@@ -2583,7 +2699,7 @@
         "organisme": "Institut des hautes études du ministère de l’Intérieur (IHEMI)",
         "image_path": "/images/publications/PUB139.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.ihemi.fr/publications/autre/police-et-gendarmerie-histoire-dune-cooperation-institutionnelle",
         "has_graph": true
       }
     ],
@@ -4394,7 +4510,8 @@
     "domains": [
       "Criminologie",
       "Sécurité publique",
-      "Criminalités / Traite des êtres humains"
+      "Criminalités / Traite des êtres humains",
+      "Sécurité publique / Délinquance enregistrée"
     ],
     "publications": [
       {
@@ -4424,7 +4541,7 @@
         "organisme": "Service statistique ministériel de la sécurité intérieure (SSMSI)",
         "image_path": "/images/publications/PUB138.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/delinquance-enregistree-contre-elus-remuneres-en-2023",
         "has_graph": true
       },
       {
@@ -4436,11 +4553,33 @@
         "url_contenu": "",
         "url_source": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/traite-et-lexploitation-des-etres-humains-bilan-statististique-sur-10-ans-2016-2025",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB151",
+        "titre": "Délinquance enregistrée en marge du mouvement social et lycéen de l’automne 2026",
+        "annee": "2026",
+        "organisme": "Service statistique ministériel de la sécurité intérieure (SSMSI)",
+        "image_path": "",
+        "url_contenu": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-12/IR%20N%C2%B072%20La%20d%C3%A9linquance%20enregistr%C3%A9e%20en%20marge%20du%20mouvement%20social%20et%20lyc%C3%A9en%20de%20l%E2%80%99automne%202026%20et%20dans%20les%20quartiers%20de%20reconqu%C3%AAte%20r%C3%A9publicaine.pdf",
+        "url_source": "https://statistiques.interieur.gouv.fr/ssmsi/publications/delinquance-enregistree-en-marge-du-mouvement-social-et-lyceen-de-lautomne-2026",
+        "has_graph": true
       }
     ],
     "associated": [
       {
+        "id": "ME014",
+        "count": 1
+      },
+      {
+        "id": "ME019",
+        "count": 1
+      },
+      {
         "id": "ME024",
+        "count": 1
+      },
+      {
+        "id": "ME045",
         "count": 1
       },
       {
@@ -4460,8 +4599,8 @@
         "count": 1
       }
     ],
-    "publication_count": 4,
-    "degree": 5
+    "publication_count": 5,
+    "degree": 8
   },
   {
     "id": "ME131",
@@ -4526,7 +4665,7 @@
         "organisme": "Délégation aux victimes (DAV) — Police nationale",
         "image_path": "/images/publications/PUB124.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.vie-publique.fr/files/rapport/pdf/305074.pdf",
         "has_graph": true
       }
     ],
@@ -4909,10 +5048,12 @@
     "family": "Méthode / savoir-faire",
     "definition": "Capacité à analyser les missions, pouvoirs, obligations et protections des forces de sécurité intérieure à partir des normes de droit public qui les encadrent.",
     "entities": [
-      "Centre de recherche de la Gendarmerie nationale"
+      "Centre de recherche de la Gendarmerie nationale",
+      "Institut des hautes études du ministère de l’Intérieur (IHEMI), Département de l’analyse, Centre de réflexion"
     ],
     "domains": [
-      "Travail, emploi, formation"
+      "Travail, emploi, formation",
+      "Désinformation / Viralité numérique / Ordre public / Stratégies informationnelles"
     ],
     "publications": [
       {
@@ -4924,16 +5065,30 @@
         "url_contenu": "https://www.calameo.com/read/002719292c360a12ddcfc",
         "url_source": "https://www.calameo.com/read/002719292c360a12ddcfc",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB152",
+        "titre": "Désinformation : lutter contre la viralité",
+        "annee": "2026",
+        "organisme": "Institut des hautes études du ministère de l’Intérieur (IHEMI), Département de l’analyse, Centre de réflexion",
+        "image_path": "",
+        "url_contenu": "https://ihemi.interieur.gouv.fr/sites/ihemi/files/medias/documents/2026-12/Rep%C3%A8res_num%C3%A9ro%201_novembre%2026.pdf",
+        "url_source": "https://www.ihemi.interieur.gouv.fr/actualites/reperes/reperes-ndeg1-desinformation-lutter-contre-viralite",
+        "has_graph": true
       }
     ],
     "associated": [
+      {
+        "id": "ME064",
+        "count": 1
+      },
       {
         "id": "ME122",
         "count": 1
       }
     ],
-    "publication_count": 1,
-    "degree": 1
+    "publication_count": 2,
+    "degree": 2
   },
   {
     "id": "ME145",
@@ -4942,11 +5097,13 @@
     "definition": "Capacité à mobiliser le doute, la vérification et la réflexivité comme principes méthodologiques de production de connaissances scientifiques.",
     "entities": [
       "Centre de recherche de la Gendarmerie nationale",
-      "Institut des hautes études du ministère de l’Intérieur (IHEMI)"
+      "Institut des hautes études du ministère de l’Intérieur (IHEMI)",
+      "Institut des hautes études du ministère de l’Intérieur (IHEMI), Département de l’analyse, Centre de réflexion"
     ],
     "domains": [
       "Criminalités",
-      "Sécurité publique"
+      "Sécurité publique",
+      "Désinformation / Viralité numérique / Ordre public / Stratégies informationnelles"
     ],
     "publications": [
       {
@@ -4966,11 +5123,25 @@
         "organisme": "Institut des hautes études du ministère de l’Intérieur (IHEMI)",
         "image_path": "/images/publications/PUB139.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.ihemi.fr/publications/autre/police-et-gendarmerie-histoire-dune-cooperation-institutionnelle",
+        "has_graph": true
+      },
+      {
+        "publication_id": "PUB152",
+        "titre": "Désinformation : lutter contre la viralité",
+        "annee": "2026",
+        "organisme": "Institut des hautes études du ministère de l’Intérieur (IHEMI), Département de l’analyse, Centre de réflexion",
+        "image_path": "",
+        "url_contenu": "https://ihemi.interieur.gouv.fr/sites/ihemi/files/medias/documents/2026-12/Rep%C3%A8res_num%C3%A9ro%201_novembre%2026.pdf",
+        "url_source": "https://www.ihemi.interieur.gouv.fr/actualites/reperes/reperes-ndeg1-desinformation-lutter-contre-viralite",
         "has_graph": true
       }
     ],
     "associated": [
+      {
+        "id": "ME064",
+        "count": 1
+      },
       {
         "id": "ME154",
         "count": 1
@@ -4980,8 +5151,8 @@
         "count": 1
       }
     ],
-    "publication_count": 2,
-    "degree": 2
+    "publication_count": 3,
+    "degree": 3
   },
   {
     "id": "ME148",
@@ -5434,7 +5605,7 @@
         "organisme": "Réseau européen des migrations (REM) / Organisation de coopération et de développement économiques (OCDE)",
         "image_path": "/images/publications/PUB134.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/etude-favoriser-lintegration-durable-des-ressortissants-de-pays-tiers-sur-marche-du-travail.html",
         "has_graph": true
       }
     ],
@@ -5482,7 +5653,7 @@
         "organisme": "Réseau européen des migrations (REM) / Organisation de coopération et de développement économiques (OCDE)",
         "image_path": "/images/publications/PUB134.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/etude-favoriser-lintegration-durable-des-ressortissants-de-pays-tiers-sur-marche-du-travail.html",
         "has_graph": true
       }
     ],
@@ -5566,7 +5737,7 @@
         "organisme": "Institut des hautes études du ministère de l’Intérieur (IHEMI)",
         "image_path": "/images/publications/PUB139.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.ihemi.fr/publications/autre/police-et-gendarmerie-histoire-dune-cooperation-institutionnelle",
         "has_graph": true
       }
     ],
@@ -5746,7 +5917,7 @@
         "organisme": "Délégation aux victimes (DAV) — Police nationale",
         "image_path": "/images/publications/PUB124.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.vie-publique.fr/files/rapport/pdf/305074.pdf",
         "has_graph": true
       }
     ],
@@ -5782,7 +5953,7 @@
         "organisme": "IHEMI — Département de l'analyse / Centre de réflexion",
         "image_path": "/images/publications/PUB125.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.ihemi.fr/publications/autre/espion-es-tu-la-comment-la-dgsi-lutte-contre-les-espions-infiltres-sur-notre-territoire",
         "has_graph": true
       }
     ],
@@ -5818,7 +5989,7 @@
         "organisme": "IHEMI — Département de l'analyse / Centre de réflexion",
         "image_path": "/images/publications/PUB125.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.ihemi.fr/publications/autre/espion-es-tu-la-comment-la-dgsi-lutte-contre-les-espions-infiltres-sur-notre-territoire",
         "has_graph": true
       }
     ],
@@ -5850,7 +6021,7 @@
         "organisme": "IHEMI — Département de l'analyse / Centre de réflexion",
         "image_path": "/images/publications/PUB125.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.ihemi.fr/publications/autre/espion-es-tu-la-comment-la-dgsi-lutte-contre-les-espions-infiltres-sur-notre-territoire",
         "has_graph": true
       }
     ],
@@ -5882,7 +6053,7 @@
         "organisme": "Réseau européen des migrations (REM) / Organisation de coopération et de développement économiques (OCDE)",
         "image_path": "/images/publications/PUB134.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/etude-favoriser-lintegration-durable-des-ressortissants-de-pays-tiers-sur-marche-du-travail.html",
         "has_graph": true
       }
     ],
@@ -5926,7 +6097,7 @@
         "organisme": "Réseau européen des migrations (REM) / Organisation de coopération et de développement économiques (OCDE)",
         "image_path": "/images/publications/PUB134.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/etude-favoriser-lintegration-durable-des-ressortissants-de-pays-tiers-sur-marche-du-travail.html",
         "has_graph": true
       }
     ],
@@ -5953,7 +6124,7 @@
         "organisme": "Réseau européen des migrations (REM) / Organisation de coopération et de développement économiques (OCDE)",
         "image_path": "/images/publications/PUB134.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/etude-favoriser-lintegration-durable-des-ressortissants-de-pays-tiers-sur-marche-du-travail.html",
         "has_graph": true
       }
     ],
@@ -5985,7 +6156,7 @@
         "organisme": "Réseau européen des migrations (REM) / Organisation de coopération et de développement économiques (OCDE)",
         "image_path": "/images/publications/PUB134.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/etude-favoriser-lintegration-durable-des-ressortissants-de-pays-tiers-sur-marche-du-travail.html",
         "has_graph": true
       }
     ],
@@ -6021,7 +6192,7 @@
         "organisme": "Réseau européen des migrations (REM) / Organisation de coopération et de développement économiques (OCDE)",
         "image_path": "/images/publications/PUB134.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/etude-favoriser-lintegration-durable-des-ressortissants-de-pays-tiers-sur-marche-du-travail.html",
         "has_graph": true
       }
     ],
@@ -6065,7 +6236,7 @@
         "organisme": "Service statistique ministériel de la sécurité intérieure (SSMSI)",
         "image_path": "/images/publications/PUB138.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/delinquance-enregistree-contre-elus-remuneres-en-2023",
         "has_graph": true
       }
     ],
@@ -6099,7 +6270,7 @@
         "organisme": "Service statistique ministériel de la sécurité intérieure (SSMSI)",
         "image_path": "/images/publications/PUB138.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/delinquance-enregistree-contre-elus-remuneres-en-2023",
         "has_graph": true
       },
       {
@@ -6145,7 +6316,7 @@
         "organisme": "Institut des hautes études du ministère de l’Intérieur (IHEMI)",
         "image_path": "/images/publications/PUB139.png",
         "url_contenu": "",
-        "url_source": "",
+        "url_source": "https://www.ihemi.fr/publications/autre/police-et-gendarmerie-histoire-dune-cooperation-institutionnelle",
         "has_graph": true
       }
     ],

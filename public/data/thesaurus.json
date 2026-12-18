@@ -4058,6 +4058,53 @@
    ],
    "definition": "",
    "ts": []
+  },
+  {
+   "code": "VSI29",
+   "label": "Maltraitance animale",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [],
+   "ep": [
+    "atteintes aux animaux",
+    "sévices envers les animaux",
+    "actes de cruauté envers les animaux",
+    "protection pénale des animaux",
+    "zoocriminalité",
+    "zoocriminologie",
+    "droit pénal animalier"
+   ],
+   "ta": [
+    "Zoocriminalité sexuelle",
+    "Violences intrafamiliales",
+    "Criminalité environnementale"
+   ],
+   "definition": "Sévices, actes de cruauté, mauvais traitements et atteintes aux animaux, leur répression pénale et leur lien avec les violences envers les personnes.",
+   "ts": [
+    "Zoocriminalité sexuelle"
+   ]
+  },
+  {
+   "code": "VSI30",
+   "label": "Zoocriminalité sexuelle",
+   "domaine": "Violences sexuelles et intrafamiliales",
+   "tg": [
+    "Maltraitance animale"
+   ],
+   "ep": [
+    "atteintes sexuelles sur les animaux",
+    "sévices de nature sexuelle envers les animaux",
+    "zoophilie",
+    "bestialité",
+    "contenus zoopornographiques",
+    "zoopornographie"
+   ],
+   "ta": [
+    "Violences sexuelles",
+    "Contenus d'abus sexuels sur mineurs",
+    "Auteurs de violences sexuelles et intrafamiliales"
+   ],
+   "definition": "Atteintes sexuelles commises sur des animaux, diffusion de contenus zoopornographiques, et liens avec les violences sexuelles envers les personnes.",
+   "ts": []
   }
  ],
  "rattachements": [
@@ -14254,6 +14301,600 @@
    "p": "PUB014",
    "d": "SPO06",
    "s": ""
+  },
+  {
+   "n": "N1747",
+   "p": "PUB151",
+   "d": "SPO02",
+   "s": "SPO23"
+  },
+  {
+   "n": "N2279",
+   "p": "PUB151",
+   "d": "SPO01",
+   "s": "SPO23"
+  },
+  {
+   "n": "N2280",
+   "p": "PUB151",
+   "d": "SPO01",
+   "s": "SPO23"
+  },
+  {
+   "n": "N2281",
+   "p": "PUB151",
+   "d": "SPO01",
+   "s": "SPO23"
+  },
+  {
+   "n": "N2282",
+   "p": "PUB151",
+   "d": "SPO03",
+   "s": "SPO20"
+  },
+  {
+   "n": "N2283",
+   "p": "PUB151",
+   "d": "SPO02",
+   "s": ""
+  },
+  {
+   "n": "N2284",
+   "p": "PUB151",
+   "d": "SPO12",
+   "s": "SPO23"
+  },
+  {
+   "n": "N2285",
+   "p": "PUB151",
+   "d": "SPO12",
+   "s": "SPO23"
+  },
+  {
+   "n": "N2286",
+   "p": "PUB151",
+   "d": "SPO12",
+   "s": "SPO23"
+  },
+  {
+   "n": "N2287",
+   "p": "PUB151",
+   "d": "SPO08",
+   "s": ""
+  },
+  {
+   "n": "N2288",
+   "p": "PUB151",
+   "d": "SPO04",
+   "s": "SPO23"
+  },
+  {
+   "n": "N2289",
+   "p": "PUB151",
+   "d": "SPO03",
+   "s": "SPO20"
+  },
+  {
+   "n": "N0466",
+   "p": "PUB152",
+   "d": "SPO23",
+   "s": "DSI01"
+  },
+  {
+   "n": "N1050",
+   "p": "PUB152",
+   "d": "DSI05",
+   "s": ""
+  },
+  {
+   "n": "N1052",
+   "p": "PUB152",
+   "d": "DSI11",
+   "s": ""
+  },
+  {
+   "n": "N1054",
+   "p": "PUB152",
+   "d": "DSI20",
+   "s": ""
+  },
+  {
+   "n": "N1055",
+   "p": "PUB152",
+   "d": "DSI06",
+   "s": "DSI01"
+  },
+  {
+   "n": "N1384",
+   "p": "PUB152",
+   "d": "DSI01",
+   "s": ""
+  },
+  {
+   "n": "N1385",
+   "p": "PUB152",
+   "d": "DSI02",
+   "s": "DSI01"
+  },
+  {
+   "n": "N2290",
+   "p": "PUB152",
+   "d": "DSI11",
+   "s": "DSI01"
+  },
+  {
+   "n": "N2291",
+   "p": "PUB152",
+   "d": "DSI03",
+   "s": ""
+  },
+  {
+   "n": "N2292",
+   "p": "PUB152",
+   "d": "DSI12",
+   "s": ""
+  },
+  {
+   "n": "N2293",
+   "p": "PUB152",
+   "d": "DSI05",
+   "s": "DSI12"
+  },
+  {
+   "n": "N2294",
+   "p": "PUB152",
+   "d": "DSI05",
+   "s": "DSI11"
+  },
+  {
+   "n": "N2295",
+   "p": "PUB152",
+   "d": "DSI05",
+   "s": "DSI11"
+  },
+  {
+   "n": "N2296",
+   "p": "PUB152",
+   "d": "DSI04",
+   "s": "SPO23"
+  },
+  {
+   "n": "N2297",
+   "p": "PUB152",
+   "d": "DSI11",
+   "s": "SPO23"
+  },
+  {
+   "n": "N2298",
+   "p": "PUB152",
+   "d": "SPO23",
+   "s": "DSI11"
+  },
+  {
+   "n": "N2299",
+   "p": "PUB152",
+   "d": "DSI11",
+   "s": "DSI05"
+  },
+  {
+   "n": "N2300",
+   "p": "PUB152",
+   "d": "DSI05",
+   "s": ""
+  },
+  {
+   "n": "N2301",
+   "p": "PUB152",
+   "d": "DSI05",
+   "s": "DSI11"
+  },
+  {
+   "n": "N2309",
+   "p": "PUB153",
+   "d": "CYB21",
+   "s": ""
+  },
+  {
+   "n": "N2310",
+   "p": "PUB153",
+   "d": "SNR10",
+   "s": ""
+  },
+  {
+   "n": "N2311",
+   "p": "PUB153",
+   "d": "SNR10",
+   "s": "DSI22"
+  },
+  {
+   "n": "N2312",
+   "p": "PUB153",
+   "d": "CYB21",
+   "s": "SNR01"
+  },
+  {
+   "n": "N2320",
+   "p": "PUB153",
+   "d": "CYB23",
+   "s": "SNR20"
+  },
+  {
+   "n": "N2321",
+   "p": "PUB153",
+   "d": "CYB23",
+   "s": "SNR20"
+  },
+  {
+   "n": "N2323",
+   "p": "PUB153",
+   "d": "CYB02",
+   "s": "CYB06"
+  },
+  {
+   "n": "N2324",
+   "p": "PUB153",
+   "d": "CYB21",
+   "s": "SCG01"
+  },
+  {
+   "n": "N2325",
+   "p": "PUB153",
+   "d": "CYB02",
+   "s": "DSI21"
+  },
+  {
+   "n": "N2326",
+   "p": "PUB153",
+   "d": "CYB21",
+   "s": "SNR01"
+  },
+  {
+   "n": "N2327",
+   "p": "PUB153",
+   "d": "CYB20",
+   "s": "SNR10"
+  },
+  {
+   "n": "N2328",
+   "p": "PUB153",
+   "d": "SNR20",
+   "s": ""
+  },
+  {
+   "n": "N2329",
+   "p": "PUB153",
+   "d": "SNR20",
+   "s": "CYB23"
+  },
+  {
+   "n": "N2330",
+   "p": "PUB153",
+   "d": "CYB23",
+   "s": "SNR20"
+  },
+  {
+   "n": "N2331",
+   "p": "PUB153",
+   "d": "CYB23",
+   "s": "SCG01"
+  },
+  {
+   "n": "N2332",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": ""
+  },
+  {
+   "n": "N2333",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": "VSI11"
+  },
+  {
+   "n": "N2334",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": "VSI18"
+  },
+  {
+   "n": "N2335",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "VSI17"
+  },
+  {
+   "n": "N2336",
+   "p": "PUB154",
+   "d": "VSI11",
+   "s": "VSI29"
+  },
+  {
+   "n": "N2337",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": "SPO13"
+  },
+  {
+   "n": "N2338",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": "SPO13"
+  },
+  {
+   "n": "N2339",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": ""
+  },
+  {
+   "n": "N2340",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": ""
+  },
+  {
+   "n": "N2341",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": ""
+  },
+  {
+   "n": "N2342",
+   "p": "PUB154",
+   "d": "VSI07",
+   "s": "VSI30"
+  },
+  {
+   "n": "N2343",
+   "p": "PUB154",
+   "d": "VSI07",
+   "s": "VSI30"
+  },
+  {
+   "n": "N2344",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "VSI07"
+  },
+  {
+   "n": "N2345",
+   "p": "PUB154",
+   "d": "VSI24",
+   "s": "VSI30"
+  },
+  {
+   "n": "N2346",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "VSI22"
+  },
+  {
+   "n": "N2347",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": "COT30"
+  },
+  {
+   "n": "N2348",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": ""
+  },
+  {
+   "n": "N2349",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": ""
+  },
+  {
+   "n": "N2350",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": ""
+  },
+  {
+   "n": "N2351",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": ""
+  },
+  {
+   "n": "N2352",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "VSI22"
+  },
+  {
+   "n": "N2353",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": ""
+  },
+  {
+   "n": "N2354",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": ""
+  },
+  {
+   "n": "N2355",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": ""
+  },
+  {
+   "n": "N2356",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "VSI01"
+  },
+  {
+   "n": "N2357",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": ""
+  },
+  {
+   "n": "N2358",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "CYB10"
+  },
+  {
+   "n": "N2359",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "VSI22"
+  },
+  {
+   "n": "N2360",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "VSI22"
+  },
+  {
+   "n": "N2361",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": "SPO13"
+  },
+  {
+   "n": "N2362",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": ""
+  },
+  {
+   "n": "N2363",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": ""
+  },
+  {
+   "n": "N2364",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": ""
+  },
+  {
+   "n": "N2365",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "CYB13"
+  },
+  {
+   "n": "N2366",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "CYB13"
+  },
+  {
+   "n": "N2367",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "VSI26"
+  },
+  {
+   "n": "N2368",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "SPO13"
+  },
+  {
+   "n": "N2369",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "VSI17"
+  },
+  {
+   "n": "N2370",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": "VSI11"
+  },
+  {
+   "n": "N2371",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": "VSI17"
+  },
+  {
+   "n": "N2372",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": "VSI11"
+  },
+  {
+   "n": "N2373",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": "VSI17"
+  },
+  {
+   "n": "N2374",
+   "p": "PUB154",
+   "d": "VSI17",
+   "s": "VSI29"
+  },
+  {
+   "n": "N2375",
+   "p": "PUB154",
+   "d": "VSI17",
+   "s": "VSI30"
+  },
+  {
+   "n": "N2376",
+   "p": "PUB154",
+   "d": "VSI17",
+   "s": ""
+  },
+  {
+   "n": "N2377",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": ""
+  },
+  {
+   "n": "N2378",
+   "p": "PUB154",
+   "d": "VSI17",
+   "s": "VSI30"
+  },
+  {
+   "n": "N2379",
+   "p": "PUB154",
+   "d": "VSI30",
+   "s": ""
+  },
+  {
+   "n": "N2380",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": "VSI22"
+  },
+  {
+   "n": "N2381",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": "VSI22"
+  },
+  {
+   "n": "N2382",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": ""
+  },
+  {
+   "n": "N2383",
+   "p": "PUB154",
+   "d": "VSI29",
+   "s": ""
+  },
+  {
+   "n": "N2384",
+   "p": "PUB154",
+   "d": "VSI18",
+   "s": "VSI05"
   }
  ]
 }
