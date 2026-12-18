@@ -1039,6 +1039,34 @@
    "sigle": "",
    "categorie": "Gendarmerie nationale",
    "formes": []
+  },
+  {
+   "code": "ORG130",
+   "nom": "Inspection générale de l’éducation, du sport et de la recherche",
+   "sigle": "IGESR",
+   "categorie": "Administration de l’État",
+   "formes": [
+    "Inspection générale de l’éducation, du sport et de la recherche (IGESR)"
+   ]
+  },
+  {
+   "code": "ORG131",
+   "nom": "Office fédéral allemand de police criminelle",
+   "sigle": "BKA",
+   "categorie": "Services et organismes étrangers",
+   "formes": [
+    "Bundeskriminalamt",
+    "Bundeskriminalamt (BKA)"
+   ]
+  },
+  {
+   "code": "ORG132",
+   "nom": "Amicus Radio",
+   "sigle": "",
+   "categorie": "Médias et édition",
+   "formes": [
+    "Amicus Radio — Les Temps électriques"
+   ]
   }
  ],
  "liens": [
@@ -2337,6 +2365,72 @@
    "p": "PUB062",
    "r": "cité",
    "n": "N1054"
+  },
+  {
+   "o": "ORG064",
+   "p": "PUB155",
+   "r": "producteur",
+   "n": ""
+  },
+  {
+   "o": "ORG004",
+   "p": "PUB155",
+   "r": "cité",
+   "n": "N0296"
+  },
+  {
+   "o": "ORG040",
+   "p": "PUB155",
+   "r": "cité",
+   "n": "N0295"
+  },
+  {
+   "o": "ORG006",
+   "p": "PUB156",
+   "r": "producteur",
+   "n": ""
+  },
+  {
+   "o": "ORG130",
+   "p": "PUB157",
+   "r": "producteur",
+   "n": ""
+  },
+  {
+   "o": "ORG130",
+   "p": "PUB157",
+   "r": "cité",
+   "n": "N2458"
+  },
+  {
+   "o": "ORG074",
+   "p": "PUB158",
+   "r": "producteur",
+   "n": ""
+  },
+  {
+   "o": "ORG074",
+   "p": "PUB158",
+   "r": "cité",
+   "n": "N0112"
+  },
+  {
+   "o": "ORG131",
+   "p": "PUB159",
+   "r": "producteur",
+   "n": ""
+  },
+  {
+   "o": "ORG131",
+   "p": "PUB159",
+   "r": "cité",
+   "n": "N2505"
+  },
+  {
+   "o": "ORG132",
+   "p": "PUB160",
+   "r": "producteur",
+   "n": ""
   }
  ]
 }

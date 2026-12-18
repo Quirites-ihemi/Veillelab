@@ -64,11 +64,13 @@
     "definition": "Capacité à mobiliser données, outils, modèles ou scénarios pour éclairer la décision publique en contexte de crise.",
     "entities": [
       "Association des préfets et représentants de l’État de la francophonie",
-      "Université de Corse Pascal Paoli"
+      "Université de Corse Pascal Paoli",
+      "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur"
     ],
     "domains": [
       "Travail, emploi, formation",
-      "Sécurité civile / Prise de décision"
+      "Sécurité civile / Prise de décision",
+      "Sécurité civile"
     ],
     "publications": [
       {
@@ -90,6 +92,16 @@
         "url_contenu": "https://theses.hal.science/tel-05769148v1",
         "url_source": "https://theses.hal.science/tel-05769148v1",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB155",
+        "titre": "Les missions de sécurité civile du ministère de l’Intérieur dans la revue Administration",
+        "annee": "2026",
+        "organisme": "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "url_source": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "has_graph": true
       }
     ],
     "associated": [
@@ -102,12 +114,16 @@
         "count": 1
       },
       {
+        "id": "ME136",
+        "count": 1
+      },
+      {
         "id": "ME170",
         "count": 1
       }
     ],
-    "publication_count": 2,
-    "degree": 3
+    "publication_count": 3,
+    "degree": 4
   },
   {
     "id": "ME004",
@@ -223,14 +239,15 @@
     "id": "ME009",
     "label": "Analyse de la gouvernance multi-niveaux des risques",
     "family": "Méthode / savoir-faire",
-    "definition": "",
+    "definition": "Capacité à analyser l’articulation des responsabilités et des coopérations entre les différents niveaux de gestion des risques.",
     "entities": [
       "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur",
       "Centre de recherche de la Gendarmerie nationale"
     ],
     "domains": [
       "Administration territoriale de l'État",
-      "Sécurité nationale"
+      "Sécurité nationale",
+      "Sécurité civile"
     ],
     "publications": [
       {
@@ -252,6 +269,16 @@
         "url_contenu": "https://www.calameo.com/read/002719292c360a12ddcfc",
         "url_source": "https://www.calameo.com/read/002719292c360a12ddcfc",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB155",
+        "titre": "Les missions de sécurité civile du ministère de l’Intérieur dans la revue Administration",
+        "annee": "2026",
+        "organisme": "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "url_source": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "has_graph": true
       }
     ],
     "associated": [
@@ -270,10 +297,14 @@
       {
         "id": "ME138",
         "count": 1
+      },
+      {
+        "id": "ME185",
+        "count": 1
       }
     ],
-    "publication_count": 2,
-    "degree": 4
+    "publication_count": 3,
+    "degree": 5
   },
   {
     "id": "ME010",
@@ -1889,12 +1920,14 @@
     "definition": "Capacité à élaborer des préconisations opérationnelles et organisationnelles mobilisant plusieurs administrations ou services.",
     "entities": [
       "Inspection générale de l’administration",
-      "IHEMI / ENSOSP"
+      "IHEMI / ENSOSP",
+      "Institut des hautes études du ministère de l’Intérieur"
     ],
     "domains": [
       "Administration territoriale de l'État",
       "Sécurité publique",
-      "Sécurité civile / Résilience des primo-intervenants"
+      "Sécurité civile / Résilience des primo-intervenants",
+      "Prospective ; aide à la décision ; scénarios ; transformation administrative"
     ],
     "publications": [
       {
@@ -1926,6 +1959,16 @@
         "url_contenu": "",
         "url_source": "https://www.ihemi.fr/recherche-sur-les-facteurs-de-resilience-des-primo-intervenants-face-aux-evenements-climatiques-extremes",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB156",
+        "titre": "La prospective au ministère de l’Intérieur : objectifs, méthodes et missions",
+        "annee": "2026",
+        "organisme": "Institut des hautes études du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "",
+        "url_source": "",
+        "has_graph": true
       }
     ],
     "associated": [
@@ -1944,10 +1987,14 @@
       {
         "id": "ME143",
         "count": 1
+      },
+      {
+        "id": "ME189",
+        "count": 1
       }
     ],
-    "publication_count": 3,
-    "degree": 4
+    "publication_count": 4,
+    "degree": 5
   },
   {
     "id": "ME054",
@@ -3939,11 +3986,13 @@
     "definition": "Capacité à examiner les dispositifs et doctrines de prévention des risques naturels pour identifier leurs limites et leurs besoins d'adaptation.",
     "entities": [
       "Inspection générale de l’administration",
-      "IHEMI / ENSOSP"
+      "IHEMI / ENSOSP",
+      "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur"
     ],
     "domains": [
       "Administration territoriale de l'État",
-      "Sécurité civile / Résilience des primo-intervenants"
+      "Sécurité civile / Résilience des primo-intervenants",
+      "Sécurité civile"
     ],
     "publications": [
       {
@@ -3965,6 +4014,16 @@
         "url_contenu": "",
         "url_source": "https://www.ihemi.fr/recherche-sur-les-facteurs-de-resilience-des-primo-intervenants-face-aux-evenements-climatiques-extremes",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB155",
+        "titre": "Les missions de sécurité civile du ministère de l’Intérieur dans la revue Administration",
+        "annee": "2026",
+        "organisme": "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "url_source": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "has_graph": true
       }
     ],
     "associated": [
@@ -3979,10 +4038,14 @@
       {
         "id": "ME059",
         "count": 1
+      },
+      {
+        "id": "ME159",
+        "count": 1
       }
     ],
-    "publication_count": 2,
-    "degree": 3
+    "publication_count": 3,
+    "degree": 4
   },
   {
     "id": "ME114",
@@ -4799,13 +4862,15 @@
       "École nationale supérieure de la police",
       "Gendarmerie nationale",
       "IHEMI / ENSOSP",
-      "Université de Corse Pascal Paoli"
+      "Université de Corse Pascal Paoli",
+      "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur"
     ],
     "domains": [
       "Travail, emploi, formation",
       "Criminalité organisée",
       "Sécurité civile / Résilience des primo-intervenants",
-      "Sécurité civile / Prise de décision"
+      "Sécurité civile / Prise de décision",
+      "Sécurité civile"
     ],
     "publications": [
       {
@@ -4847,9 +4912,23 @@
         "url_contenu": "https://theses.hal.science/tel-05769148v1",
         "url_source": "https://theses.hal.science/tel-05769148v1",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB155",
+        "titre": "Les missions de sécurité civile du ministère de l’Intérieur dans la revue Administration",
+        "annee": "2026",
+        "organisme": "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "url_source": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "has_graph": true
       }
     ],
     "associated": [
+      {
+        "id": "ME003",
+        "count": 1
+      },
       {
         "id": "ME081",
         "count": 1
@@ -4875,8 +4954,8 @@
         "count": 1
       }
     ],
-    "publication_count": 4,
-    "degree": 6
+    "publication_count": 5,
+    "degree": 7
   },
   {
     "id": "ME138",
@@ -5393,7 +5472,8 @@
     "definition": "Incendies affectant les espaces forestiers et nécessitant des actions de prévention, de lutte, d’investigation et de gestion de crise.",
     "entities": [
       "Centre de recherche de la Gendarmerie nationale",
-      "IHEMI / ENSOSP"
+      "IHEMI / ENSOSP",
+      "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur"
     ],
     "domains": [
       "Sécurité civile",
@@ -5418,6 +5498,16 @@
         "image_path": "/images/publications/PUB122.png",
         "url_contenu": "",
         "url_source": "https://www.ihemi.fr/recherche-sur-les-facteurs-de-resilience-des-primo-intervenants-face-aux-evenements-climatiques-extremes",
+        "has_graph": true
+      },
+      {
+        "publication_id": "PUB155",
+        "titre": "Les missions de sécurité civile du ministère de l’Intérieur dans la revue Administration",
+        "annee": "2026",
+        "organisme": "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "url_source": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
         "has_graph": true
       }
     ],
@@ -5431,16 +5521,24 @@
         "count": 1
       },
       {
+        "id": "ME111",
+        "count": 1
+      },
+      {
         "id": "ME148",
         "count": 1
       },
       {
         "id": "ME160",
-        "count": 2
+        "count": 3
+      },
+      {
+        "id": "ME184",
+        "count": 1
       }
     ],
-    "publication_count": 2,
-    "degree": 4
+    "publication_count": 3,
+    "degree": 6
   },
   {
     "id": "ME160",
@@ -5449,7 +5547,8 @@
     "definition": "Capacité à coordonner plusieurs services et métiers dans la prévention, l’intervention, l’investigation et la gestion des feux de forêt.",
     "entities": [
       "Centre de recherche de la Gendarmerie nationale",
-      "IHEMI / ENSOSP"
+      "IHEMI / ENSOSP",
+      "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur"
     ],
     "domains": [
       "Sécurité civile",
@@ -5475,6 +5574,16 @@
         "url_contenu": "",
         "url_source": "https://www.ihemi.fr/recherche-sur-les-facteurs-de-resilience-des-primo-intervenants-face-aux-evenements-climatiques-extremes",
         "has_graph": true
+      },
+      {
+        "publication_id": "PUB155",
+        "titre": "Les missions de sécurité civile du ministère de l’Intérieur dans la revue Administration",
+        "annee": "2026",
+        "organisme": "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "url_source": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "has_graph": true
       }
     ],
     "associated": [
@@ -5484,15 +5593,19 @@
       },
       {
         "id": "ME159",
-        "count": 2
+        "count": 3
       },
       {
         "id": "ME169",
         "count": 1
+      },
+      {
+        "id": "ME184",
+        "count": 1
       }
     ],
-    "publication_count": 2,
-    "degree": 3
+    "publication_count": 3,
+    "degree": 4
   },
   {
     "id": "ME161",
@@ -6359,5 +6472,241 @@
     "associated": [],
     "publication_count": 1,
     "degree": 0
+  },
+  {
+    "id": "ME184",
+    "label": "Anticipation et prépositionnement des moyens de lutte contre les incendies",
+    "family": "Méthode / savoir-faire",
+    "definition": "Capacité à anticiper les risques d’incendie et à organiser le déploiement préventif des moyens de lutte.",
+    "entities": [
+      "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur"
+    ],
+    "domains": [
+      "Sécurité civile"
+    ],
+    "publications": [
+      {
+        "publication_id": "PUB155",
+        "titre": "Les missions de sécurité civile du ministère de l’Intérieur dans la revue Administration",
+        "annee": "2026",
+        "organisme": "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "url_source": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "has_graph": true
+      }
+    ],
+    "associated": [
+      {
+        "id": "ME159",
+        "count": 1
+      },
+      {
+        "id": "ME160",
+        "count": 1
+      }
+    ],
+    "publication_count": 1,
+    "degree": 2
+  },
+  {
+    "id": "ME185",
+    "label": "Pilotage intégré du cycle de gestion des crises",
+    "family": "Méthode / savoir-faire",
+    "definition": "Capacité à articuler préparation, conduite opérationnelle, retour d’expérience et relèvement des territoires.",
+    "entities": [
+      "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur"
+    ],
+    "domains": [
+      "Sécurité civile"
+    ],
+    "publications": [
+      {
+        "publication_id": "PUB155",
+        "titre": "Les missions de sécurité civile du ministère de l’Intérieur dans la revue Administration",
+        "annee": "2026",
+        "organisme": "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "url_source": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "has_graph": true
+      }
+    ],
+    "associated": [
+      {
+        "id": "ME009",
+        "count": 1
+      }
+    ],
+    "publication_count": 1,
+    "degree": 1
+  },
+  {
+    "id": "ME186",
+    "label": "Prospective et programmation capacitaire de la sécurité civile",
+    "family": "Méthode / savoir-faire",
+    "definition": "Capacité à anticiper les besoins futurs en équipements et moyens opérationnels et à programmer leur renouvellement.",
+    "entities": [
+      "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur"
+    ],
+    "domains": [
+      "Sécurité civile"
+    ],
+    "publications": [
+      {
+        "publication_id": "PUB155",
+        "titre": "Les missions de sécurité civile du ministère de l’Intérieur dans la revue Administration",
+        "annee": "2026",
+        "organisme": "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "url_source": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "has_graph": true
+      }
+    ],
+    "associated": [
+      {
+        "id": "ME187",
+        "count": 1
+      }
+    ],
+    "publication_count": 1,
+    "degree": 1
+  },
+  {
+    "id": "ME187",
+    "label": "Formation et renouvellement des compétences spécialisées en sécurité civile",
+    "family": "Méthode / savoir-faire",
+    "definition": "Capacité à organiser la formation et le renouvellement des compétences techniques nécessaires aux missions spécialisées.",
+    "entities": [
+      "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur"
+    ],
+    "domains": [
+      "Sécurité civile"
+    ],
+    "publications": [
+      {
+        "publication_id": "PUB155",
+        "titre": "Les missions de sécurité civile du ministère de l’Intérieur dans la revue Administration",
+        "annee": "2026",
+        "organisme": "Association du corps préfectoral et des hauts fonctionnaires du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "url_source": "https://droit.cairn.info/revue-administration-2026-3?lang=fr",
+        "has_graph": true
+      }
+    ],
+    "associated": [
+      {
+        "id": "ME186",
+        "count": 1
+      }
+    ],
+    "publication_count": 1,
+    "degree": 1
+  },
+  {
+    "id": "ME188",
+    "label": "Prospective appliquée à l'action publique",
+    "family": "Méthode / savoir-faire",
+    "definition": "Capacité à explorer plusieurs futurs possibles afin d'éclairer les orientations stratégiques et de préparer les transformations de l'action publique.",
+    "entities": [
+      "Institut des hautes études du ministère de l’Intérieur"
+    ],
+    "domains": [
+      "Prospective ; aide à la décision ; scénarios ; transformation administrative"
+    ],
+    "publications": [
+      {
+        "publication_id": "PUB156",
+        "titre": "La prospective au ministère de l’Intérieur : objectifs, méthodes et missions",
+        "annee": "2026",
+        "organisme": "Institut des hautes études du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "",
+        "url_source": "",
+        "has_graph": true
+      }
+    ],
+    "associated": [
+      {
+        "id": "ME189",
+        "count": 1
+      },
+      {
+        "id": "ME190",
+        "count": 1
+      }
+    ],
+    "publication_count": 1,
+    "degree": 2
+  },
+  {
+    "id": "ME189",
+    "label": "Construction de scénarios prospectifs",
+    "family": "Méthode / savoir-faire",
+    "definition": "Capacité à identifier les facteurs de changement et à construire des scénarios tendanciels, de rupture et normatifs.",
+    "entities": [
+      "Institut des hautes études du ministère de l’Intérieur"
+    ],
+    "domains": [
+      "Prospective ; aide à la décision ; scénarios ; transformation administrative"
+    ],
+    "publications": [
+      {
+        "publication_id": "PUB156",
+        "titre": "La prospective au ministère de l’Intérieur : objectifs, méthodes et missions",
+        "annee": "2026",
+        "organisme": "Institut des hautes études du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "",
+        "url_source": "",
+        "has_graph": true
+      }
+    ],
+    "associated": [
+      {
+        "id": "ME052",
+        "count": 1
+      },
+      {
+        "id": "ME188",
+        "count": 1
+      }
+    ],
+    "publication_count": 1,
+    "degree": 2
+  },
+  {
+    "id": "ME190",
+    "label": "Animation de démarches prospectives interservices",
+    "family": "Méthode / savoir-faire",
+    "definition": "Capacité à mobiliser différentes directions et des profils complémentaires pour croiser les expertises et confronter les hypothèses.",
+    "entities": [
+      "Institut des hautes études du ministère de l’Intérieur"
+    ],
+    "domains": [
+      "Prospective ; aide à la décision ; scénarios ; transformation administrative"
+    ],
+    "publications": [
+      {
+        "publication_id": "PUB156",
+        "titre": "La prospective au ministère de l’Intérieur : objectifs, méthodes et missions",
+        "annee": "2026",
+        "organisme": "Institut des hautes études du ministère de l’Intérieur",
+        "image_path": "",
+        "url_contenu": "",
+        "url_source": "",
+        "has_graph": true
+      }
+    ],
+    "associated": [
+      {
+        "id": "ME188",
+        "count": 1
+      }
+    ],
+    "publication_count": 1,
+    "degree": 1
   }
 ]

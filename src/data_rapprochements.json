@@ -1,5 +1,5 @@
 {
- "source": "Quirites_BDD_75_publications_corrigee_v2.xlsx (RAPPROCHEMENTS)",
+ "source": "Quirites_BDD_85_publications_v20.xlsx (RAPPROCHEMENTS)",
  "rapprochements": [
   {
    "a": "PUB001",
@@ -968,6 +968,305 @@
     "N0595"
    ],
    "degre": "fort"
+  },
+  {
+   "a": "PUB151",
+   "b": "PUB157",
+   "sujet": "Mobilisations lycéennes de l’automne 2026",
+   "justification": "Le SSMSI mesure la délinquance enregistrée en marge du mouvement, l’inspection générale décrit ses effets dans les lycées bloqués.",
+   "nodesA": [
+    "N2279"
+   ],
+   "nodesB": [
+    "N2279"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB008",
+   "b": "PUB151",
+   "sujet": "Mineurs mis en cause",
+   "justification": "Les deux études statistiques suivent la part des mineurs parmi les mis en cause, l’une sur dix ans, l’autre pendant le mouvement de l’automne 2026.",
+   "nodesA": [
+    "N0210"
+   ],
+   "nodesB": [
+    "N2288"
+   ],
+   "degre": "moyen"
+  },
+  {
+   "a": "PUB062",
+   "b": "PUB152",
+   "sujet": "Viginum et protection du débat public",
+   "justification": "L’exercice de prospective et la note Repères citent tous deux Viginum parmi les réponses aux manipulations de l’information.",
+   "nodesA": [
+    "N1054"
+   ],
+   "nodesB": [
+    "N1054"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB062",
+   "b": "PUB152",
+   "sujet": "IA, deepfakes et brouillage entre vrai et faux",
+   "justification": "Les deux publications relèvent que l’intelligence artificielle accentue la confusion entre information vraie et fausse.",
+   "nodesA": [
+    "N1055"
+   ],
+   "nodesB": [
+    "N1055"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB117",
+   "b": "PUB152",
+   "sujet": "Désinformation et mésinformation",
+   "justification": "L’ouvrage et la note Repères distinguent la désinformation intentionnelle de la mésinformation, sans intention de nuire.",
+   "nodesA": [
+    "N1385"
+   ],
+   "nodesB": [
+    "N1385"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB152",
+   "b": "PUB157",
+   "sujet": "Réseaux sociaux et coordination des violences",
+   "justification": "La note Repères analyse le rôle des réseaux sociaux dans les violences urbaines, la synthèse de l’inspection le constate dans les blocages de lycées.",
+   "nodesA": [
+    "N2297"
+   ],
+   "nodesB": [
+    "N2297"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB133",
+   "b": "PUB153",
+   "sujet": "Dépendance technologique de l’État",
+   "justification": "Le podcast et la fiction radiophonique mettent en avant la dépendance de l’État et de l’Europe aux technologies numériques étrangères.",
+   "nodesA": [
+    "N1623"
+   ],
+   "nodesB": [
+    "N2330"
+   ],
+   "degre": "moyen"
+  },
+  {
+   "a": "PUB006",
+   "b": "PUB153",
+   "sujet": "Cyberattaques par rançongiciel",
+   "justification": "Le rapport décrit la menace des rançongiciels, la fiction met en scène la paralysie d’un établissement pénitentiaire par une cyberattaque de ce type.",
+   "nodesA": [
+    "N0100"
+   ],
+   "nodesB": [
+    "N2323"
+   ],
+   "degre": "moyen"
+  },
+  {
+   "a": "PUB090",
+   "b": "PUB154",
+   "sujet": "Pédocriminalité en ligne",
+   "justification": "Le rapport sur la pédocriminalité décrit ses mutations numériques, les Cahiers relèvent la cooccurrence de contenus zoopornographiques et pédocriminels.",
+   "nodesA": [
+    "N1155"
+   ],
+   "nodesB": [
+    "N2342"
+   ],
+   "degre": "moyen"
+  },
+  {
+   "a": "PUB031",
+   "b": "PUB154",
+   "sujet": "Violences sexuelles intrafamiliales",
+   "justification": "L’étude mesure les violences sexuelles intrafamiliales, les Cahiers montrent comment des sévices sur un animal ont conduit à les révéler.",
+   "nodesA": [
+    "N1088"
+   ],
+   "nodesB": [
+    "N2384"
+   ],
+   "degre": "moyen"
+  },
+  {
+   "a": "PUB010",
+   "b": "PUB155",
+   "sujet": "Prévention des risques naturels",
+   "justification": "Les deux publications présentent l’action de la direction générale de la prévention des risques et de la sécurité civile face aux risques naturels.",
+   "nodesA": [
+    "N0295"
+   ],
+   "nodesB": [
+    "N0295"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB053",
+   "b": "PUB155",
+   "sujet": "Plans de prévention et changement climatique",
+   "justification": "Les deux publications appellent à actualiser les plans de prévention des risques pour tenir compte du changement climatique.",
+   "nodesA": [
+    "N0900"
+   ],
+   "nodesB": [
+    "N0900"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB113",
+   "b": "PUB155",
+   "sujet": "Lutte contre les feux de forêt",
+   "justification": "L’histoire des gendarmes face au feu et la doctrine de la sécurité civile traitent l’une et l’autre de la lutte contre les feux de forêt.",
+   "nodesA": [
+    "N1266"
+   ],
+   "nodesB": [
+    "N2397"
+   ],
+   "degre": "moyen"
+  },
+  {
+   "a": "PUB122",
+   "b": "PUB155",
+   "sujet": "Intensification des crises et feux extrêmes",
+   "justification": "La recherche sur les primo-intervenants et la sécurité civile constatent l’intensification des feux et des crises.",
+   "nodesA": [
+    "N1501"
+   ],
+   "nodesB": [
+    "N2387"
+   ],
+   "degre": "moyen"
+  },
+  {
+   "a": "PUB062",
+   "b": "PUB156",
+   "sujet": "Prospective au ministère de l’Intérieur",
+   "justification": "L’une construit des scénarios sur l’autorité et la vérité à l’horizon 2050, l’autre présente la méthode des scénarios pratiquée au ministère.",
+   "nodesA": [
+    "N1063"
+   ],
+   "nodesB": [
+    "N2448"
+   ],
+   "degre": "moyen"
+  },
+  {
+   "a": "PUB132",
+   "b": "PUB156",
+   "sujet": "Méthodes d’analyse et d’anticipation",
+   "justification": "La thèse sur la veille stratégique et la prospective ministérielle décrivent des méthodes pour éclairer la décision en situation incertaine.",
+   "nodesA": [
+    "N1595"
+   ],
+   "nodesB": [
+    "N2446"
+   ],
+   "degre": "moyen"
+  },
+  {
+   "a": "PUB158",
+   "b": "PUB159",
+   "sujet": "Infiltration de l’économie légale",
+   "justification": "Europol et le BKA décrivent l’usage par les réseaux criminels d’entreprises et d’infrastructures légales.",
+   "nodesA": [
+    "N1916"
+   ],
+   "nodesB": [
+    "N1916"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB143",
+   "b": "PUB159",
+   "sujet": "Corruption systémique des organisations criminelles",
+   "justification": "Les deux publications montrent la corruption comme outil structurel des organisations criminelles.",
+   "nodesA": [
+    "N1493"
+   ],
+   "nodesB": [
+    "N1493"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB121",
+   "b": "PUB159",
+   "sujet": "Définition de la criminalité organisée",
+   "justification": "La revue de la gendarmerie et le rapport du BKA s’appuient sur des critères pour définir la criminalité organisée.",
+   "nodesA": [
+    "N1491"
+   ],
+   "nodesB": [
+    "N1491"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB129",
+   "b": "PUB159",
+   "sujet": "Corruption et menace sur l’État de droit",
+   "justification": "Les deux publications analysent la corruption des institutions publiques par les réseaux criminels comme une menace pour l’État de droit.",
+   "nodesA": [
+    "N1555"
+   ],
+   "nodesB": [
+    "N1555"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB057",
+   "b": "PUB159",
+   "sujet": "Crime-as-a-Service",
+   "justification": "Europol et le BKA décrivent la vente de services criminels permettant à d’autres criminels d’agir plus facilement.",
+   "nodesA": [
+    "N0941"
+   ],
+   "nodesB": [
+    "N0941"
+   ],
+   "degre": "fort"
+  },
+  {
+   "a": "PUB158",
+   "b": "PUB160",
+   "sujet": "Usurpation d’identité dans les fraudes",
+   "justification": "La fraude au fret et la fraude au faux conseiller bancaire reposent toutes deux sur l’usurpation de l’identité d’un interlocuteur de confiance.",
+   "nodesA": [
+    "N2490"
+   ],
+   "nodesB": [
+    "N2528"
+   ],
+   "degre": "moyen"
+  },
+  {
+   "a": "PUB057",
+   "b": "PUB160",
+   "sujet": "Fraudes en ligne",
+   "justification": "Europol constate la forte croissance des fraudes en ligne, le podcast en examine une forme, le détournement d’identifiants bancaires.",
+   "nodesA": [
+    "N0939"
+   ],
+   "nodesB": [
+    "N2530"
+   ],
+   "degre": "moyen"
   }
  ]
 }
