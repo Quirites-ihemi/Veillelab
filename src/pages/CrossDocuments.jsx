@@ -620,6 +620,12 @@ export const TRANSVERSAL_NOTIONS = [
         "N1052",
         "N1055",
         "N1054"
+      ],
+      "PUB117": [
+        "N1385",
+        "N1393",
+        "N1391",
+        "N1388"
       ]
     }
   }
